@@ -175,6 +175,11 @@
     "technology": null
   },
   {
+    "platform_id": "huprot-human-proteome-microarray-v1",
+    "name": "HuProt™ Human Proteome Microarray v1",
+    "technology": null
+  },
+  {
     "platform_id": "huprot-human-proteome-microarray-v2",
     "name": "HuProt™ Human Proteome Microarray v2",
     "technology": null

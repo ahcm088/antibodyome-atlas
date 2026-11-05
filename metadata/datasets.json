@@ -16483,5 +16483,71 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000262",
+    "record_type": "PAPER",
+    "title": "Phenotyping and auto-antibody production by liver-infiltrating B cells in primary sclerosing cholangitis and primary biliary cholangitis",
+    "summary": "Primary biliary cholangitis (PBC) and primary sclerosing cholangitis (PSC) are immune-mediated biliary diseases that demonstrate prominent and restricted genetic association with human leukocyte antigen (HLA) alleles. In PBC, anti-mitochondrial antibodies (AMA) are specific and used as diagnostic biomarkers. PSC-relevant auto-antibodies remain controversial despite a distinct HLA association that mirrors archetypical auto-antigen driven disorders. Herein, we compared antibody-secreting B cells (ASCs) in PSC and PBC liver explants to determine if liver-infiltrating ASCs represent an opportune and novel source of disease-relevant auto-antibodies. Using enzymatic digestion and mechanical disruption, liver mononuclear cells (LIMCs) were isolated from fresh PSC and PBC explants and plasmablast (CD19+CD27+CD38hiCD138−) and plasma cell (CD19+CD27+CD38hiCD138+) ASCs were enumerated by flow cytometry. We observed 45-fold fewer plasma cells in PSC explants (n = 9) compared to PBC samples (n = 5, p < 0.01) and 10-fold fewer IgA-, IgG- and IgM-positive ASCs (p < 0.05). Liver-infiltrating ASCs from PSC and PBC explants were functional and produced similar concentrations of IgA, IgG and IgM following 2 weeks of culture. Antibody production by PBC ASCs (n = 3) was disease-specific as AMA to pyruvate dehydrogenase complex E2 subunit (PDC-E2) was detected by immunostaining, immunoblotting and ELISA. Antibody profiling of PSC supernatants (n = 9) using full-length recombinant human protein arrays (Cambridge Protein Arrays) revealed reactivities to nucleolar protein 3 (5/9) and hematopoietic cell-specific Lyn substrate 1 (3/9). Array analysis of PBC supernatants (n = 3) detected reactivities to PDC-E2 and hexokinase 1 (3/3). In conclusion, we detected unique frequencies of liver-infiltrating ASCs in PSC and PBC and in so doing, highlight a feasible approach for understanding disease-relevant antibodies in PSC.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Cultured liver mononuclear cell supernatant"
+    ],
+    "conditions": [
+      {
+        "name": "Primary sclerosing cholangitis",
+        "n": 9
+      },
+      {
+        "name": "Primary biliary cholangitis",
+        "n": 3
+      }
+    ],
+    "total_sample_n": 12,
+    "available_metadata": [],
+    "ig_type": [
+      "IgA",
+      "IgG",
+      "IgM"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v1",
+        "n_proteins_reported": null
+      },
+      {
+        "platform_id": "huprot-human-proteome-microarray-v2",
+        "n_proteins_reported": null
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://doi.org/10.1016/j.jaut.2016.10.003",
+    "related_atlas_ids": [],
+    "country": [
+      "United Kingdom"
+    ],
+    "publication_id": "doi-10-1016-j-jaut-2016-10-003",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "significant",
+        "z_score"
+      ],
+      "notes": "The paper studies 38 liver-transplant recipients in its broader clinical cohort (PSC n=25; PBC n=13), but HuProt antibody arrays were performed on 12 day-14 liver-infiltrating mononuclear cell (LIMC) culture supernatants (PSC n=9, PBC n=3); the latter are the sample counts used in this atlas candidate. These are culture supernatants, not serum/plasma measurements or healthy controls. Methods section 2.7 explicitly says HuProt v1 and v2 protein arrays (Cambridge Protein Arrays), with GST-tagged recombinant human proteins; the allocation of the 12 samples to array versions was not specified, and an exact per-study protein count was not reported (only approximately 74% of the human proteome). Both n_proteins_reported values are null. Existing HuProt v2 platform ID is reused; HuProt v1 is a new proposed platform record. The antibody workflow involves IgA, IgG and IgM staining, but no isotype-specific per-sample protein-array matrices were deposited. A supplementary table in the university-hosted manuscript publicly reports positive autoantigen hits per sample with Z-scores and interaction scores, so data_status is available and data_content is restricted to significant and z_score; raw/full-array microarray signals and negative calls were not located. The PDF is a manuscript with embedded supplementary tables, not a deposited GEO/ArrayExpress dataset. Country refers to patient liver tissue collected through Queen Elizabeth Hospital, Birmingham, UK; co-author affiliations in Norway do not imply Norwegian sample origin. Age, sex and baseline serology are shown in aggregated Table 1, but downloadable per-sample clinical annotations were not demonstrated, so available_metadata is empty. Sources: https://pubmed.ncbi.nlm.nih.gov/27784538/ ; https://research.birmingham.ac.uk/en/publications/phenotyping-and-auto-antibody-production-by-liver-infiltrating-b-/ ; https://pure-oai.bham.ac.uk/ws/files/33132788/manuscript_FINAL_J_Autoimmunity_Chung_BK_et_al.pdf"
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1016-j-jaut-2016-10-003",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-05",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
