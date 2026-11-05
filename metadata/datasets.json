@@ -16422,5 +16422,66 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000261",
+    "record_type": "PAPER",
+    "title": "Novel shared antibody specificities in anti-Ro/ La antibody negative Sjögren’s Syndrome",
+    "summary": "INTRODUCTION: Sjögren’s syndrome (SS) is a rheumatic autoimmune disease characterized by focal lymphocytic infiltrates in the lacrimal and salivary glands, severe dry mouth and eyes, pain and debilitation. Diagnosis requires autoantibodies to ubiquitous Ro antigens or a lip biopsy positive for focal lymphocytic infiltrates. Here we used human proteome arrays to identify novel antibodies in plasma from Ro positive and Ro/La antibody negative SS patients compared with healthy controls. METHODS: Anti-Ro positive (n=15) and anti-Ro negative (n=15) cases meeting 2016 ACR/EULAR classification criteria for SS were age, race, and sex matched with each other and healthy controls (n=15). Plasma IgG binding to human proteome arrays containing >19,500 recombinant human proteins representing >80% of the human proteome (HuProt v3.2 arrays, CDI Laboratories) was assessed. Data were normalized by the Robust Linear Model using the PAA Bioconductor Package in R and log intensity values for each protein generated. Thresholds of mean + 4SD were established using the controls. Antigens bound by IgG more frequently in cases compared to controls (p<0.05, one-tailed Fisher’s exact test) were considered significant. RESULTS: IgG from Ro positive SS cases significantly bound 18 proteins, including the canonical SS antigens Ro60 and Ro52. IgG from Ro negative SS cases significantly bound 4 proteins compared to controls, 3 of which were shared with the Ro positive group. Binding to any one of 4 novel proteins identified 73% of the Ro negative SS cases. CONCLUSION: A total of 17 novel antigen specificities were identified in SS, with 4 antigens being bound by plasma IgG from Ro/La negative SS cases. These antigens may be useful for diagnosing SS without a lip biopsy.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma/Serum"
+    ],
+    "conditions": [
+      {
+        "name": "anti-Ro-positive Sjögren’s syndrome",
+        "n": 15
+      },
+      {
+        "name": "anti-Ro-negative Sjögren’s syndrome",
+        "n": 15
+      },
+      {
+        "name": "healthy control",
+        "n": 15
+      }
+    ],
+    "total_sample_n": 45,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v3-2",
+        "n_proteins_reported": null
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://academic.oup.com/jimmunol/article-abstract/204/1_Supplement/218.20/7949351",
+    "related_atlas_ids": [
+      "AAB-000159"
+    ],
+    "country": [],
+    "publication_id": "doi-10-4049-jimmunol-204-supp-218-20",
+    "curated_availability": {
+      "data_status": "unavailable",
+      "data_content": [],
+      "notes": "The 2020 conference abstract does not give an independently browsable data accession, link to assay files, or an explicit data-access statement. The later 2023 Longobardi et al. full paper (existing atlas record AAB-000159; DOI 10.1136/ard-2022-223105) reports a discovery cohort of 30 Sjögren’s syndrome cases and 15 healthy controls assayed on 19,500-protein arrays; it likely overlaps with the 45 samples in this abstract. Its atlas availability is upon_request, but this has not been independently verified for the 2020 abstract. Sex, age and race are matching variables described in the abstract, not verified as publicly downloadable sample-level metadata; therefore available_metadata is empty. The abstract reports >19,500 proteins, not an exact per-study number, so n_proteins_reported is null. Patient country of origin has not been independently verified."
+    },
+    "provenance": {
+      "seed_id": "direct-10-4049-jimmunol-204-supp-218-20",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-03",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
