@@ -16336,5 +16336,91 @@
       "enrichment_method": "manual",
       "curated_at": "2026-09-10"
     }
+  },
+  {
+    "atlas_id": "AAB-000260",
+    "record_type": "DATASET",
+    "title": "Autoantibody profiling of sera from individuals with Systemic Lupus Erythematosus (SLE) by protein microarray",
+    "summary": "We developed a protein microarray to identify autoantigens in Systemic Lupus Erythematosus (SLE). Baculovirus-Sf9 cell expression system was used to create a protein microarray with 1543 full-length human proteins expressed with a biotin carboxyl carrier protein (BCCP) folding tag. We assayed sera from UK and USA SLE individuals (total n=277), age/ancestry matched control cohorts (n=280) and a confounding disease cohort (n=92).",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Systemic Lupus Erythematosus (SLE)",
+        "n": 277
+      },
+      {
+        "name": "Healthy control",
+        "n": 280
+      },
+      {
+        "name": "Rheumatoid arthritis",
+        "n": 68
+      },
+      {
+        "name": "Scleroderma",
+        "n": 12
+      },
+      {
+        "name": "Sjogren syndrome",
+        "n": 6
+      },
+      {
+        "name": "Connective tissue disease",
+        "n": 3
+      },
+      {
+        "name": "Polymyositis",
+        "n": 3
+      }
+    ],
+    "total_sample_n": 649,
+    "available_metadata": [
+      "sex",
+      "disease staging",
+      "disease",
+      "cohort",
+      "ethnic group"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "oxford-gene-technology-discovery-array-v3-0",
+        "n_proteins_reported": 1543
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": "E-MTAB-5900",
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-5900",
+    "related_atlas_ids": [],
+    "country": [
+      "United Kingdom",
+      "United States"
+    ],
+    "publication_id": "doi-10-1016-j-jaut-2018-02-009",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw"
+      ],
+      "notes": "Raw microarray data archive is identified in the deposited SDRF as E-MTAB-5900.raw.1.zip (ArrayExpress FTP file). Conditions and sample counts were calculated directly from the 649 sample rows in E-MTAB-5900.sdrf.txt using Characteristics[disease]; the deposited normal/Control group is labeled Healthy control for atlas clarity. Available sample metadata corresponds to the deposited Characteristics[sex], Characteristics[disease staging], Characteristics[disease], Characteristics[cohort], and Characteristics[ethnic group] columns. The study summary is the accession Description. The SDRF lists array design A-MTAB-620; the association between that design and the separately named platform should be confirmed before merge. Raw archive content has not been inspected."
+    },
+    "provenance": {
+      "seed_id": "direct-e-mtab-5900",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-10-29",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]

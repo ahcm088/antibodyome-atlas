@@ -405,6 +405,11 @@
     "technology": null
   },
   {
+    "platform_id": "oxford-gene-technology-discovery-array-v3-0",
+    "name": "Oxford Gene Technology Discovery Array v3.0",
+    "technology": "Protein microarray"
+  },
+  {
     "platform_id": "pepperchip-autoimmunity-microarray",
     "name": "PEPperCHIP Autoimmunity Microarray",
     "technology": null
