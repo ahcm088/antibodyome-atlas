@@ -16815,5 +16815,88 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000266",
+    "record_type": "DATASET",
+    "title": "Evidence for maternal autoantibodies in the pathogenesis of preterm birth",
+    "summary": "Preterm birth is associated with breakdown of maternal–fetal tolerance and remains the leading cause of global mortality in young children. However, the role of self-reactive antibodies has been limited to a handful of pathogenic allo- and autoantibodies linked to pregnancy complications. Here we identify a shared autoreactive signature of pregnancy in pregnant sera (n = 2,719) relative to never-pregnant controls (n = 130), using proteome-wide autoantibody profiling. Across eight human pregnancy cohorts, we define autoreactivities associated with preterm birth by comparing preterm (n = 688) and term (n = 1,505) pregnancies. Within the signature, antibodies to IL1 receptor antagonist (IL1RA) induce resorption, inflammation and vascular malperfusion in pregnant mice. IL1RA localizes to placental endothelial adherens junctions, suggesting a role in vascular integrity. These findings identify a term pregnancy humoral immune program and shared changes preceding preterm delivery, including anti-IL1RA, which may have direct pathogenic consequences.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum",
+      "Cord blood"
+    ],
+    "conditions": [
+      {
+        "name": "Preterm birth",
+        "n": 688
+      },
+      {
+        "name": "Term birth",
+        "n": 1505
+      },
+      {
+        "name": "Nonpregnant control",
+        "n": 130
+      }
+    ],
+    "total_sample_n": 2323,
+    "available_metadata": [
+      "cohort",
+      "gestational age at sample collection (GA_test)",
+      "gestational age at delivery (GA_del)",
+      "preterm birth status (ptb)",
+      "maternal versus fetal sample (Maternal_Fetal)",
+      "nulligravida",
+      "nonpregnant control group (non_preg_group)",
+      "participant identifier (barcode_pub)",
+      "sample identifier (unique_sample_identifier)"
+    ],
+    "ig_type": [],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 731724
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "S-EPMC12817887",
+        "PMC12817887",
+        "PMC13710164",
+        "10.1101/2024.10.03.24314850",
+        "10.5061/dryad.fqz612k24"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.5061/dryad.fqz612k24",
+    "related_atlas_ids": [],
+    "country": [
+      "United States",
+      "United Kingdom",
+      "Italy"
+    ],
+    "publication_id": "doi-10-1038-s41590-026-02689-y",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "significant",
+        "processed",
+        "normalized",
+        "counts"
+      ],
+      "notes": "The supplied BioStudies identifier S-EPMC12817887 corresponds to a 2025-12-05 version of the medRxiv preprint (DOI 10.1101/2024.10.03.24314850; PMCID PMC12817887); the same study was peer-reviewed and published in Nature Immunology on 2026-10-14 (DOI 10.1038/s41590-026-02689-y, PMID 42875547, PMCID PMC13710164). The peer-reviewed publication is used as publication reference and this record must not be duplicated as a separate preprint. Peer-reviewed publication states 2,195 unique pregnant participants with 3,101 QC-passing maternal samples plus 130 nonpregnant control individuals (total 2,325 human participants, NOT 3,231 independent individuals). The abstract reports preterm n=688 and term n=1,505 (sum 2,193), two fewer than the stated 2,195 pregnancy participants; the two are not assigned to an invented outcome category. Preterm/term counts apply to the published outcome comparison subset, and 130 is the nonpregnant control count. The abstract also mentions 2,719 pregnant sera for a separate pregnancy-vs-nonpregnancy analysis. Longitudinal samples, cord blood, technical replicates, mock IPs and GFAP antibody controls must not be counted as independent participants. The study used an in-house T7 phage-displayed synthetic human proteome peptide library for PhIP-seq; the Dryad README documents a 731,724-peptide library and an annotation array of 19,997 gene symbols. IgG is not unequivocally resolved by the article as the sole immunoglobulin class captured in PhIP-seq, so ig_type is empty pending protocol-specific confirmation. The public Dryad deposit https://doi.org/10.5061/dryad.fqz612k24 (2026-09-18) provides cohort II-VIII sample metadata and collapsed/uncollapsed aligned read-per-kmer (RPK) matrices, plus baseline controls and models. RPK values are normalized/processed count-derived data; public FASTQ availability was not separately verified, so raw is not asserted. Cohort I individual-level results are access-restricted under California State Committee for the Protection of Human Subjects agreements and omitted from Dryad. Accordingly, public availability does not cover the full cohort. Dryad README provides metadata GA_test (gestational age at collection), GA_del (gestational age at delivery), ptb (preterm outcome), Maternal_Fetal (maternal serum vs cord blood), nulligravida, non_preg_group, barcode_pub (person-level sample ID), and unique_sample_identifier (assay-level ID), with cohort label inferred from file names. These variables are available for deposited subsets, not necessarily for restricted cohort I. Primary sources: https://www.nature.com/articles/s41590-026-02689-y ; https://pubmed.ncbi.nlm.nih.gov/42875547/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12817887/ ; https://datadryad.org/dataset/doi:10.5061/dryad.fqz612k24"
+    },
+    "provenance": {
+      "seed_id": "direct-s-epmc12817887",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
