@@ -16967,5 +16967,74 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000268",
+    "record_type": "DATASET",
+    "title": "Dietary docosahexaenoic acid supplementation inhibits acute pulmonary transcriptional and autoantibody responses to a single crystalline silica exposure in lupus-prone mice",
+    "summary": "Introduction: Workplace exposure to respirable crystalline silica (cSiO2) has been epidemiologically linked to lupus. Consistent with this, repeated subchronic intranasal cSiO2 instillation in lupus-prone NZBWF1 mice induces inflammation-/autoimmune-related gene expression, ectopic lymphoid tissue (ELT), autoantibody (AAb) production in the lung within 5 to 13 wk followed systemic AAb increases and accelerated onset and progression of glomerulonephritis within 13 to 17 wk. Interestingly, dietary docosahexaenoic acid (DHA) supplementation suppresses these pathologic effects, but the underlying molecular mechanisms remain unclear.Methods: This study aimed to test the hypothesis that dietary DHA supplementation impacts acute transcriptional and autoantibody responses in the lungs of female NZBWF1 mice 1 and 4 wk after a single high-dose cSiO2 challenge. Groups of mice were initially fed a control (Con) diet or a DHA-containing diet (10 g/kg). Cohorts of Con- and DHA-fed were subjected to a single intranasal instillation of 2.5 mg cSiO2 in a saline vehicle (Veh), while a Con-fed cohort was instilled with Veh only. At 1 and 4 wk post-instillation (PI), we compared cSiO2’s effects on innate-/autoimmune-related gene expression and autoantibody (AAb) in lavage fluid/lungs of Con- and DHA-fed mice and related these findings to inflammatory cell profiles, histopathology, cell death, and cytokine/chemokine production.Results: DHA partially alleviated cSiO2-induced alterations in total immune cell and lymphocyte counts in lung lavage fluid. cSiO2-triggered dead cell accumulation and levels of inflammation-associated cytokines and IFN-stimulated chemokines were more pronounced in Con-fed mice than DHA-fed mice. Targeted multiplex transcriptome analysis revealed substantial upregulation of genes associated with autoimmune pathways in Con-fed mice in response to cSiO2 that were suppressed in DHA-fed mice. Pathway analysis indicated that DHA inhibited cSiO2 induction of proinflammatory and IFN-regulated gene networks, affecting key upstream regulators (e.g., TNFα, IL-1β, IFNAR, and IFNγ). Finally, cSiO2-triggered AAb responses were suppressed in DHA-fed mice.Discussion: Taken together, DHA mitigated cSiO2-induced upregulation of pathways associated with proinflammatory and IFN-regulated gene responses within 1 wk and reduced AAb responses by 4 wk. These findings suggest that the acute short-term model employed here holds substantial promise for efficient elucidation of the molecular mechanisms through which omega-3 PUFAs exert protective effects against cSiO2-induced autoimmunity.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "sample_tissue": [
+      "Bronchoalveolar lavage fluid (BALF)"
+    ],
+    "conditions": [
+      {
+        "name": "Vehicle (saline) + control diet (Veh/Con), day 28",
+        "n": 8
+      },
+      {
+        "name": "Crystalline silica + control diet (cSiO2/Con), day 28",
+        "n": 8
+      },
+      {
+        "name": "Crystalline silica + DHA diet (cSiO2/DHA), day 28",
+        "n": 8
+      }
+    ],
+    "total_sample_n": 24,
+    "available_metadata": [
+      "silica exposure",
+      "experimental diet",
+      "treatment group",
+      "time point"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "utsw-medical-center-autoantigen-array",
+        "n_proteins_reported": 122
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5061/dryad.5mkkwh79g"
+      ]
+    },
+    "dataset_link": "https://datadryad.org/dataset/doi:10.5061/dryad.5mkkwh79g",
+    "related_atlas_ids": [],
+    "country": [],
+    "publication_id": "doi-10-3389-fimmu-2024-1275265",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "normalized"
+      ],
+      "notes": "This record describes ONLY the day-28 bronchoalveolar lavage fluid (BALF) IgG autoantigen-microarray component of a broader mouse study. The Dryad README states n=8 BALF samples per group for three groups (Veh/Con, cSiO2/Con, cSiO2/DHA), totaling 24 assay samples; mice were eight-week-old female lupus-prone NZBWF1 (NZB/W F1). Other assays sampled day-7 and day-28 lung tissue, but these are not counted as additional autoantibody specimens. The protein microarray assay was performed at the UT Southwestern Medical Center Microarray and Immune Phenotyping Core Facility and used 122 antigen features plus 6 controls. The deposited file Dryad_File_2_-_Autoantibody_Array_Data_(IgG).xlsx describes Ab-scores for 120 IgG autoantibody classes. The Ab-score is a derived log2(normalized signal intensity x signal-to-noise ratio + 1), not a raw fluorescence readout. The deposited Excel file includes a Key sheet with sample IDs and treatment groups and an array-data sheet. n_proteins_reported=122 reflects the number of array antigen features specified by the methods, not 120 measured classes or 128 total spots including controls. Sample-level annotations verified in the Dryad README are sample ID and experimental treatment group (silica exposure and diet); sex and mouse strain are constant across animals. Primary sources: https://datadryad.org/dataset/doi:10.5061/dryad.5mkkwh79g ; https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1275265/full ; https://pubmed.ncbi.nlm.nih.gov/38361937/."
+    },
+    "provenance": {
+      "seed_id": "direct-dryad-5mkkwh79g",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-10",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
