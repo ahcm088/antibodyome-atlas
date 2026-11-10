@@ -308,6 +308,13 @@
     "publisher_link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(21)00264-1"
   },
   {
+    "publication_id": "doi-10-1016-j-xcrm-2021-100288",
+    "citation": "Song, Eric, et al. “Divergent and self-reactive immune responses in the CNS of COVID-19 patients with neurological symptoms.” Cell Reports Medicine, vol. 2, no. 5, May 2021, article 100288. https://doi.org/10.1016/j.xcrm.2021.100288.",
+    "doi": "10.1016/j.xcrm.2021.100288",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/33969321/",
+    "publisher_link": "https://doi.org/10.1016/j.xcrm.2021.100288"
+  },
+  {
     "publication_id": "doi-10-1016-j-xcrm-2021-100321",
     "citation": "Wong, Andrew Kam Ho, et al. “Broad Auto-Reactive IgM Responses Are Common in Critically Ill Patients, Including Those with COVID-19.” Cell Reports. Medicine, vol. 2, no. 6, June 2021, p. 100321. PubMed, https://doi.org/10.1016/j.xcrm.2021.100321.",
     "doi": "10.1016/j.xcrm.2021.100321",

@@ -16898,5 +16898,74 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000267",
+    "record_type": "DATASET",
+    "title": "Divergent and self-reactive immune responses in the CNS of COVID-19 patients with neurological symptoms",
+    "summary": "Individuals with coronavirus disease 2019 (COVID-19) frequently develop neurological symptoms, but the biological underpinnings of these phenomena are unknown. Through single-cell RNA sequencing (scRNA-seq) and cytokine analyses of cerebrospinal fluid (CSF) and blood from individuals with COVID-19 with neurological symptoms, we find compartmentalized, CNS-specific T cell activation and B cell responses. All affected individuals had CSF anti-severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) antibodies whose target epitopes diverged from serum antibodies. In an animal model, we find that intrathecal SARS-CoV-2 antibodies are present only during brain infection and not elicited by pulmonary infection. We produced CSF-derived monoclonal antibodies from an individual with COVID-19 and found that these monoclonal antibodies (mAbs) target antiviral and antineural antigens, including one mAb that reacted to spike protein and neural tissue. CSF immunoglobulin G (IgG) from 5 of 7 patients showed antineural reactivity. This immune survey reveals evidence of a compartmentalized immune response in the CNS of individuals with COVID-19 and suggests a role of autoimmunity in neurologic sequelae of COVID-19.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Cerebrospinal fluid",
+      "Plasma"
+    ],
+    "conditions": [
+      {
+        "name": "COVID-19 with neurological symptoms",
+        "n": 7
+      },
+      {
+        "name": "Uninfected control",
+        "n": 6
+      }
+    ],
+    "total_sample_n": 13,
+    "available_metadata": [
+      "case history",
+      "neurological symptoms",
+      "COVID-19 status",
+      "CSF versus plasma compartment"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 731724
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "S-EPMC8091032",
+        "PMC8091032",
+        "10.17632/9bn9wgk5d3.2"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.17632/9bn9wgk5d3.2",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1016-j-xcrm-2021-100288",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "significant"
+      ],
+      "notes": "The BioStudies S-EPMC8091032 record indexes the article rather than an independent raw assay dataset. The related public Mendeley Data DOI 10.17632/9bn9wgk5d3.2 (version 2) provides Data S4 as a PDF of PhIP-seq heatmaps, supporting limited processed results availability; sample-by-peptide counts, raw PhIP-seq FASTQs and numeric quantitative enrichment matrices were not verified in that deposit. The article reports 6 acute COVID-19 cases in the initial cohort and adds a seventh post-COVID neurological case for autoantibody screening. Six control CSF specimens are explicitly compared with seven COVID-19 CSF samples for antineural tissue immunostaining; hence 7+6=13 participants represent the confirmed extended CSF autoantibody-screen cohort, but the precise per-assay PhIP-seq/serum sample manifest and technical replicate counts were not verified. Three control CSF specimens were collected before the pandemic and three were newly recruited; one newly recruited participant was hospitalized for falls and may not satisfy a strict healthy-control definition, hence use uninfected control, not healthy control. Another 8 published controls were reused for single-cell RNA sequencing and are not additional antibodyome participants. Antineural CSF IgG staining was positive in 5 of 7 COVID-19 cases; this is a result, not a condition count. The PhIP-seq library has 731,724 overlapping 49-aa human peptides. The manuscript uses complementary tissue immunostaining, IP-MS, and virus-targeted antibody assays; the specified platform here is pan-human proteome PhIP-seq, without falsely treating scRNA-seq SRA PRJNA717310 or IP-MS PXD025016 as deposited PhIP-seq data. The recruitment site was Yale New Haven Hospital and local controls in the United States. Supplementary clinical case histories (Data S1) and CSF controls (Table S2) are publicly described, but no verified joint sample-level manifest links all descriptors to PhIP-seq output. The public Mendeley material provides qualitative/visual processed PhIP-seq results rather than validated raw quantification. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC8091032/ ; https://pubmed.ncbi.nlm.nih.gov/33969321/ ; https://data.mendeley.com/datasets/9bn9wgk5d3/2 ; https://doi.org/10.1016/j.xcrm.2021.100288 ."
+    },
+    "provenance": {
+      "seed_id": "direct-s-epmc8091032",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
