@@ -16746,5 +16746,74 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000265",
+    "record_type": "DATASET",
+    "title": "A Comprehensive Phenotypic and Functional Immune Analysis Unravels Circulating Anti–Phospholipase A2 Receptor Antibody Secreting Cells in Membranous Nephropathy Patients",
+    "summary": "Introduction: Primary membranous nephropathy (MN) is characterized by the presence of antipodocyte antibodies, but studies describing phenotypic and functional abnormalities in circulating lymphocytes are limited. Methods: We analyzed 68 different B- and T-cell subsets using flow cytometry in 30 MN patients (before initiating immunosuppression) compared with 31 patients with non–immune-mediated chronic kidney disease (CKD) and 12 healthy individuals. We also measured 19 serum cytokines in MN patients and in healthy controls. Lastly, we quantified the ex vivo production of phospholipase A2 receptor (PLA2R)-specific IgG by plasmablasts (measuring antibodies in culture supernatants and by the newly developed FluoroSpot assay [AutoImmun Diagnostika, Strasberg, Germany]) and assessed the circulating antibody repertoire by phage immunoprecipitation sequencing (PhIP-Seq).Results: After adjusting for multiple testing, plasma cells and regulatory B cells (BREG) were significantly higher (P < 0.05) in MN patients compared with both control groups. The percentages of circulating plasma cells correlated with serum anti-PLA2R antibody levels (P = 0.042) and were associated with disease activity. Ex vivo–expanded PLA2R-specific IgG-producing plasmablasts generated from circulating PLA2R-specific memory B cells (mBCs) correlated with serum anti-PLA2R IgG antibodies (P < 0.001) in MN patients. Tumor necrosis factor-α (TNF-α) was the only significantly increased cytokine in MN patients (P < 0.05), whereas there was no significant difference across study groups in the autoantibody and antiviral antibody repertoire. Conclusion: This extensive phenotypic and functional immune characterization shows that autoreactive plasma cells are present in the circulation of MN patients, providing a new therapeutic target and a candidate biomarker of disease activity.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Primary membranous nephropathy",
+        "n": 33
+      },
+      {
+        "name": "Non–immune-mediated chronic kidney disease",
+        "n": 53
+      },
+      {
+        "name": "Healthy control",
+        "n": 10
+      }
+    ],
+    "total_sample_n": 96,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 259345
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "S-EPMC7569696",
+        "PMC7569696"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.1016/j.ekir.2020.07.028",
+    "related_atlas_ids": [],
+    "country": [
+      "Italy",
+      "Spain"
+    ],
+    "publication_id": "doi-10-1016-j-ekir-2020-07-028",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "significant",
+        "differential_expression"
+      ],
+      "notes": "The requested BioStudies Europe PMC accession S-EPMC7569696 is a publication-linked record (PMCID PMC7569696), not a demonstrated independent PhIP-Seq deposition. For antibody repertoire profiling the Results explicitly report 33 membranous nephropathy, 53 non-immune-mediated CKD, and 10 healthy controls (96 serum IgG specimens), distinct from the main flow-cytometry cohort (30 MN, 31 CKD, 12 healthy). Human proteome PhIP-Seq employed the human90 library (259345 overlapping 90-aa peptides); viral PhIP-Seq employed VirScan (93904 overlapping 56-aa peptides). The public supplementary Excel file mmc2.xlsx (Table S3) contains autoantigen and viral antigen PhIP-Seq hits. It does not establish that raw FASTQ or a complete quantitative peptide-by-sample matrix is deposited; downloadable content is conservatively tagged processed. The paper includes Table 1 clinical descriptors for the flow-cytometry cohort; mapping these fields to all 96 PhIP-Seq specimens is unverified, so available_metadata is conservatively empty. The recruitment of MN samples for the main cohort occurred in Bologna, Italy (n=16), and Pamplona, Spain (n=14); the origins of the additional PhIP-Seq controls are not fully specified. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC7569696/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7569696/bin/mmc2.xlsx ; https://doi.org/10.1016/j.ekir.2020.07.028"
+    },
+    "provenance": {
+      "seed_id": "direct-s-epmc7569696",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
