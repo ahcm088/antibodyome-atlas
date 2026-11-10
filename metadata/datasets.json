@@ -16549,5 +16549,114 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000263",
+    "record_type": "DATASET",
+    "title": "An engineered human cardiac tissue model reveals contributions of systemic lupus erythematosus autoantibodies to myocardial injury",
+    "summary": "Systemic lupus erythematosus (SLE) is a heterogenous autoimmune disease that affects multiple organs, including the heart. The mechanisms of myocardial injury in SLE remain poorly understood. In this study, we engineered human cardiac tissues and cultured them with IgG from patients with SLE, with and without myocardial involvement. IgG from patients with elevated myocardial inflammation exhibited increased binding to apoptotic cells within cardiac tissues subjected to stress, whereas IgG from patients with systolic dysfunction exhibited enhanced binding to the surface of live cardiomyocytes. Functional assays and RNA sequencing revealed that, in the absence of immune cells, IgG from patients with systolic dysfunction altered cellular composition, respiration and calcium handling. Phage immunoprecipitation sequencing (PhIP-seq) confirmed distinctive IgG profiles between patient subgroups. Coupling IgG profiling with cell surfaceome analysis identified four potential pathogenic autoantibodies that may directly affect the myocardium. Overall, these insights may improve patient risk stratification and inform the development of new therapeutic strategies.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Systemic lupus erythematosus without myocardial inflammation (Myo-)",
+        "n": 3
+      },
+      {
+        "name": "Systemic lupus erythematosus with myocardial inflammation without systolic dysfunction (Myo+SD-)",
+        "n": 4
+      },
+      {
+        "name": "Systemic lupus erythematosus with myocardial inflammation and systolic dysfunction (Myo+SD+)",
+        "n": 4
+      },
+      {
+        "name": "Healthy control",
+        "n": 3
+      }
+    ],
+    "total_sample_n": 14,
+    "available_metadata": [
+      "myocardial inflammation",
+      "systolic dysfunction",
+      "study ID",
+      "age",
+      "sex",
+      "level of care",
+      "disease duration",
+      "FDG uptake (SUVmax)",
+      "left ventricular ejection fraction",
+      "QTc interval",
+      "troponin",
+      "ACR criteria",
+      "SLEDAI-2K",
+      "erythrocyte sedimentation rate (ESR)",
+      "C-reactive protein (CRP)",
+      "complement C3",
+      "complement C4",
+      "anti-dsDNA antibody",
+      "anti-SSA/Ro antibody",
+      "anti-SSB/La antibody",
+      "anti-Smith antibody",
+      "anti-beta-2-glycoprotein I IgG",
+      "anti-beta-2-glycoprotein I IgM",
+      "anticardiolipin IgG",
+      "anticardiolipin IgM",
+      "HbA1c",
+      "systolic blood pressure",
+      "diastolic blood pressure",
+      "body mass index (BMI)",
+      "total cholesterol",
+      "triglycerides",
+      "HDL cholesterol",
+      "LDL cholesterol"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 476675
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "S-EPMC10979865",
+        "S-EPMC11399098",
+        "PMC10979865",
+        "PMC11399098",
+        "10.6084/m9.figshare.24415513"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.6084/m9.figshare.24415513",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1038-s44161-024-00525-w",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "significant",
+        "counts",
+        "z_score"
+      ],
+      "notes": "The supplied accession S-EPMC10979865 corresponds to the March 2024 preprint (PMCID PMC10979865, DOI 10.1101/2024.03.07.583787), later published as Fleischer et al., Nature Cardiovascular Research 3:1123–1139 (2024), DOI 10.1038/s44161-024-00525-w (PMID 39195859; PMCID PMC11399098). The publication record and dataset_link cite the peer-reviewed version; both versions describe the same study and must not become separate independent atlas datasets. The 11 SLE patients comprise Myo- n=3, Myo+SD- n=4, Myo+SD+ n=4; 3 healthy controls were used in the paper (14 unique human serum donors altogether). These are patient-level counts from the published Table 1 and figure legends, not a verified sample manifest of the PhIP-seq runs; the number of distinct samples included in the PhIP-seq analysis is 29 (BLK=4, Lib=1, M=25). PhIP-seq assays were conducted in duplicate using a Human PhIP-seq library representing the human proteome and Illumina NextSeq 50bp sequencing. The publication also investigates engineered cardiac tissues, RNA-seq (GSE227571) and surfaceome mass spectrometry; GSE227571 is for RNA-seq, not an independent deposited antibodyome dataset, and is not entered as the PhIP-seq accession. Published Supplementary Table 4 contains differential PhIP-seq peptide reactivity and per-patient/healthy-control z-scores for selected heart targets, providing publicly obtainable processed significant/z_score data. The paper states original datasets are available from corresponding author on reasonable request. Raw PhIP-seq read-count matrix and PhIP-seq z-score matrix are available in FigShare https://doi.org/10.6084/m9.figshare.24415513, although with only numeric ID of each peptide and sample. Published Table 1 contains patient-level clinical descriptors, but no independently verified downloadable per-sample clinical manifest is attached to PhIP-seq data. Clinical samples are from the Columbia University Lupus Cohort (United States). Primary sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10979865/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11399098/ ; https://doi.org/10.1038/s44161-024-00525-w ."
+    },
+    "provenance": {
+      "seed_id": "direct-s-epmc10979865",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
