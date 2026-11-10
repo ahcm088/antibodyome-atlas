@@ -16658,5 +16658,93 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000264",
+    "record_type": "PAPER",
+    "title": "Anti-SARS-CoV-2 and Autoantibody Profiles in the Cerebrospinal Fluid of 3 Teenaged Patients With COVID-19 and Subacute Neuropsychiatric Symptoms",
+    "summary": "Importance:  Neuropsychiatric manifestations of COVID-19 have been reported in the pediatric population. Objective:  To determine whether anti–SARS-CoV-2 and autoreactive antibodies are present in the cerebrospinal fluid (CSF) of pediatric patients with COVID-19 and subacute neuropsychiatric dysfunction. Design, Setting, and Participants:  This case series includes 3 patients with recent SARS-CoV-2 infection as confirmed by reverse transcriptase–polymerase chain reaction or IgG serology with recent exposure history who were hospitalized at the University of California, San Francisco Benioff Children’s Hospital and for whom a neurology consultation was requested over a 5-month period in 2020. During this period, 18 total children were hospitalized and tested positive for acute SARS-CoV-2 infection by reverse transcriptase–polymerase chain reaction or rapid antigen test. Main Outcomes and Measures:  Detection and characterization of CSF anti–SARS-CoV-2 IgG and antineural antibodies. Results:  Of 3 included teenaged patients, 2 patients had intrathecal anti–SARS-CoV-2 antibodies. CSF IgG from these 2 patients also indicated antineural autoantibodies on anatomic immunostaining. Autoantibodies targeting transcription factor 4 (TCF4) in 1 patient who appeared to have a robust response to immunotherapy were also validated. Conclusions and Relevance:  Pediatric patients with COVID-19 and prominent subacute neuropsychiatric symptoms, ranging from severe anxiety to delusional psychosis, may have anti–SARS-CoV-2 and antineural antibodies in their CSF and may respond to immunotherapy.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Cerebrospinal fluid",
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Recent SARS-CoV-2 infection with subacute neuropsychiatric symptoms",
+        "n": 3
+      }
+    ],
+    "total_sample_n": 3,
+    "available_metadata": [
+      "age",
+      "hospital status",
+      "ventilation",
+      "absolute neutrophil count",
+      "absolute lymphocyte count",
+      "albumin",
+      "C-reactive protein",
+      "erythrocyte sedimentation rate",
+      "procalcitonin",
+      "D-dimer",
+      "ferritin",
+      "lactate dehydrogenase",
+      "neurologic symptoms",
+      "time from SARS-CoV-2 infection to neurologic symptoms",
+      "time from neurologic symptom onset to lumbar puncture",
+      "COVID-19 treatment",
+      "neurologic treatment",
+      "outcome",
+      "comorbidities",
+      "neuroimaging",
+      "EEG",
+      "CSF white blood cell count",
+      "CSF protein",
+      "CSF oligoclonal bands",
+      "CSF IgG index",
+      "SARS-CoV-2 RT-PCR status",
+      "SARS-CoV-2 IgG status"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 413611
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "S-EPMC8546622",
+        "PMC8546622",
+        "PMID:34694339"
+      ]
+    },
+    "dataset_link": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2785032",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1001-jamaneurol-2021-3821",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "significant"
+      ],
+      "notes": "The supplied BioStudies/Europe PMC accession S-EPMC8546622 points to the publication-associated record for Bartley et al., JAMA Neurology 2021, DOI 10.1001/jamaneurol.2021.3821, PMID 34694339, PMCID PMC8546622, and is not independently verified as a downloadable antibody-profiling dataset. The case series has 3 teenaged patients with recent COVID-19 and subacute neuropsychiatric symptoms, not 18: 18 is the hospital-wide count of pediatric COVID-19 admissions during the ascertainment interval, not the autoantibody study cohort. All 3 cases underwent CSF antibody investigation using SARS-CoV-2 Luminex, neural immunostaining and human PhIP-seq; patient 2 had repeated CSF sampling, so sample aliquots and sequencing runs exceed unique subjects. The publication also compares selected PhIP-seq peptide counts with CSF from 66 pediatric patients with other neurological diseases (POND); these are external comparator samples rather than additional patients recruited into the 3-person COVID-19 case series, and are excluded from total_sample_n=3. Whether all 66 comparator profiles form a separately deposited/reusable assay dataset cannot be verified from the publication. The paper uses human phage-display immunoprecipitation sequencing (human peptidome) and a bead-based Luminex SARS-CoV-2 antigen serology assay; pre-existing generic atlas platform IDs are reused because a unique manufacturer/library design version and study-specific protein count were not verified. The 17 autoantigens enriched for patient 1 and 18 for patient 2 are results/hits, not the library protein count. Clinical and paraclinical descriptors in the published patient-level Table are included in available_metadata, but this does not establish a downloadable dataset linked by sample ID. No independent raw or processed PhIP-seq/serology matrix accession, supplementary machine-readable sample-level assay data, or explicit author-upon-request policy was verified. Primary sources: https://jamanetwork.com/journals/jamaneurology/fullarticle/2785032 ; https://pubmed.ncbi.nlm.nih.gov/34694339/ ; https://www.ebi.ac.uk/biostudies/europepmc/studies/S-EPMC8546622 ."
+    },
+    "provenance": {
+      "seed_id": "direct-s-epmc8546622",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
