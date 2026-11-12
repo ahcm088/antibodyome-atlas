@@ -17036,5 +17036,78 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000269",
+    "record_type": "DATASET",
+    "title": "Cystic fibrosis autoantibody signatures associate with Staphylococcus aureus lung infection or cystic fibrosis-related diabetes",
+    "summary": "Introduction: While cystic fibrosis (CF) lung disease is characterized by persistent inflammation and infections and chronic inflammatory diseases are often accompanied by autoimmunity, autoimmune reactivity in CF has not been studied in depth. Methods: In this work we undertook an unbiased approach to explore the systemic autoantibody repertoire in CF using autoantibody microarrays. Results and discussion: Our results show higher levels of several new autoantibodies in the blood of people with CF (PwCF) compared to control subjects. Some of these are IgA autoantibodies targeting neutrophil components or autoantigens linked to neutrophil-mediated tissue damage in CF. We also found that people with CF with higher systemic IgM autoantibody levels have lower prevalence of S. aureus infection. On the other hand, IgM autoantibody levels in S. aureus-infected PwCF correlate with lung disease severity. Diabetic PwCF have significantly higher levels of IgA autoantibodies in their circulation compared to nondiabetic PwCF and several of their IgM autoantibodies associate with worse lung disease. In contrast, in nondiabetic PwCF blood levels of IgA autoantibodies correlate with lung disease. We have also identified other autoantibodies in CF that associate with P. aeruginosa airway infection. In summary, we have identified several new autoantibodies and associations of autoantibody signatures with specific clinical features in CF.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Cystic fibrosis",
+        "n": 34
+      },
+      {
+        "name": "Healthy control",
+        "n": 26
+      },
+      {
+        "name": "Rheumatoid arthritis",
+        "n": 9
+      },
+      {
+        "name": "Systemic lupus erythematosus",
+        "n": 10
+      }
+    ],
+    "total_sample_n": 79,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG",
+      "IgM",
+      "IgA",
+      "IgE"
+    ],
+    "platforms": [
+      {
+        "platform_id": "utsw-medical-center-autoantigen-array",
+        "n_proteins_reported": 117
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5061/dryad.3bk3j9kr1"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.5061/dryad.3bk3j9kr1",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-3389-fimmu-2023-1151422",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "normalized"
+      ],
+      "notes": " The publisher full article (PMCID PMC10519797, PMID 37767091) reports serum autoantigen microarray analysis of 34 participants with cystic fibrosis, 26 healthy controls, 9 with rheumatoid arthritis, and 10 with systemic lupus erythematosus (79 unique participants; Table 1 and Figure 1). The custom UTSW autoantigen protein microarray screened 117 antigen targets and 8 controls, for IgG, IgM, IgA and IgE in both noncitrullinated and enzymatically citrullinated versions. The n_proteins_reported=117 denotes antigen targets/features as described by the paper. The pre-existing platform_id utsw-medical-center-autoantigen-array is reused on the basis of the named University of Texas Southwestern Medical Center autoantigen array; identity of this particular 117-antigen customized design with any other atlas entry using that generic platform has not been demonstrated. Dryad DOI 10.5061/dryad.3bk3j9kr1 lists six downloadable XLSX files containing IgG, IgM, IgA and IgE autoantibody scores, signal and signal-to-noise values; readme reports background subtraction, normalization to internal controls and calculated log2 Ab-scores. Thus availability is confirmed for processed/normalized data, not for raw GenePix image files or raw scanner output. The paper reports aggregate age/sex (Table 1) and CF subgroup traits (Table 2), including FEV1% predicted, S. aureus/MRSA/MSSA, P. aeruginosa, F508del allele number, CF-related diabetes, pancreatic exocrine insufficiency and musculoskeletal pain, but individual-level matching of those variables to the deposited assay sample IDs was not confirmed. Participant samples originated from recruitment sites in the United States: Emory CF repository (CF), University of Georgia (healthy controls), University of Alabama at Birmingham (RA), and University of Michigan (SLE). Primary sources: https://datadryad.org/dataset/doi:10.5061/dryad.3bk3j9kr1 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10519797/ ; https://doi.org/10.3389/fimmu.2023.1151422 ."
+    },
+    "provenance": {
+      "seed_id": "direct-dryad-10-5061-dryad-3bk3j9kr1",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-10",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
