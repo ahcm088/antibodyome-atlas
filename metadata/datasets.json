@@ -17338,5 +17338,76 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000273",
+    "record_type": "DATASET",
+    "title": "An autoantibody signature predictive for multiple sclerosis",
+    "summary": "Although B cells are implicated in multiple sclerosis (MS) pathophysiology, a predictive or diagnostic autoantibody remains elusive. In this study, the Department of Defense Serum Repository (DoDSR), a cohort of over 10 million individuals, was used to generate whole-proteome autoantibody profiles of hundreds of patients with MS (PwMS) years before and subsequently after MS onset. This analysis defines a unique cluster in approximately 10% of PwMS who share an autoantibody signature against a common motif that has similarity with many human pathogens. These patients exhibit antibody reactivity years before developing MS symptoms and have higher levels of serum neurofilament light (sNfL) compared to other PwMS. Furthermore, this profile is preserved over time, providing molecular evidence for an immunologically active preclinical period years before clinical onset. This autoantibody reactivity was validated in samples from a separate incident MS cohort in both cerebrospinal fluid and serum, where it is highly specific for patients eventually diagnosed with MS. This signature is a starting point for further immunological characterization of this MS patient subset and may be clinically useful as an antigen-specific biomarker for high-risk patients with clinically or radiologically isolated neuroinflammatory syndromes.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum",
+      "Cerebrospinal fluid"
+    ],
+    "conditions": [
+      {
+        "name": "Multiple sclerosis",
+        "n": 354
+      },
+      {
+        "name": "healthy control",
+        "n": 250
+      },
+      {
+        "name": "healthy or non-MS control",
+        "n": 22
+      }
+    ],
+    "total_sample_n": 626,
+    "available_metadata": [
+      "study cohort",
+      "disease group"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 490834
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "https://github.com/UCSF-Wilson-Lab/MS_DoD_and_ORIGINS_study_data"
+      ]
+    },
+    "dataset_link": "https://github.com/UCSF-Wilson-Lab/MS_DoD_and_ORIGINS_study_data",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1038-s41591-024-02938-3",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "normalized",
+        "counts"
+      ],
+      "notes": "Curated for review from Zamecnik et al., Nature Medicine (2024), DOI 10.1038/s41591-024-02938-3. COUNTS: DoDSR = 250 MS and 250 age/sex/race-matched controls (500 unique participants), each intended to provide pre-onset and post-onset (or matched) serum; these longitudinal specimens must not be counted as additional people. Three DoDSR PhIP-seq libraries failed QC (two post-onset MS and one second-timepoint control), so planned 1000 libraries is not 1000 QC-passing measurements. ORIGINS: article Results text says 103 RRMS cases plus 14 ORIGINS OND and nine additional OND, while Extended Data Table 2 gives MS n=104 and OND n=22. The latter are used as main-condition counts provisionally (104+22=126), resulting in 626 nominal unique primary-cohort participants (500+126), subject to one-person discrepancy. Fig. 5/Extended Data Fig. 7 reports n=104 MS paired CSF and serum, OND CSF n=42 and OND serum n=22; counts reflect assay measurements, not new unique persons. ORIGINS also uses 22 non-MS/healthy CSF biobank reference samples and 95 New York Blood Center serum reference donors for baseline comparisons. Their overlap with 22 OND and additional controls has not been reconciled; those external reference donors are NOT included in total_sample_n. ASSAY: T7 whole-human-proteome PhIP-Seq on serum and CSF; Luminex IgG-specific validation of six motif peptides. PhIP-seq captures via protein A/G used for IgG purification, and IgG is directly shown in validation. n_proteins_reported=151 describes the study-specific filtered 192-peptide signature panel (151 proteins), NOT entire library coverage; full assayed protein count is unconfirmed. DATA: study authors explicitly deposit processed PhIP-Seq read-per-100000 (RPK/rpK) tables and Luminex count tables in their public GitHub repository (rpk_count_tables.tar.gz and luminex_count_tables.tar.gz). Direct extraction and examination of the tarball internal sample identifiers was not performed, therefore specific sample-level metadata linkage, exact replicate count and any raw FASTQ availability are unverified; do not claim raw data. RPK is normalized, not raw counts. METADATA: article describes demographics, matched dates, MS subtype, age, sex, race/ethnicity, disease duration, disability (EDSS/DSS), disease/onset timing, and clinical diagnosis, but whether the deposited sample-level tables include linkable columns beyond sample ID/condition is not established. PRIMARY SOURCES: https://pmc.ncbi.nlm.nih.gov/articles/PMC11980355/ ; https://www.nature.com/articles/s41591-024-02938-3 ; https://github.com/UCSF-Wilson-Lab/MS_DoD_and_ORIGINS_study_data ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1038-s41591-024-02938-3",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-13",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
