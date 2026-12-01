@@ -17109,5 +17109,85 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000270",
+    "record_type": "DATASET",
+    "title": "Autoantibody landscapes in Long COVID with neurological symptoms show heterogeneity without a shared disease signature",
+    "summary": "Background: Neurological Long COVID (n-LC) includes persistent cognitive and autonomic symptoms after SARS-CoV-2 infection. Prior studies of post-COVID conditions have described diverse humoral autoreactivity. It remains unclear whether n-LC is associated with a consistent CNS-directed humoral signature. Methods: We performed a cross-cohort case-control analysis to detect autoantibodies in cerebrospinal fluid (CSF) and serum from n-LC participants. In the Yale COVID Mind Study cohort, CSF from n-LC participants and pre-pandemic and recovered controls was assessed using mouse brain immunofluorescence and proteome-wide phage immunoprecipitation sequencing (PhIP-Seq), followed by supervised modeling and orthogonal validation assays. In the Epidemiology, Immunology, and Clinical Characteristics of Emerging Infectious Diseases with Pandemic Potential (IDCRP EPICC) cohort, post-COVID sera collected prior to iPhone- or iPad-based cognitive screening were profiled by PhIP-Seq and compared between participants with and without cognitive impairment. Results: CSF immunoreactivity on mouse brain tissue was observed in both n-LC and controls, with similar overall frequencies. PhIP-Seq identified sparse, patient-specific peptide reactivities to nuclear and neuronal proteins in CSF and serum. Supervised models provided limited discrimination between cases and controls. Candidate autoantigens had limited disease specificity on orthogonal testing. EPICC serum autoantibody profiling similarly failed to distinguish individuals with and without cognitive impairment. Conclusions: Across cohorts and compartments, n-LC was not associated with a shared CNS-directed autoantibody signature using the approaches employed. Observed heterogeneity may reflect biological diversity, although limited statistical power to detect a shared response cannot be excluded.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Cerebrospinal fluid",
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Neurological Long COVID",
+        "n": 31
+      },
+      {
+        "name": "Recovered post-COVID control without Long COVID symptoms",
+        "n": 7
+      },
+      {
+        "name": "Pre-pandemic Never-COVID healthy control",
+        "n": 22
+      },
+      {
+        "name": "Post-COVID cognitive impairment (BRACE+)",
+        "n": 29
+      },
+      {
+        "name": "Post-COVID without cognitive impairment (BRACE-)",
+        "n": 44
+      },
+      {
+        "name": "Pre-pandemic healthy blood donor control",
+        "n": 40
+      }
+    ],
+    "total_sample_n": 173,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 731724
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5061/dryad.kprr4xhkt"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.5061/dryad.kprr4xhkt",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1172-jci-insight-207122",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "normalized",
+        "significant"
+      ],
+      "notes": "Curated from the user-supplied Chakravarty et al. JCI Insight 2026 manuscript (doi:10.1172/jci.insight.207122). Two study cohorts: Yale COVID Mind n=60 unique participants (neurological Long COVID n=31; recovered controls n=7; pre-pandemic Never-COVID healthy controls n=22), and IDCRP EPICC n=73 post-COVID participants (BRACE+ n=29; BRACE- n=44), plus n=40 independent pre-pandemic healthy blood-bank donors. Thus 173 unique participants under six mutually exclusive categories are represented by total_sample_n. IMPORTANT: the EPICC analyses additionally used 12 pre-infection serum specimens from the very same 73 post-COVID participants (BRACE+ n=4, BRACE- n=8); these are repeated individuals, not additional participants. EPICC comprises 125 post-COVID/pre-pandemic serum specimens (73+12+40) and 113 distinct people (73+40). Yale participants contributed CSF with paired serum, but the precise number of successfully profiled paired serum assays and complete sequencing-library count are not confirmed from the manuscript. Accordingly, 173 is a unique-person count, NOT a count of PhIP-Seq assays, biospecimens, paired aliquots or technical replicates. PhIP-Seq explicitly performed on Yale CSF from 31 n-LC cases and 22 Never-COVID controls; the seven recovered Yale control CSFs were collected and appear in comparisons, but direct inclusion in every PhIP-Seq analysis should be checked in deposited matrices. All PhIP-Seq samples were run in duplicate. Library comprises approximately 731,724 overlapping 49-aa human-proteome peptides, not a verified count of distinct proteins. Phage enrichment uses Protein A and G beads, used for IgG selection, and antibody IgG was explicitly measured in orthogonal tissue staining and Luminex. Dryad DOI 10.5061/dryad.kprr4xhkt provides normalized peptide reads per 100,000 (rpK) matrices yale_nLC_and_control_rpk_matrix.csv and idcrp_epicc_RPK.csv, plus patient peptide hit summaries. rpK counts are normalized and do NOT establish raw counts or FASTQ accessibility. Data content lists processed, normalized and significant only; no raw count claim. Recruitment via Yale and nine US military treatment facilities; additional 40 donors from a New York blood bank. Original article notes Supporting Data Values file. Data sources: user-uploaded full manuscript; https://doi.org/10.5061/dryad.kprr4xhkt ; https://doi.org/10.1172/jci.insight.207122 ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-5061-dryad-kprr4xhkt",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-12",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
