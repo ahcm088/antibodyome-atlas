@@ -17539,5 +17539,75 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000276",
+    "record_type": "DATASET",
+    "title": "Glutamate receptor δ2 serum antibodies in pediatric opsoclonus myoclonus ataxia syndrome",
+    "summary": "Objective: To identify neuronal surface antibodies in opsoclonus myoclonus ataxia syndrome (OMAS) using contemporary antigen discovery methodology. Methods: OMAS patient serum immunoglobulin G immunohistochemistry using age-equivalent rat cerebellar tissue was followed by immunoprecipitation, gel electrophoresis, and mass spectrometry. Data are available via ProteomeXchange (identifier PXD009578). This generated a list of potential neuronal surface cerebellar autoantigens. Live cell-based assays were used to confirm membrane-surface antigens and adsorb antigen-specific immunoglobulin Gs. The serologic results were compared to the clinical data. Results: Four of the 6 OMAS sera tested bound rat cerebellar sections. Two of these sera with similar immunoreactivities were used in immunoprecipitation experiments using cerebellum from postnatal rat pups (P18). Mass spectrometry identified 12 cell-surface proteins, of which glutamate receptor δ2 (GluD2), a predominately cerebellar-expressed protein, was found at a 3-fold-higher concentration than the other 11 proteins. Antibodies to GluD2 were identified in 14/16 (87%) OMAS samples, compared with 5/139 (5%) pediatric and 1/38 (2.6%) adult serum controls (p < 0.0001), and in 2/4 sera from patients with neuroblastoma without neurologic features. Adsorption of positive OMAS sera against GluD2-transfected cells substantially reduced but did not eliminate reactivity toward cerebellar sections. Conclusion: Autoantibodies to GluD2 are common in patients with OMAS, bind to surface determinants, and are potentially pathogenic.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Pediatric opsoclonus myoclonus ataxia syndrome (OMAS)",
+        "n": 2
+      },
+      {
+        "name": "Healthy control",
+        "n": 1
+      }
+    ],
+    "total_sample_n": 3,
+    "available_metadata": [
+      "age at disease onset",
+      "sex",
+      "tumour",
+      "GluD2 (1:50)",
+      "GluD2 follow-up sample",
+      "Other Abs",
+      "Immunotherapy"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "immunoprecipitation-coupled-to-lc-ms-ms",
+        "n_proteins_reported": 909
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5061/dryad.tq61224",
+        "PXD009578"
+      ]
+    },
+    "dataset_link": "https://proteomecentral.proteomexchange.org/ui?pxid=PXD009578",
+    "related_atlas_ids": [],
+    "country": [],
+    "publication_id": "doi-10-1212-wnl-0000000000006035",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "raw",
+        "significant"
+      ],
+      "notes": "SCOPE LIMITED TO ProteomeXchange/PRIDE PXD009578 antibody-mediated immunoprecipitation LC-MS/MS discovery data; excludes all GluD2 cell-based assay screening and Dryad supplementary clinical tables. The publication identifies two individual OMAS sera (one 5-year-old female and one 2-year-old male, both with neuroblastoma) and a pooled healthy-control serum preparation used for IP-MS. Thus total_sample_n=3 measured biological input preparations (2 individual OMAS sera plus 1 pooled healthy-control preparation), NOT 3 distinct individual donors. The report mentions control sera n=5 in the comparison, but does not document whether all 5 control donors were included in the pooled IP-MS input or identify the exact pool makeup; the healthy pool is counted as one experimental preparation, not five independent proteomic profiles. Exact number of separately acquired raw MS runs, gel fractions, or technical replicates in PXD009578 remains unverified from individual PRIDE file manifests. IgG-antigen complexes from human serum were immunoprecipitated against postnatal rat cerebellar tissue and measured on a Q Exactive mass spectrometer. The analysis isolated approximately 18,000 peptides mapped to several hundred proteins, then applied stringent antigen filters yielding 12 candidate surface-expressed neuronal proteins. Source platform ID immunoprecipitation-coupled-to-lc-ms-ms is pre-existing in metadata/platforms.json; no GluD2 live-cell platform is included. The source is a proteomics discovery dataset, not a high-throughput quantitative antibody-reactivity matrix. PXD record includes a PRIDE FTP archive and source paper states raw MS proteomics data deposited. References: https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD009578 ; https://doi.org/10.1212/WNL.0000000000006035 ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-5061-dryad-tq61224",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-16",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
