@@ -17257,5 +17257,86 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000272",
+    "record_type": "DATASET",
+    "title": "Lipidome modulation by dietary omega-3 polyunsaturated fatty acid supplementation or selective soluble epoxide hydrolase inhibition suppresses rough LPS-accelerated glomerulonephritis in lupus-prone mice",
+    "summary": "Introduction: Lipopolysaccharide (LPS)-accelerated autoimmune glomerulonephritis (GN) in NZBWF1 mice is a preclinical model potentially applicable for investigating lipidome-modulating interventions against lupus. LPS can be expressed as one of two chemotypes: smooth LPS (S-LPS) or rough LPS (R-LPS) which is devoid of O-antigen polysaccharide sidechain. Since these chemotypes differentially affect toll-like receptor 4 (TLR4)-mediated immune cell responses, these differences may influence GN induction. Methods: We initially compared the effects of subchronic intraperitoneal (i.p.) injection for 5 wk with 1) Salmonella S-LPS, 2) Salmonella R-LPS, or 3) saline vehicle (VEH) (Study 1) in female NZBWF1 mice. Based on the efficacy of R-LPS in inducing GN, we next used it to compare the impact of two lipidome-modulating interventions, ω-3 polyunsaturated fatty acid (PUFA) supplementation and soluble epoxide hydrolase (sEH) inhibition, on GN (Study 2). Specifically, effects of consuming ω-3 docosahexaenoic acid (DHA) (10 g/kg diet) and/or the sEH inhibitor 1-(4-trifluoro-methoxy-phenyl)-3-(1-propionylpiperidin-4-yl) urea (TPPU) (22.5 mg/kg diet ≈ 3 mg/kg/day) on R-LPS triggering were compared. Results: In Study 1, R-LPS induced robust elevations in blood urea nitrogen, proteinuria, and hematuria that were not evident in VEH- or S-LPS-treated mice. R-LPS-treated mice further exhibited kidney histopathology including robust hypertrophy, hyperplasia, thickened membranes, lymphocytic accumulation containing B and T cells, and glomerular IgG deposition consistent with GN that was not evident in VEH- or SLPS-treated groups. R-LPS but not S-LPS induced spleen enlargement with lymphoid hyperplasia and inflammatory cell recruitment in the liver. In Study 2, resultant blood fatty acid profiles and epoxy fatty acid concentrations reflected the anticipated DHA- and TPPU-mediated lipidome changes, respectively. The relative rank order of R-LPS-induced GN severity among groups fed experimental diets based on proteinuria, hematuria, histopathologic scoring, and glomerular IgG deposition was: VEH/CON< R-LPS/DHA ≈ R-LPS/TPPU<<< R-LPS/TPPU+DHA ≈ R-LPS/CON. In contrast, these interventions had modest-to- negligible effects on R-LPS-induced splenomegaly, plasma antibody responses, liver inflammation, and inflammation-associated kidney gene expression. Discussion: We show for the first time that absence of O-antigenic polysaccharide in R-LPS is critical to accelerated GN in lupus-prone mice. Furthermore, intervention by lipidome modulation through DHA feeding or sEH inhibition suppressed R-LPS-induced GN; however, these ameliorative effects were greatly diminished upon combining the treatments.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "sample_tissue": [
+      "Plasma"
+    ],
+    "conditions": [
+      {
+        "name": "Vehicle + control diet (VEH/CON)",
+        "n": 1
+      },
+      {
+        "name": "Rough LPS + control diet (R-LPS/CON)",
+        "n": 1
+      },
+      {
+        "name": "Rough LPS + DHA diet (R-LPS/DHA)",
+        "n": 1
+      },
+      {
+        "name": "Rough LPS + TPPU diet (R-LPS/TPPU)",
+        "n": 1
+      },
+      {
+        "name": "Rough LPS + TPPU and DHA diet (R-LPS/TPPU+DHA)",
+        "n": 1
+      }
+    ],
+    "total_sample_n": 5,
+    "available_metadata": [
+      "experimental group",
+      "diet",
+      "rough LPS exposure",
+      "DHA supplementation",
+      "TPPU supplementation"
+    ],
+    "ig_type": [
+      "IgG",
+      "IgM"
+    ],
+    "platforms": [
+      {
+        "platform_id": "genecopoeia-omicsarray-systemic-autoimmune-associated-antigen-array-pa001",
+        "n_proteins_reported": 120
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5061/dryad.h44j0zppx"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.5061/dryad.h44j0zppx",
+    "related_atlas_ids": [],
+    "country": [
+      ""
+    ],
+    "publication_id": "doi-10-3389-fimmu-2023-1124910",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "normalized"
+      ],
+      "notes": "This dataset consists of the Study 2 plasma autoantigen-array experiment, not the separate Study 1 LPS-chemotype experiment or the plasma oxylipin and kidney expression datasets. IMPORTANT POOLED-SAMPLE DESIGN: authors state that all plasma samples within experimental groups were pooled prior to analysis. Study 2 included five groups of eight female NZBWF1 mice each (40 contributing mice in total), but only one composite plasma pool per group was assayed, so total_sample_n=5 and each conditions[].n=1 denote pooled analytical specimens, NOT mice or biological replicates. Study 2 groups: VEH/CON, R-LPS/CON, R-LPS/DHA, R-LPS/TPPU, and R-LPS/TPPU+DHA. DHA diet 10 g/kg, TPPU diet 22.5 mg/kg; R-LPS by intraperitoneal injection; mice euthanized at 13 weeks. Platform is GeneCopoeia OmicsArray Systemic Autoimmune-associated Antigen Array PA001, a nitrocellulose planar array with 120 purified antigens and 8 controls. The number 120 counts array antigen features and may not equal unique proteins. IgG and IgM were detected in pooled plasma; these are not individual-animal autoantibody profiles. Dryad public deposits Dryad_File_2_-_Plasma_IgG_NSI-SBR-SNR-ABS_Data.xlsx and Dryad_File_3_-_Plasma_IgM_NSI-SBR-SNR-ABS_Data.xlsx, whose names indicate NSI, SBR, SNR and antibody-score measurements. Normalized signal intensity and derived antibody scores are established by the deposit methods; full raw microarray image files were not verified. Sample work occurred at Michigan State University (United States). Primary sources: https://datadryad.org/dataset/doi:10.5061/dryad.h44j0zppx ; https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1124910/full ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-5061-dryad-h44j0zppx",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-13",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
