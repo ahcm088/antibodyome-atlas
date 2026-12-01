@@ -17470,5 +17470,74 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000275",
+    "record_type": "DATASET",
+    "title": "Analysis of human total antibody repertoires in TIF1γ autoantibody positive dermatomyositis",
+    "summary": "We investigate the accumulated microbial and autoantigen antibody repertoire in adult-onset dermatomyositis patients sero-positive for TIF1γ (TRIM33) autoantibodies. We use an untargeted high-throughput approach which combines immunoglobulin disease-specific epitope-enrichment and identification of microbial and human antigens. We observe antibodies recognizing a wider repertoire of microbial antigens in dermatomyositis. Antibodies recognizing viruses and Poxviridae family species are significantly enriched. The identified autoantibodies recognise a large portion of the human proteome, including interferon regulated proteins; these proteins cluster in specific biological processes. In addition to TRIM33, we identify autoantibodies against eleven further TRIM proteins, including TRIM21. Some of these TRIM proteins share epitope homology with specific viral species including poxviruses. Our data suggest antibody accumulation in dermatomyositis against an expanded diversity of microbial and human proteins and evidence of non-random targeting of specific signalling pathways. Our findings indicate that molecular mimicry and epitope spreading events may play a role in dermatomyositis pathogenesis.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma"
+    ],
+    "conditions": [
+      {
+        "name": "adult-onset dermatomyositis",
+        "n": 2
+      },
+      {
+        "name": "Healthy control",
+        "n": 2
+      }
+    ],
+    "total_sample_n": 4,
+    "available_metadata": [
+      "pool identifier",
+      "experimental group",
+      "pool size",
+      "anti-TIF1γ autoantibody status"
+    ],
+    "ig_type": [
+      "IgA",
+      "IgG",
+      "IgM"
+    ],
+    "platforms": [
+      {
+        "platform_id": "sara-flitrx-peptide-display",
+        "n_proteins_reported": 8667781
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5061/dryad.gmsbcc2mb"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.5061/dryad.gmsbcc2mb",
+    "related_atlas_ids": [],
+    "country": [
+      "United Kingdom"
+    ],
+    "publication_id": "doi-10-1038-s42003-021-01932-6",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "processed"
+      ],
+      "notes": "FOUR ASSAY POOLS: Dryad maps S1 to healthy-control P20, S2 to anti-TIF1γ-positive dermatomyositis P20, S5 to healthy-control P10, and S6 to dermatomyositis P10; each pool has 4 lanes of paired FASTQ files (32 FASTQ files total; lanes and paired ends are not distinct biological samples). Forty unique individuals supplied plasma (20 dermatomyositis and 20 healthy controls). The P10 pools are subsets of the corresponding P20 donor sets, not 20 additional individuals. total_sample_n=4 counts independently sequenced pooled antibody profiles, NOT unique human donors. POOLING LIMITATION: individual participant antibody reactivity is not retrievable from pooled measurements. PLATFORM: Serum Antibody Repertoire Analysis (SARA) module 3 uses Escherichia coli FliTrx random 12-amino-acid peptide surface display, competitive biopanning with purified total immunoglobulins, plasmid amplicon sequencing on Illumina NextSeq 500, and peptide/protein mapping. IgA, IgG and IgM were purified together and measured as total immunoglobulin reactivity; the experiment does not provide independently isotype-resolved antibody matrices. The random display library measures/identifies peptide epitopes, not a fixed number of predefined proteins. DATA CONTENT: four sets of raw paired-end FASTQ reads are available; Human_proteins.xlsx, Microbial_annotations.xlsx and Supplementary_Data_1.xlsx are deposited processed annotation/summary files. The individual donor-level clinical/demographic data are described in published Supplementary Table 1; linkage from these attributes to individual public antibody profiles is not possible because each profile is pooled, so only independently identifiable pool-level metadata are listed. COUNTRY: UK recruitment is supported by UK Myositis Network and Manchester control cohort; country represents cohort source, not inferred birthplace or nationality. SOURCES: https://datadryad.org/dataset/doi:10.5061/dryad.gmsbcc2mb ; https://www.nature.com/articles/s42003-021-01932-6 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7997983/ ; https://pubmed.ncbi.nlm.nih.gov/33772100/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-5061-dryad-gmsbcc2mb",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-16",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]

@@ -520,6 +520,11 @@
     "technology": null
   },
   {
+    "platform_id": "sara-flitrx-peptide-display",
+    "name": "Serum Antibody Repertoire Analysis with E. coli FliTrx peptide display",
+    "technology": null
+  },
+  {
     "platform_id": "synovial-protein-array-0-2k-v1-0",
     "name": "Synovial protein array 0.2K v1.0",
     "technology": null
