@@ -17189,5 +17189,73 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000271",
+    "record_type": "PAPER",
+    "title": "Inflammatory arthritis irAE may represent a unique autoimmune disease primarily driven by T cells but likely not autoantibodies",
+    "summary": "The underlying immunopathogenesis of inflammatory arthritis (IA) immune-related adverse event (irAE) remains obscure. Unlike rheumatoid arthritis (RA), where autoantibodies and B cell dysfunction are central features, the contribution of humoral immunity to IA-irAE is unclear. Here, we performed immunophenotyping of peripheral blood from patients with IA-irAE and compared them with patients with seronegative RA, immune checkpoint inhibition–treated patients without irAE, and healthy controls. IA-irAE was marked with increased cytotoxic gene expression and metabolic activation in T cells and reduced CXCR3 and CCR6 expression in CD4+ T cells. Contrary to seronegative RA, patients with IA-irAE displayed no substantial elevation in autoantibody levels or atypical CD11c+CD21− B cells. IA-irAE was further characterized by elevated levels of interleukin-6 (IL-6), IL-12, and type I interferon, which correlated with the T cell activation phenotypes. Together, our findings define IA-irAE as a disease with certain immunological features distinctive from RA, representing a potentially T cell–driven, autoantibody-independent autoimmunity. These results offer insights into immune tolerance breakdown and therapeutic targeting in irAEs.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Inflammatory arthritis immune-related adverse event (IA-irAE)",
+        "n": 48
+      },
+      {
+        "name": "Immune checkpoint inhibitor-treated control without irAE",
+        "n": 23
+      },
+      {
+        "name": "Seronegative rheumatoid arthritis control",
+        "n": 50
+      },
+      {
+        "name": "Healthy control",
+        "n": 35
+      }
+    ],
+    "total_sample_n": 156,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG",
+      "IgM"
+    ],
+    "platforms": [
+      {
+        "platform_id": "genecopoeia-omicsarray-systemic-autoimmune-associated-antigen-array-pa001",
+        "n_proteins_reported": 120
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5061/dryad.fxpnvx167"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.1126/sciadv.aea4262",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1126-sciadv-aea4262",
+    "curated_availability": {
+      "data_status": "unavailable",
+      "data_content": [],
+      "notes": "This is the autoantigen-array arm of Zhu et al. (2026), Science Advances DOI 10.1126/sciadv.aea4262 (PMID 41920990). The entire clinical cohort comprises 171 individuals (IA-irAE n=34, ICI-treated without irAE n=26, seronegative RA control n=47, healthy control n=64), but these are NOT the array subgroup counts. Methods explicitly describe a cohort of 125 human serum specimens screened with the OmicsArray systemic autoimmune-associated Antigen Array (GeneCopoeia PA001) in parallel native and PAD-citrullinated antigen configurations; the per-condition breakdown of the 125 is not provided in the accessible article. Five samples were run on both separate array runs and duplicate results were removed from the first run for the analysis; whether the stated 125 refers to unique participants or excludes overlap is not proven by a sample manifest. The array contains 120 autoantigens plus 8 internal controls, and screens both IgG and IgM (Cy3 anti-IgG, Cy5 anti-IgM). The 120 is antigen features, not necessarily distinct proteins, and citrullinated versus native configurations should not be treated as 240 independent proteins. Although the specified Dryad DOI 10.5061/dryad.fxpnvx167 is public, its README and six listed files refer to PBMC scRNA/TCR sequencing, UMAPs, gene markers and cell counts for 19 scRNA-seq specimens (6 HC, 5 irAE, 6 RA, 2 ICI), NOT to the 125-serum autoantigen-array experiment. GEO GSE322576 similarly denotes transcriptomic data, not antibody-array data, and is not entered as the array GEO accession. A downloadable per-sample autoantibody fluorescence/normalized intensity matrix was not found in the Dryad file list or identified elsewhere. Published figures/supplementary materials contain comparisons and heatmaps, but not independently confirmed downloadable sample-level antibody measurements. No confirmed sample-level demographics are linked to array specimens; available_metadata is empty. Patient recruitment is at Mayo Clinic, USA, but the origins of all specimens were not independently checked. Primary sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC13041753/ ; https://doi.org/10.1126/sciadv.aea4262 ; https://datadryad.org/dataset/doi:10.5061/dryad.fxpnvx167 ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-5061-dryad-fxpnvx167",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-13",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]

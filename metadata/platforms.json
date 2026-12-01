@@ -130,6 +130,11 @@
     "technology": null
   },
   {
+    "platform_id": "genecopoeia-omicsarray-systemic-autoimmune-associated-antigen-array-pa001",
+    "name": "GeneCopoeia OmicsArray Systemic Autoimmune-associated Antigen Array (PA001)",
+    "technology": null
+  },
+  {
     "platform_id": "giant-magnetoresistive-biosensor-microarray",
     "name": "giant magnetoresistive biosensor microarray",
     "technology": null
