@@ -17609,5 +17609,114 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000277",
+    "record_type": "DATASET",
+    "title": "Autoantibody detection in pediatric and adult cancer patients and controls",
+    "summary": "The etiology of pediatric cancer remains poorly understood and does not fit the classical view as an age-associated genetic disease, suggesting yet unknown mechanisms might be involved. Using high-density native proteome arrays, we analyzed sera from 375 healthy individuals and patients. We found a significant enrichment of autoantibodies against DNA repair proteins shared by cancer patients and healthy children diagnosed with cancer years later. These autoantibodies were detected in multiple cancer types and exhibited remarkable age-specificity. To explore their potential pathogenic significance, we assessed the ability of serum IgG to penetrate live cells. We confirmed that IgG can indeed enter live intact cells and identified a specific pattern of subcellular localization prevalent in pediatric patients. These findings offer a novel direction for the investigation of etiology of pediatric cancer and cancer in general.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "acute lymphoblastic leukemia",
+        "n": 25
+      },
+      {
+        "name": "angiosarcoma",
+        "n": 1
+      },
+      {
+        "name": "chondrosarcoma",
+        "n": 1
+      },
+      {
+        "name": "First year rare cancer",
+        "n": 5
+      },
+      {
+        "name": "glioma",
+        "n": 11
+      },
+      {
+        "name": "Healthy control",
+        "n": 92
+      },
+      {
+        "name": "kidney Wilms tumor",
+        "n": 11
+      },
+      {
+        "name": "kidney Wilms tumor Mother",
+        "n": 1
+      },
+      {
+        "name": "liposarcoma",
+        "n": 16
+      },
+      {
+        "name": "neuroblastoma",
+        "n": 11
+      },
+      {
+        "name": "osteosarcoma",
+        "n": 63
+      },
+      {
+        "name": "rhabdomyosarcoma",
+        "n": 28
+      },
+      {
+        "name": "undifferentiated pleomorphic sarcoma",
+        "n": 12
+      }
+    ],
+    "total_sample_n": 277,
+    "available_metadata": [
+      "age",
+      "disease",
+      "follow-up"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 20000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": "E-MTAB-13995",
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13995",
+    "related_atlas_ids": [],
+    "country": [
+      "Norway",
+      "United Kingdom"
+    ],
+    "publication_id": "doi-10-3389-fimmu-2026-1911932",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "significant"
+      ],
+      "notes": "IDENTITY: ArrayExpress/BioStudies E-MTAB-13995 (indexed by OmicsDI as Autoantibody detection in pediatric and adult cancer patients and controls) is linked by the 2026 Serguienko et al. Frontiers in Immunology paper DOI 10.3389/fimmu.2026.1911932. COUNTS AND EXPERIMENTAL FACTORS: The curator supplied the 15 experimental-factor categories and counts displayed on the E-MTAB-13995 BioStudies/ArrayExpress page. Their total is 277 accession-level category entries: acute lymphoblastic leukemia 25; angiosarcoma 1; chondrosarcoma 1; First year rare cancer 5; glioma 11; Healthy control 92; kidney Wilms tumor 10; kidney Wilms tumor Follow-up 1; kidney Wilms tumor Mother 1; liposarcoma 16; neuroblastoma 11; osteosarcoma 62; osteosarcoma Follow-up 1; rhabdomyosarcoma 28; undifferentiated pleomorphic sarcoma 12. total_sample_n=277 represents the sum of the supplied accession experimental-factor counts; it is NOT the published article-wide count of 375 unique participants, and is not independently verified as 277 distinct donors or QC-passing microarray assays. ASSAY: The article explicitly reports HuProt v4.0 human-proteome microarrays (CDI Labs/Cambridge Protein Arrays), IgG detection with anti-human IgG and GenePix scanning. Countries Norway and United Kingdom refer to participating sample sources. PRIMARY SOURCES: https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1911932/full ; https://pubmed.ncbi.nlm.nih.gov/42953060/ ; https://www.omicsdi.org/dataset/biostudies-arrayexpress/E-MTAB-13995 ; https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-13995 ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-E-MTAB-13995",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-16",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
