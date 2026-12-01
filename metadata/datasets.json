@@ -17409,5 +17409,66 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000274",
+    "record_type": "DATASET",
+    "title": "Transcobalamin receptor antibodies in autoimmune vitamin B12 central deficiency",
+    "summary": "Vitamin B12 is critical for hematopoiesis and myelination. Deficiency can cause neurologic deficits including loss of coordination and cognitive decline. However, diagnosis relies on measurement of vitamin B12 in the blood, which may not accurately reflect the concentration in the brain. Using programmable phage display, we identified an autoantibody targeting the transcobalamin receptor (CD320) in a patient with progressive tremor, ataxia, and scanning speech. Anti-CD320 impaired cellular uptake of cobalamin (B12) in vitro by depleting its target from the cell surface. Despite a normal serum concentration, B12 was nearly undetectable in her cerebrospinal fluid (CSF). Immunosuppressive treatment and high-dose systemic B12 supplementation were associated with increased B12 in the CSF and clinical improvement. Optofluidic screening enabled isolation of a patient-derived monoclonal antibody that impaired B12 transport across an in vitro model of the blood-brain barrier (BBB). Autoantibodies targeting the same epitope of CD320 were identified in seven other patients with neurologic deficits of unknown etiology, 6% of healthy controls, and 21.4% of a cohort of patients with neuropsychiatric lupus. In 132 paired serum and CSF samples, detection of anti-CD320 in the blood predicted B12 deficiency in the brain. However, these individuals did not display any hematologic signs of B12 deficiency despite systemic CD320 impairment. Using a genome-wide CRISPR screen, we found that the low-density lipoprotein receptor serves as an alternative B12 uptake pathway in hematopoietic cells. These findings dissect the tissue specificity of B12 transport and elucidate an autoimmune neurologic condition that may be amenable to immunomodulatory treatment and nutritional supplementation.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Cerebrospinal fluid"
+    ],
+    "conditions": [
+      {
+        "name": "autoimmune central vitamin B12 deficiency",
+        "n": 1
+      }
+    ],
+    "total_sample_n": 1,
+    "available_metadata": [
+      "clinical history"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 731724
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5061/dryad.6djh9w18j"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.5061/dryad.6djh9w18j",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1126-scitranslmed-adl3758",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "processed",
+        "normalized"
+      ],
+      "notes": "PRIMARY DATASET SCOPE: Dryad DOI 10.5061/dryad.6djh9w18j publicly deposits PhIP-seq raw paired-end FASTQ for the one index patient NID-0063 (Case 1 CSF), with two technical replicates and three mock bead-only immunoprecipitation controls, and normalized peptide-level and gene-level RPK matrices (NID0063_peptide.csv, NID0063_gene.csv). Table S2 presents top significant results. The GFAP commercial-antibody immunoprecipitation in these matrices is a positive assay control, not a human participant. Thus total_sample_n=1 is the count of biological patient specimens with explicitly deposited proteome-wide PhIP-seq data, NOT the article-wide number of screened subjects, assays, technical replicates, or control reactions. The paper additionally retrospectively screened PhIP-seq data for 254 individuals in a neuroinflammatory cohort; analyzed 132 paired serum/CSF specimens (123 MS, nine other neurologic disease); studied 84 healthy-control sera; and evaluated cohorts of 408 non-neurologic SLE and 28 neuropsychiatric SLE patients. These group sizes refer to DIFFERENT overlapping experiments/cohorts and should not be added to this one-patient Dryad entry. No independent deposited sample-by-peptide matrices for these full cohorts were identified at the supplied Dryad DOI. The 731724 library entries are overlapping 49-amino-acid peptides representing approximately 50000 proteoforms, not verified distinct proteins. The assay used protein A/G pull-down, used for IgG purification. Dryad README specifically identifies PhIP-seq FASTQs, RPK data, and a separate CRISPRi screening dataset (B12_K562_combo.csv and REP*FASTQs), which must not be classified as antibody measurements. RPK is normalized counts, not raw peptide-counts; PhIP-seq FASTQs are explicitly available. Available metadata limited to the index CSF identifier and specimen type that can be directly associated with the deposited PhIP-seq files. Country United States refers to the study site/institution; participant recruitment country has not been independently confirmed. Primary sources: https://datadryad.org/dataset/doi:10.5061/dryad.6djh9w18j ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11520464/ ; https://pubmed.ncbi.nlm.nih.gov/38924428/."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-5061-dryad-6djh9w18j",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-11-13",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
