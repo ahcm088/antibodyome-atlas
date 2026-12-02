@@ -18166,5 +18166,68 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000285",
+    "record_type": "DATASET",
+    "title": "Immune response biomarker profiling of serum from prostate cancer patients treated with anti-CTLA-4 immunotherapy.",
+    "summary": "Anti-CTLA-4 induced antibody responses to antigens in prostate cancer patients.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Advanced prostate cancer",
+        "n": 22
+      }
+    ],
+    "total_sample_n": 22,
+    "available_metadata": [
+      "pre-treatment versus post-treatment time point",
+      "clinical response to treatment",
+      "prostate cancer diagnosis"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "invitrogen-protoarray-v4-0",
+        "n_proteins_reported": 7917
+      }
+    ],
+    "source_ids": {
+      "geo_id": "GSE39688",
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "PRJNA171428"
+      ]
+    },
+    "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39688",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-4049-jimmunol-1201529",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "processed",
+        "normalized"
+      ],
+      "notes": "IDENTITY: GEO GSE39688; associated Kwek et al., J Immunol 2012, doi:10.4049/jimmunol.1201529, PMID 22956585; BioProject PRJNA171428. COHORT: GEO 22 GSM entries, paired serum pre/post for 11 patients; clinical responders 5 (patients 19,20,24,33,36) and non-responders 6 (21,22,23,28,34,35). Four mutually exclusive specimen-level condition categories: responder pre/post 5/5 and non-responder pre/post 6/6. Unique persons=11, sample measurements=22; no untreated healthy control. Response defined in article as >=50% decline in serum PSA. Treatment is ipilimumab (anti-CTLA-4) plus sargramostim (GM-CSF), with doses described in publication; individual doses and patient-level clinical covariates are not confirmed from the GEO sample annotations. PLATFORM: Invitrogen ProtoArray v4.0, GEO GPL15855, detected with Alexa Fluor 647-conjugated anti-human IgG; existing atlas platform_id reused. Article reports >8000 spotted human proteins whereas GPL15855 lists 7917 array annotation rows. DATA: GEO offers GSE39688_RAW.tar of GPR files (17.0 MB); GSM tables contain quantile-normalized, median-centered, log2-transformed fluorescence intensities (7917 table rows on examined samples). data_content raw, processed and normalized refers to deposited GPR files and normalized GSM array signals; median-centering is a processing step, not a separate median-only dataset. US is supported by UCSF-based trial; no additional recruitment-country inference. SOURCES: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39688 ; https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL15855 ; https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM977797 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3448828/ ; https://pubmed.ncbi.nlm.nih.gov/22956585/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-GSE39688",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-02",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
