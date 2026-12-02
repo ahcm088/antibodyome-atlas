@@ -17783,5 +17783,71 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000279",
+    "record_type": "DATASET",
+    "title": "Discovery of the targets of the immune response to chronic lymphocytic leukemia in 2 patients using protein microarrays",
+    "summary": "The binding of serum immunoglobulins to proteins was compared using serum from after and before an immunotherapeutic intervention (donor lymphocyte infusion) in two patients who had relapsed chronic lymphocytic leukemia (CLL) after bone marrow transplant. One Invitrogen ProtoArray was used for each sample. Significant interactions were determined by comparing the before and after samples for each patient separately, using the Concentration-Dependent Analysis described in Marina et al., J Proteome Res, 2008. One sample from before and one sample from after immunotherapy were tested for each patient.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma/Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Chronic lymphocytic leukemia",
+        "n": 4
+      }
+    ],
+    "total_sample_n": 4,
+    "available_metadata": [
+      "patient identifier",
+      "donor lymphocyte infusion treatment status",
+      "array printing lot"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "invitrogen-protoarray-v3-0",
+        "n_proteins_reported": 19200
+      }
+    ],
+    "source_ids": {
+      "geo_id": "GSE11564",
+      "arrayexpress_id": "E-GEOD-11564",
+      "other_accessions": [
+        "GPL6889",
+        "PRJNA109143",
+        "GSE11566"
+      ]
+    },
+    "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11564",
+    "related_atlas_ids": [
+      "AAB-000278"
+    ],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1158-0008-5472-can-09-3143",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "processed"
+      ],
+      "notes": "GSE11564 is the CLL-specific SubSeries within GEO SuperSeries GSE11566 (the separately prepared study-019.json is not yet merged and has no assigned atlas ID, so related_atlas_ids is empty). GEO lists four distinct GSM measurements from two CLL patients: GSM291207 CLL_A_PRE, GSM291208 CLL_A_POST, GSM291209 CLL_B_PRE, and GSM291210 CLL_B_POST. Thus total_sample_n=4 arrays/longitudinal specimens but only two unique patients; the post-DLI samples are repeated biological donors, not two new patients. These patients relapsed after allogeneic transplantation and were treated with donor lymphocyte infusion. No healthy-control array specimens occur in this accession. GEO identifies platform GPL6889, Invitrogen ProtoArray v3 protein microarray lot HA10726, and states that a GPR-containing raw TAR and processed sample tables are downloadable; the publication describes calculated pre/post significance Z-scores. The PDF publication methods refer to patient plasma and a serum/plasma collection procedure, while GEO summarizes sample material as serum; for the mixed nomenclature the broad atlas tissue term Plasma/Serum is used. Secondary detection is anti-human IgG (heavy and light chain), establishing IgG binding. The article describes approximately 5000 printed human proteins, and 35 candidate antigens showing increased post-DLI reactivity.  The sample/subject mapping and pre/post treatment labels are directly verified from GEO. No direct matches for GEO GSE11564, PMID 20124481, article DOI, or article title were found in supplied 259 datasets/211 publications; existing platform ID reused. Sources: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11564 ; https://pubmed.ncbi.nlm.nih.gov/20124481/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2852266/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-GSE11564",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-02",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
