@@ -18229,5 +18229,76 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000286",
+    "record_type": "DATASET",
+    "title": "Profiling of antibodies against prostate cancer xenograft-released proteins",
+    "summary": "The present study describes a novel xenograft-based biomarker discovery platform and proves its usefulness in the discovery of novel serum markers for prostate cancer (PCa). By immunizing immuno-competent mice with serum from nude mice bearing PCa xenografts, an antibody response against xenograft-derived antigens was elicited. By probing protein microarrays with serum from immunized mice, several PCa-derived antigens were identified, of which a subset was successfully retrieved in serum from mice bearing PCa xenografts and validated in human serum samples of PCa patients. In conclusion, this novel method allows for the identification of low abundant cancer-derived serum proteins, circumventing dynamic range and host-response issues in standard patient cohort proteomics comparisons.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "before immunization",
+        "n": 3
+      },
+      {
+        "name": "Control boost",
+        "n": 1
+      },
+      {
+        "name": "xenograft serum immunization",
+        "n": 6
+      }
+    ],
+    "total_sample_n": 9,
+    "available_metadata": [
+      "experimental serum preparation",
+      "immunization status",
+      "xenograft cell-line source",
+      "immunizing serum fraction",
+      "preimmune or post-immunization collection",
+      "pooled-sample status"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "invitrogen-protoarray-v4-0",
+        "n_proteins_reported": 19200
+      }
+    ],
+    "source_ids": {
+      "geo_id": "GSE16220",
+      "arrayexpress_id": "E-GEOD-16220",
+      "other_accessions": [
+        "PRJNA117161"
+      ]
+    },
+    "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16220",
+    "related_atlas_ids": [],
+    "country": [],
+    "publication_id": "doi-10-1021-pr2006473",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "raw"
+      ],
+      "notes": "SCOPE: GEO GSE16220 is a mouse serum IgG antigen-binding study (immunocompetent BALB/c mice immunized with serum from nude BALB/c mice bearing HUMAN PC346 or PC339 prostate-cancer xenografts). Human proteins on ProtoArray are antigen targets; human prostate-cancer patient sera were analyzed only in separate validation and are not GEO antibody-array samples. NINE serum-probed arrays described in linked source: two distinct preimmune pools (each composed of two mouse sera); one pooled control boost preparation (from two mice immunized using depleted non-xenograft mouse serum); and six experimental serum preparations (PC346/PC339 crossed with depleted, full, and depleted-then-full immunization). Thus total_sample_n=9 ARRAY MEASUREMENTS / SERUM PREPARATIONS, NOT nine independent mice. The article separately mentions one secondary-antibody-only negative-control array; it is excluded from the count because it contains no serum specimen. The experimental immunization involved 10 immunocompetent mice, while source xenograft sera came from three nude mice per PCa line; neither population is equivalent to 9 measured arrays. The article describes about 8000 human proteins on Invitrogen ProtoArray Human Protein Microarray version 4.0 and 99 proteins yielding selected antibody responses. IgG detected with Alexa Fluor 647 rabbit anti-mouse IgG (H+L). Animal work performed at Erasmus MC, Netherlands; country reflects experiment origin, not human patient country. PRIMARY SOURCES: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16220 ; https://doi.org/10.1021/pr2006473 ; https://pubmed.ncbi.nlm.nih.gov/22136385/ ; corroboration https://www.omicsdi.org/dataset/biostudies-arrayexpress/E-GEOD-16220 ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-GSE16220",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-02",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
