@@ -18103,5 +18103,68 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000284",
+    "record_type": "DATASET",
+    "title": "Autoantibody repertoire analysis in paraneoplastic pemphigus reveals novel targets linked to mucocutaneous blistering and bronchiolitis obliterans",
+    "summary": "Paraneoplastic pemphigus is an autoimmune mucocutaneous blistering disease. It is caused by an autoimmune reaction in patients with a malignant neoplasms. We here used proteome arrays to perform a comprehensive study of autoimmune targets in paraneoplastic pemphigus, anti-p200 pemphigoid (Ap200P), and healthy controls. Solid phase protein arrays featuring more than 9000 full-length human proteins (ProtoArray v5.1, PAH05251020, ThermoFisher, Waltham, Mass) were screened with diluted 1:2000 sera from patients affected by paraneoplastic pemphigus, Ap200P, and healthy controls. Formed immunocomplexes were detected with a secondary antibody fluorescent signal (Alexa Fluor 647 goat anti-human IgG, A21445, ThermoFisher). Manufacturer’s protocol was followed using recommended reagents: ProtoArray Blocking Buffer Kit (PA055, ThermoFisher), Dylight 550 goat anti-GST (#DY550011-13-001), Cayman chemicals, Ann Arbor, Mich). Microarrays were scanned using the LuxScan HT24 (BioCapital) scanner.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Paraneoplastic pemphigus",
+        "n": 14
+      },
+      {
+        "name": "Anti-p200 pemphigoid",
+        "n": 8
+      },
+      {
+        "name": "Healthy control",
+        "n": 18
+      }
+    ],
+    "total_sample_n": 40,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "invitrogen-protoarray-v5-1",
+        "n_proteins_reported": 9000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": "E-MTAB-14920",
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-14920",
+    "related_atlas_ids": [],
+    "country": [
+      "Japan"
+    ],
+    "publication_id": "doi-10-1038-s43856-025-01335-2",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw"
+      ],
+      "notes": "STUDY IDENTITY: E-MTAB-14920, linked explicitly by the paper Eriksson et al., Communications Medicine 6:74 (2026), DOI 10.1038/s43856-025-01335-2. SCOPE/COUNTS: The study reports a discovery proteome-wide ProtoArray v5.1 experiment with 14 paraneoplastic pemphigus (PNP) cases, 8 anti-p200 pemphigoid (Ap200P) cases, and 18 healthy control array measurements (40 total). Only one of the 18 control arrays was newly assayed, while 17 healthy donor arrays came from previous experiments performed under the same conditions.The article also studied an extended bead-based validation cohort comprising 84 PNP cases (including 14 discovery cases), 103 non-paraneoplastic autoimmune blistering-disease cases (including 8 Ap200P discovery cases), 105 healthy donors (including 18 discovery donors), and 38 pancreatic cancer cases; these are not added to the discovery count, since assays differ and samples overlap. PLATFORM: Discovery used Thermo Fisher/Invitrogen ProtoArray Human Protein Microarray v5.1 (PAH05251020), greater than 9000 full-length recombinant human protein targets spotted in duplicate and IgG detection using Alexa Fluor 647 anti-human IgG. PRIMARY SOURCES: https://doi.org/10.1038/s43856-025-01335-2 ; https://pubmed.ncbi.nlm.nih.gov/41519944/ ; https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-14920 ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-E-MTAB-14920",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-02",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
