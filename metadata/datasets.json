@@ -17915,5 +17915,67 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000281",
+    "record_type": "DATASET",
+    "title": "Identifying Compartment-specific Alloimmune Targets After Renal Transplantation by integrated genomics",
+    "summary": "Microarray technology has evolved as a powerful tool over the last decade, to identify biomarkers and study the mechanisms of diseases. We propose a novel application of integrated genomics by combining transcriptional levels with serological antibody profiling after kidney transplantation, with the aim of uncovering the relative immunogenicity of seven different renal compartments after allo-transplantation. Thirty-six paired pre- and post-transplant serum samples were examined from eighteen transplant recipients, across 5,056 protein targets on the ProtoArray V3.0 platform. Normal renal compartment-specific gene expression data from a cDNA platform were re-analyzed and both the cDNA and the ProtoArray platforms were re-annotated to most up-to-date NCBI gene identifiers; 3,835 genes/proteins are measured on both platforms. Antibody levels were ranked for individual patients and the hypergeometric enrichment statistic was applied on mapped compartment-specific expression data. We discovered that after transplantation, in addition to HLA and MICA responses, temporal alloimmune responses are seen against non-HLA antigens specific to different compartments of the kidney, with highest level responses noted against renal pelvis and cortex specific antigens. The renal medulla is of low immunogenicity as none of the outer or inner medulla specific targets generated significant post-transplant antibody responses. Immunohistochemistry confirmed pelvis and cortex specific localizations of selected targeted antigens, supporting the robust nature of this discovery. This study provides a road map of renal compartment-specific non-HLA antigenic targets responsible for generating alloimmune responses, opening the door for clinical correlations with post-transplant dysfunctional states to be determined.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "kidney transplant",
+        "n": 36
+      }
+    ],
+    "total_sample_n": 36,
+    "available_metadata": [
+      "pre- or post-transplantation status",
+      "sex"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "protoarray-human-protein-microarray-v3-0",
+        "n_proteins_reported": 19200
+      }
+    ],
+    "source_ids": {
+      "geo_id": "GSE10452",
+      "arrayexpress_id": "E-GEOD-10452",
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10452",
+    "related_atlas_ids": [
+      "AAB-000058"
+    ],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1073-pnas-0900563106",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "processed",
+        "z_score"
+      ],
+      "notes": "IDENTITY: GEO Series GSE10452; original Series title is Identifying Compartment-specific Alloimmune Targets After Renal Transplantation by integrated genomics. Study primary publication Li et al., PNAS 2009, DOI 10.1073/pnas.0900563106, PMID 19251643; GEO also lists PMID 20923235 as an associated citation, which is not used as the principal article because the PNAS paper explicitly deposits GSE10452. SAMPLE COUNTS: GEO enumerates 36 distinct GSM protein-array records representing paired pre- and post-transplant serum specimens from 18 pediatric renal-transplant recipients (18 each). Thus total_sample_n=36 measured specimens rather than 36 participants. No untransplanted healthy control cohort is reported for this series. PLATFORM: GPL6454 ProtoArray Human Protein Microarray v3.0, Invitrogen; the GEO Series and publication report 5,056 unique nonredundant human protein targets printed in duplicate. DATA: GEO offers GSE10452_RAW.tar (GPR scanned-array results, approx. 31.1 MB) plus processed per-GSM tables; GSM264218 and GSM262725 tables explicitly show Signal, Background, background-corrected VALUE, Signal Rank, Z-factor, Z-Score, confidence interval P-value, CV and Significance Call. Tags raw, processed, z_score are grounded in files/tables. CLINICAL METADATA: original PNAS manuscript Table 1 presents age, sex, race coding, cause of end-stage renal disease, recipient/donor features, sample collection timing and renal-function measures; crosswalk of all these variables to the GEO GSM identifiers is not confirmed. COUNTRY: United States represents the Stanford, California study setting; individual patients' place of recruitment is not independently verified. PRIMARY SOURCES: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE10452 ; https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM264218 ; https://pubmed.ncbi.nlm.nih.gov/19251643/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2657434/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-GSE10452",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-02",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
