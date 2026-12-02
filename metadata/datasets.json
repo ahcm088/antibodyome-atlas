@@ -17849,5 +17849,71 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000280",
+    "record_type": "DATASET",
+    "title": "Discovery of the targets of the immune response to chronic myeloid leukemia in 3 patients using protein microarrays",
+    "summary": "Three patients who had relapsed chronic myeloid leukemia after allogeneic bone marrow transplant and received an immunotherapeutic intervention (donor lymphocyte infusion, or DLI) without further treatment were studied. The binding of serum immunoglobulins to proteins after immunotherapy was compared to before in two patients using Invitrogen ProtoArrays from a single lot. For a third patient, comparison was made between two timepoints after immunotherapy against one timepoint before using Invitrogen ProtoArrays from a separate lot. Significant interactions were determined by comparing each after sample separately against the before sample from that patient, using the Concentration-Dependent Analysis described in Marina et al., J Proteome Res, 2008. The goal was to identify proteins with significantly-increased reactivity after donor lymphocyte infusion.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma/Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Chronic myeloid leukemia",
+        "n": 7
+      }
+    ],
+    "total_sample_n": 7,
+    "available_metadata": [
+      "patient identifier",
+      "donor lymphocyte infusion treatment status",
+      "sampling time relative to donor lymphocyte infusion",
+      "array lot"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "invitrogen-protoarray-v3-0",
+        "n_proteins_reported": 19200
+      }
+    ],
+    "source_ids": {
+      "geo_id": "GSE11565",
+      "arrayexpress_id": "E-GEOD-11565",
+      "other_accessions": [
+        "PRJNA109145"
+      ]
+    },
+    "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11565",
+    "related_atlas_ids": [
+      "AAB-000278",
+      "AAB-000279"
+    ],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1158-0008-5472-can-09-2303",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "processed"
+      ],
+      "notes": "GSE11565 is a GEO SubSeries of GSE11566, distinct from CLL SubSeries GSE11564; previously prepared study-019.json (SuperSeries) and study-020.json (CLL) are unapproved/unmerged, so no related_atlas_ids are assigned. GEO confirms 7 protein-microarray samples from 3 CML patients (GSM291211/12 patient A pre/post; GSM291213/14 patient B pre/post; GSM291215/16/17 patient C pre, 6-month post and 12-month post). total_sample_n=7 is the count of assay specimens, not 7 independent participants. Publication reports plasma (GEO describes binding of serum immunoglobulins); sample_tissue follows the experimental Methods terminology 'plasma'. Antibody binding was detected with AlexaFluor 647 anti-human IgG (H and L chain). Invitrogen human ProtoArray v3 uses two lot-specific GEO platforms: GPL6895 HA10753 and GPL6896 HA10732; existing atlas platform_id invitrogen-protoarray-v3-0 reused. Article reports approximately 5000 human GST fusion proteins per array but the exact study-specific QC-pass number is not verified; n_proteins_reported=null. GEO explicitly provides GSE11565_RAW.tar containing raw GenePix GPR files and processed data in GSM Sample tables; Z-delta and Z-mult analyses are described in publication but availability of a discrete deposited z-score matrix was not independently verified, so z_score was not added to data_content.Clinical age, sex, remission status and donor-specific timing cannot be directly linked to all GSMs without additional inspection, and are not claimed as available sample metadata. DOI and PMID 20103624 verified via publication. Exact accession, DOI, PMID and title were not present in supplied 259 dataset or 211 publication registry records; existing platform confirmed among 137 entries. GEO: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11565 ; publication: https://doi.org/10.1158/0008-5472.CAN-09-2303 ; PubMed: https://pubmed.ncbi.nlm.nih.gov/20103624/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-GSE11565",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-02",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
