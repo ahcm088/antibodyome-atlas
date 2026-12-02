@@ -17718,5 +17718,70 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000278",
+    "record_type": "DATASET",
+    "title": "Discovery of the targets of the immune response to chronic lymphocytic and myeloid leukemia",
+    "summary": "This SuperSeries is composed of the following SubSeries: GSE11564 Discovery of the targets of the immune response to chronic lymphocytic leukemia in 2 patients using protein microarrays GSE11565 Discovery of the targets of the immune response to chronic myeloid leukemia in 3 patients using protein microarrays",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma/Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Chronic lymphocytic leukemia",
+        "n": 4
+      },
+      {
+        "name": "Chronic myeloid leukemia",
+        "n": 7
+      }
+    ],
+    "total_sample_n": 11,
+    "available_metadata": [
+      "patient ID",
+      "pre- or post-donor lymphocyte infusion",
+      "post-treatment time point",
+      "array lot"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "invitrogen-protoarray-v3-0",
+        "n_proteins_reported": 19200
+      }
+    ],
+    "source_ids": {
+      "geo_id": "GSE11566",
+      "arrayexpress_id": "E-GEOD-11566",
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11566",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": null,
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "processed"
+      ],
+      "notes": "IDENTITY: GSE11566 is a GEO SuperSeries, public May 31, 2008, consisting of two SubSeries: GSE11564 (two relapsed CLL patients, 4 arrays) and GSE11565 (three relapsed CML patients, 7 arrays). no single article abstract describes the combined SuperSeries, and the parent record has no citation. SAMPLES: 11 distinct GEO GSM records from five patients: CLL_A_PRE, CLL_A_POST, CLL_B_PRE, CLL_B_POST; CML_A_PRE, CML_A_POST, CML_B_PRE, CML_B_POST, CML_C_PRE, CML_C_POST_6MONTHS and CML_C_POST_12MONTHS. total_sample_n=11 measures arrays/longitudinal serum samples, not distinct patients (n=5). Every subgroup count is derived from individual GSM titles, and sums to 11. The 2 CML post entries without month information (A and B) should not be presumed to be at six months. All subjects had relapsed leukemia after allogeneic bone marrow transplantation and received donor lymphocyte infusion (DLI). Assay evaluates changes in serum immunoglobulin binding, with no untreated or healthy-control group in these accessions. PLATFORM: Invitrogen ProtoArray v3 human protein arrays, GEO GPL6889 (CLL; lot HA10726), GPL6895 (CML A/B; lot HA10753), GPL6896 (CML C; lot HA10732). Existing atlas platform ID invitrogen-protoarray-v3-0 reused for all three distinct physical array lots. GEO platform manufacture protocol says about 5,000 human proteins with lot variation, not a confirmed per-study post-QC number. AVAILABILITY: GEO SuperSeries lists GSE11566_RAW.tar (14.4 MB, custom GPR format) and processed results within GEO Sample tables, plus SOFT/MINiML and series matrix family downloads; exact values and normalization transformations were not independently inspected, so only raw and processed data tags are assigned. PUBLICATIONS: GSE11566 has no parent-series citation; GSE11564 cites PMID 20124481 and GSE11565 cites PMID 20103624. Since schema provides one publication_id and there are two separate SubSeries-linked papers, publication_id=null; do not fabricate a single parent publication or silently privilege one paper. Country United States is based on submitted study institution (Case Western Reserve University, Cleveland) and does not establish each donor country independently. DUPLICATES: No GSE11566, GSE11564, GSE11565, associated PMIDs or title match in supplied datasets.json (259 records), no matching PMID in publications.json (211 records); existing platform reused from platforms.json. No atlas records modified. PRIMARY SOURCES: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11566 ; https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11564 ; https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11565 ; https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6895 ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-GSE11566",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-02",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
