@@ -18040,5 +18040,68 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000283",
+    "record_type": "DATASET",
+    "title": "Allogeneic antibodies specifically target AML antigen NuSAP1 after bone marrow transplantation",
+    "summary": "Identifying the targets of immune response after allogeneic hematopoietic cell transplantation (HCT) promises to provide relevant immune therapy candidate proteins. We used protein microarrays to serologically identify Nucleolar and Spindle Associated Protein 1 (NuSAP1) and Chromatin Assembly Factor 1, subunit B (p60) [CHAF1b] as targets of new antibody responses that developed after allogeneic HCT. Western blots and ELISA validated their post-HCT recognition and enabled ELISA testing of 120 other allo-HCT patients. CHAF1b specific antibodies were predominantly detected in AML patients whereas NuSAP1 specific antibodies were exclusively detected in AML patients one year post-transplant (p<0.0001). Complete genomic exon sequencing failed to identify a nonsynonymous SNP for NuSAP1 and CHAF1b between the donor and recipient cells. Expression profiles and RT-PCR showed NuSAP1 was predominately expressed in the bone marrow CD34+CD90+ hematopoietic stem cells (HSC), leukemic cell lines and B lymphoblasts as compared to other tissues or cells. Thus, NuSAP1 is recognized as an immunogenic antigen in 65% AML patients and suggests a tumor antigen role. In conclusion, clinically important tumor antigens can be identified as new antibody targets after allogeneic HCT using high density protein microarrays",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma"
+    ],
+    "conditions": [
+      {
+        "name": "transplant donor",
+        "n": 1
+      },
+      {
+        "name": "acute myeloid leukemia",
+        "n": 8
+      }
+    ],
+    "total_sample_n": 9,
+    "available_metadata": [
+      "transplantation time point",
+      "sex"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "protoarray-human-protein-microarray-v3-0",
+        "n_proteins_reported": 19200
+      }
+    ],
+    "source_ids": {
+      "geo_id": "GSE15255",
+      "arrayexpress_id": "E-GEOD-15255",
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15255",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1182-blood-2009-03-211375",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw",
+        "normalized"
+      ],
+      "notes": "IDENTITY: NCBI GEO GSE15255, a protein-array study accompanying Wadia et al. (2010), Blood, DOI 10.1182/blood-2009-03-211375, PMID 20053754. SCOPE AND COUNTS: GEO lists exactly 9 GSM arrays (GSM381134–GSM381142): one male allogeneic stem-cell donor plasma; one female AML recipient plasma before HCT; seven longitudinal samples from the same AML recipient at 1, 2, 11, 12, 14, 16 and 18 months after HCT. Nine is the number of deposited array measurements, not nine independent participants: there are two distinct persons (donor and recipient). The 120 additional allo-HCT patients and 70 matched healthy persons described in the publication were studied by separate ELISA validation and are NOT included in GSE15255 or the condition counts. No independent healthy-control group is in this accession. PLATFORM: GPL6454 ProtoArray Human Protein Microarray v3.0 containing 5,056 full-length human proteins in duplicate, explicitly reported for this study; existing atlas platform ID protoarray-human-protein-microarray-v3-0 reused. Array targets are human proteins regardless of donor/recipient organism.  Country United States is verified from the Stanford submission/study site, not individually verified participant nationality. DUPLICATE CHECK: no GSE15255/DOI/PMID/title match in the uploaded datasets.json (259 entries) and publications.json (211 entries), and existing platform reused; separate unmerged candidate files do not constitute atlas duplicates. PRIMARY SOURCES: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15255 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2837325/ ; https://pubmed.ncbi.nlm.nih.gov/20053754/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-GSE15255",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-02",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
