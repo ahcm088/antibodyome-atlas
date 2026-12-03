@@ -18300,5 +18300,81 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000287",
+    "record_type": "DATASET",
+    "title": "Interferon-γ Underlying Thymoma-Associated Immune Dysregulation",
+    "summary": "we investigated whether thymoma-associated immune dysregulation is characterized by interferon-γ activation, a pathway that has recently been implicated in the pathogenesis of multiorgan autoimmunity and chronic mucocutaneous candidiasis in inherited AIRE deficiency (autoimmune polyendocrine syndrome type 1 [APS-1]).",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Autoimmune polyendocrine syndrome type 1",
+        "n": 21
+      },
+      {
+        "name": "Thymoma",
+        "n": 20
+      },
+      {
+        "name": "Healthy control",
+        "n": 10
+      }
+    ],
+    "total_sample_n": 51,
+    "available_metadata": [
+      "specimen identifier",
+      "HuProt target identifier",
+      "thymoma patient age",
+      "thymoma patient sex",
+      "thymoma patient ethnicity",
+      "thymoma histology",
+      "thymoma metastatic status",
+      "thymoma bone marrow abnormalities",
+      "thymoma autoimmune manifestations",
+      "thymoma candidiasis status",
+      "thymoma patient HuProt inclusion"
+    ],
+    "ig_type": [],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 17165
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.nejm.org/doi/10.1056/NEJMc2607434",
+    "related_atlas_ids": [
+      "AAB-000137"
+    ],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1056-nejmc2607434",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "normalized",
+        "differential_expression"
+      ],
+      "notes": "DATASET SCOPE: supplementary Appendix 2 (nejmc2607434_appendix_2.xlsx) for Hetemäki et al. N Engl J Med 2026 DOI 10.1056/NEJMc2607434. The sheet \"huProt normalized data\" contains 51 measured serum HuProt profiles (51 unique column identifiers): APS1 n=21, Thymoma n=20, Control n=10. Workbook has 17,165 nonblank protein-feature rows and 51 numeric sample columns; n_proteins_reported=17165 therefore denotes profiled rows/features. The \"APS1_control_comparison\" and \"Thymoma_control_comparison\" worksheets each contain 17,165 differential-analysis rows with ProteinID, GeneName, ENSG, logFC, AveExpr, t, P_Value, adj_P_Val, B, Location and Secreted. Assay measurements are processed, background-corrected and normalized by the paweR R package per Supplementary Appendix 1, p.7 (PDF p.8). The worksheet heading says raw data, but normalized numeric data are provided; the GPR raw files themselves are NOT included in the uploaded workbook. The published methods explicitly state \"The HuProt microarray data has been previously published\" and cite Bosticardo et al. (2025) Sci Immunol DOI 10.1126/sciimmunol.adq1697. Atlas AAB-000137 is that earlier publication and uses HuProt v4.0. The article-wide observational cohort consists of 42 thymoma participants plus other disease/control groups used for distinct assays. PDF Table S1 marks which thymoma patients participated in HuProt, and includes sex, ethnicity, age, tumor histology/metastasis, marrow and autoimmune findings; matching its patients to the 20 workbook identifiers AIRE.23 and Aab-* has not been independently confirmed. No per-sample recruitment country can be assigned reliably; the overall study includes NIH and European participants. SOURCE: supplied Supplementary Appendix 1 PDF (methods p.7, Figure S1 p.15, Table S1 p.29, Supplementary ref. 5 p.40) and Supplementary Appendix 2 XLSX (three sheets). Original publication DOI 10.1056/NEJMc2607434."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1056-nejmc2607434",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-03",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
