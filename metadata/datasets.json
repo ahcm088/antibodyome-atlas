@@ -18376,5 +18376,69 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000288",
+    "record_type": "PAPER",
+    "title": "Calmodulin kinase-like vesicle-associated protein (CAMKV) autoimmune encephalitis: Neurological & oncological accompaniments, treatments & outcomes",
+    "summary": "Background & objectives: We previously reported CAMKV-IgG paraneoplastic encephalitis accompanying uterine and neuroendocrine-lineage carcinomas. Here, we describe 7 new cases (12 total) and report CSF cytokine/chemokine profiles and coexisting antibody frequency. Methods: Patient samples demonstrating the CAMKV-specific murine tissue-based indirect immunofluorescence assay (TIIFA) staining pattern were tested by protein microarray and confirmed CAMKV-specific cell-based assay. CSF cytokines/chemokines were analyzed in 4 patients. Results: Median symptom-onset age was 69 years (range 53–79); 8/12 were women. Common manifestations included altered mental status (7/12), hyperkinetic movements (6/12), seizures (5/12), psychiatric, and insomnia (4/12 each). Five patients had coexisting antibodies: tripartite motif-containing protein-9 (3), N-methyl-D-aspartate receptor (2), antineuronal nuclear antibody-type-1 (ANNA-1) and γ-aminobutyric acid B receptor (1 each). All 12 had cancer, including adenocarcinoma (6/12; uterine 4, lung 1, prostate 1), lymphoma (Hodgkin and non-Hodgkin), or other carcinoma (urothelial, Merkel cell, hepatocellular, and poorly differentiated (1 each). All 3 available cancers (uterine, 2; prostate adenocarcinoma, 1) were immunohistochemistry positive for CAMKV. 6/8 had CSF lymphocytic pleocytosis. MRIs revealed mesial temporal and basal ganglia T2 hyperintensities in 6/10 and 5/10, respectively. Among 7 immunotherapy-treated patients, 6 improved initially, although 5/7 with follow-up died from cancer. CSF IL-13 and GM-CSF were significantly elevated compared with non-inflammatory controls (FDR-adjusted P < 0.05). Four of 42 ANNA-1 positive samples with coexisting synaptic TIIFA staining were CAMKV-IgG positive. Discussion: CAMKV-IgG is a paraneoplastic encephalitis autoantibody associated with diverse cancers. Neurologic improvement with immunotherapy is frequent, but prognosis is driven by cancer outcomes. Elevated IL-13 may indicate metastatic risk.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum",
+      "Cerebrospinal fluid"
+    ],
+    "conditions": [
+      {
+        "name": "autoimmune encephalitis",
+        "n": 6
+      },
+      {
+        "name": "Unclassified neural antibody samples",
+        "n": 590
+      }
+    ],
+    "total_sample_n": 596,
+    "available_metadata": [
+      "specimen type (serum or CSF)",
+      "screening group",
+      "CAMKV high-paired-hit status"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 17200
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.sciencedirect.com/science/article/pii/S1936523326004262",
+    "related_atlas_ids": [
+      "AAB-000130"
+    ],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1016-j-tranon-2026-103090",
+    "curated_availability": {
+      "data_status": "unavailable",
+      "data_content": [],
+      "notes": "SCOPE: peer-reviewed article DOI 10.1016/j.tranon.2026.103090 (PII S1936-5233(26)00426-2), original-research study. METHODS: 596 serum and/or CSF specimens with unclassified neural antibody reactivity on mouse tissue-based indirect immunofluorescence (Feb 2024 to Apr 2026) were screened using HuProt v4.0 whole-human-proteome protein microarray. Among these, 15 specimens (11 serum, 4 CSF) from 10 persons had top-50 paired CAMKV hits and were confirmed by CAMKV fixed cell-based assay. The other 581 screened specimens are calculated as 596-15, meaning not among the reported CAMKV high-paired-hit specimens; they should NOT be interpreted as healthy controls. The 596 count is the published number of antibody microarray SAMPLE MEASUREMENTS, NOT verified unique donors or a deposited quantitative sample-by-protein matrix. A separate retrospective ANNA-1-positive TIIFA cohort of 42 specimens (32 serum, 10 CSF) was re-tested using immunofluorescence and CAMKV CBA; 4 were positive. The article does not state these 42 underwent HuProt array profiling, and they are excluded from total_sample_n. The clinical case series includes 12 CAMKV-IgG patients with clinical histories: 7 newly described plus 5 previously published by Gilligan et al., Ann Neurol 2024, DOI 10.1002/ana.26943 (existing atlas AAB-000130). These are a subset or prior cases, NOT a separate additive antibody array cohort. The article also tested four CAMKV-positive CSF samples and 42 non-inflammatory CSF controls for cytokines; these are NOT antibody microarrays. IMMUNOGLOBULIN: IgG reactivity confirmed by tissue and antigen-specific assays, including CAMKV-IgG; array detection via AF647 secondary-antibody intensity. AVAILABILITY: No independently downloadable 596xprotein microarray data matrix, raw microarray intensity files, or associated accession was verified. METADATA: clinical age/sex, cancer type, neurologic symptoms, MRI, treatment, CSF measures, and concurrent antibodies are reported for the 12-patient case series, not verified to be mapped to all 596 screening samples. Only study-level tissue type, screening status, and assay group are safely recorded as available metadata. COUNTRY: United States assigned to Mayo Clinic screening setting, not confirmed location of every enrolled patient. DUPLICATES: existing atlas AAB-000130 (prior Gilligan 2024 CAMKV paper) is scientifically related with reused patients, but this publication DOI is absent from supplied datasets.json and publications.json. SOURCES: https://pmc.ncbi.nlm.nih.gov/articles/PMC13781134/ ; https://pubmed.ncbi.nlm.nih.gov/42966323/ ; https://doi.org/10.1016/j.tranon.2026.103090 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11186719/."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1016-j-tranon-2026-103090",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-03",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
