@@ -315,6 +315,11 @@
     "technology": null
   },
   {
+    "platform_id": "lampe-lab-custom-antibody-array",
+    "name": "Lampe Lab Custom Antibody Array",
+    "technology": null
+  },
+  {
     "platform_id": "lampe-lab-custom-antibody-array-sa10",
     "name": "Lampe Lab Custom Antibody Array [SA10]",
     "technology": null

@@ -18879,5 +18879,81 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000296",
+    "record_type": "PAPER",
+    "title": "Posttranslational modifications induce autoantibodies with risk prediction capability in patients with small cell lung cancer",
+    "summary": "Small cell lung cancer (SCLC) elicits the generation of autoantibodies that result in unique paraneoplastic neurological syndromes. The mechanistic basis for the formation of such autoantibodies is largely unknown but is key to understanding their etiology. We developed a high-dimensional technique that enables detection of autoantibodies in complex with native antigens directly from patient plasma. Here, we used our platform to screen 1009 human plasma samples for 3600 autoantibody-antigen complexes, finding that plasma from patients with SCLC harbors, on average, fourfold higher disease-specific autoantibody signals compared with plasma from patients with other cancers. Across three independent SCLC cohorts, we identified a set of common but previously unknown autoantibodies that are produced in response to both intracellular and extracellular tumor antigens. We further characterized several disease-specific posttranslational modifications within extracellular proteins targeted by these autoantibodies, including citrullination, isoaspartylation, and cancer-specific glycosylation. Because most patients with SCLC have metastatic disease at diagnosis, we queried whether these autoantibodies could be used for SCLC early detection. We created a risk prediction model using five autoantibodies with an average area under the curve of 0.84 for the three cohorts that improved to 0.96 by incorporating cigarette smoke consumption in pack years. Together, our findings provide an innovative approach to identify circulating autoantibodies in SCLC with mechanistic insight into disease-specific immunogenicity and clinical utility.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma"
+    ],
+    "conditions": [
+      {
+        "name": "Small cell lung cancer",
+        "n": 98
+      },
+      {
+        "name": "Non-small-cell lung cancer",
+        "n": 47
+      },
+      {
+        "name": "Pancreatic cancer",
+        "n": 86
+      },
+      {
+        "name": "Colorectal cancer",
+        "n": 139
+      },
+      {
+        "name": "Breast cancer",
+        "n": 121
+      },
+      {
+        "name": "healthy  control",
+        "n": 518
+      }
+    ],
+    "total_sample_n": 1009,
+    "available_metadata": [
+      "cohort"
+    ],
+    "ig_type": [
+      "IgG",
+      "IgM"
+    ],
+    "platforms": [
+      {
+        "platform_id": "lampe-lab-custom-antibody-array",
+        "n_proteins_reported": 3600
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10117289/",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1126-scitranslmed-add8469",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "Primary: Lastwika et al., Science Translational Medicine 2023, DOI 10.1126/scitranslmed.add8469, PMID 36630482, PMCID PMC10117289. The abstract and Fig. 1A state 1,009 human plasma samples screened for approximately 3,600 autoantibody-antigen complexes. Fig. 1A partitions the assay-wide summary into SCLC 98 plus 125 controls; NSCLC 47 plus 47 controls; pancreatic cancer 86 plus 86 controls; colon cancer 139 plus 139 controls; breast cancer 121 plus 121 controls (total 1009). These Fig. 1A group counts describe a cross-cancer display, not necessarily independent nonoverlapping recruitment cohorts or a complete per-sample manifest. The SCLC discovery/confirmation/validation sequence specifically used CHS pre-diagnostic SCLC 17 case-control pairs (34), Fred Hutch diagnostic SCLC 26 case-control pairs (52), and Vanderbilt 55 SCLC cases plus 99 diagnostic comparison specimens (154), totaling 240 cohort entries (SCLC cases 98 and comparison specimens 142). This SCLC study-design total is NOT reconciled to the Fig. 1A SCLC comparison denominator 125, so do not assume those 142 controls equal the 125 plotted in the cross-cancer summary. The 1,009 total and Fig. 1A conditions are used for atlas-wide sample accounting; 240 is a distinct SCLC case-control analysis scope, not additional to 1,009. Platform is an IN-HOUSE antibody capture microarray that immobilizes commercially sourced antibodies to capture native antigen-autoantibody complexes from plasma, followed by anti-human IgG-SeTau647 and IgM-DyLight550; not HuProt full-length protein microarray. Discovery slide contained 3,600 antibody capture spots in triplicate (10,800 spots); 3,600 represents antibody captures/complexes, NOT verified unique proteins. Subsequent 14-subarray slides included 19 IgG and 66 IgM selected capture targets. New specific platform ID used because existing Lampe Lab SA4/SA7/SA9/SA10 platforms cannot be confidently matched to this 3,600-target discovery slide or selected mini-array. CHS and Fred Hutch SCLC participants are explicitly reused in Armstrong et al. 2026 (unmerged study-038.json, SSRN 7085282) for a DIFFERENT HuProt v4/citrullination experiment. Do not count the preprint as an exact platform or publication duplicate. An earlier atlas study AAB-000156 by Lastwika et al. 2019 concerns lung nodules and cannot be assumed to reuse participants. No GEO/ArrayExpress antibodyomic accession verified. GSE136580 referenced in the paper is EXTERNAL cancer transcriptomics, not an antibody array dataset. Sources: https://pubmed.ncbi.nlm.nih.gov/36630482/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10117289/ ; https://doi.org/10.1126/scitranslmed.add8469 ."
+    },
+    "provenance": {
+      "seed_id": "direct-pmid-36630482",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
