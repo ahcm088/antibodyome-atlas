@@ -18440,5 +18440,70 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000289",
+    "record_type": "PAPER",
+    "title": "B cell subsets are associated with durable responses in distinct cancer types after immune checkpoint inhibition",
+    "summary": "B cells are a critical arm of the adaptive immune system. However, the impact of B cells and antibody responses on overall cancer survival remains understudied. Here, we report results from a prospective randomized phase 2 trial of 106 patients treated with immune checkpoint inhibitors (ICIs) and identify that B cell antibody responses are associated with exceptional complete responses to ICI in certain cancer types. To further dissect the impact of B cell subtypes, we generated a comprehensive single-cell RNA sequencing database of intratumoral B cells in 12 tumor types from 152 patients. We found a context-dependent role for B cells, in which they are beneficial in certain cancer types and potentially unfavorable in others, with germinal center and memory B cells enriched in favorable prognosis cohorts and immunoglobulin A–positive plasma cells enriched in unfavorable prognosis cohorts. Depletion of B cells using rituximab in patients before surgery affected intratumoral T cell frequency and diversity. Furthermore, we show that B cells improve long-term overall survival even when T cell infiltrates are already high, indicating that a coordinated dual-arm T cell and B cell adaptive immune response is key to long-term tumor control. Overall, these results demonstrate that B cells and antibody responses in the proper context play an important role in durable complete responses in multiple tumor types.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "metastatic nonhematologic cancer",
+        "n": 38
+      }
+    ],
+    "total_sample_n": 38,
+    "available_metadata": [
+      "treatment",
+      "collection time point",
+      "clinical response category",
+      "tumor type",
+      "long-term follow-up"
+    ],
+    "ig_type": [
+      "IgG",
+      "IgM",
+      "IgA"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v3-1",
+        "n_proteins_reported": 17200
+      },
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 17200
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.science.org/doi/10.1126/scitranslmed.adv7928",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1126-scitranslmed-adv7928",
+    "curated_availability": {
+      "data_status": "unavailable",
+      "data_content": [],
+      "notes": "19 patients and 38 paired serum specimens from NCT02843165 underwent HuProt testing at baseline and 3 months after the start of immune checkpoint inhibitor (ICI) therapy; both IgG and IgM were measured. A subset of FIVE OF THE SAME PATIENTS was also analyzed with IgA secondary antibody; the five are not additional donors or new serum sampling time points. The trial included 106 randomized patients (ICI alone 48 and ICI+SBRT 58) but only 19 underwent documented HuProt antibody profiling. RESULTS p.2 report 20 patients categorized by long-term outcomes for an exploratory comparison (fig. S2), apparently conflicting with Methods n=19 profiled; exact discrepancy cannot be resolved without the supplementary file/sample manifest. ASSAY: serum immunoreactivity against more than 20,000 HuProt human antigen features, representing >80% of the human proteome. Both HuProt v3.1 and v4.0 were used owing to platform updates (Methods p.12). IgG and IgM confirmed for all 38 serum samples, and IgA for a five-patient subset; ig_type records measured classes without implying IgA was measured across all 38. COUNTRIES: clinical trial enrolled at UC San Diego, California, USA (Methods p.12); HABIT global transcriptomic sources are out of this antibodyome scope. References: curator-supplied PDF pp.1-2,4,12,14; https://doi.org/10.1126/scitranslmed.adv7928 ; https://clinicaltrials.gov/study/NCT02843165 ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1126-scitranslmed-adv7928",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-03",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
