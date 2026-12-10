@@ -19027,5 +19027,65 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000298",
+    "record_type": "PAPER",
+    "title": "Gephyrin Neurological Autoimmunity",
+    "summary": "Gephyrin is a postsynaptic scaffold protein essential for inhibitory neurotransmission. Gephyrin-immunoglobulin G (IgG) was reported, decades ago, in a single case of paraneoplastic stiff-person-like syndrome, but its broader clinical relevance remains unknown. While investigating unclassified synaptic IgGs mimicking amphiphysin-IgG, we identified gephyrin-IgG in 3 patients using human protein microarray. Gephyrin specificity was confirmed using confocal tissue-based immunofluorescence assay, cell-based assay, and Western blot. The 3 patients, all female, had: encephalitis (2) and myeloneuropathy and breast cancer (1). All had inflammatory cerebrospinal fluid and abnormal magnetic resonance imaging, and improved following immunotherapy. Gephyrin-IgG is associated with a treatable autoimmune neurological disease, sometimes paraneoplastic. ANN NEUROL 2026;100:781–787",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum",
+      "Cerebrospinal fluid"
+    ],
+    "conditions": [
+      {
+        "name": "Unclassified neural antibody samples (serum)",
+        "n": 273
+      },
+      {
+        "name": "Unclassified neural antibody samples (CSF)",
+        "n": 222
+      }
+    ],
+    "total_sample_n": 495,
+    "available_metadata": [
+      "specimen type"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 21000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://onlinelibrary.wiley.com/doi/10.1002/ana.78278",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1002-ana-78278",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "STUDY AND ASSAY: Pantuliano et al., Ann Neurol 2026;100(4):781-787; DOI 10.1002/ana.78278; PMID 42307210; PMCID PMC13587104. Between 2023-10-01 and 2025-09-30, 495 unclassified-neural-antibody (UNA) specimens (273 serum, 222 CSF) were identified following murine tissue-based indirect immunofluorescence screening. The Methods explicitly state that EACH UNA SAMPLE was tested with HuProt v4.0 (>21,000 proteins). Hence total_sample_n=495 and conditions are the documented tissue-based non-overlapping specimen groups, NOT three gephyrin-positive individuals. Number of unique donors in the 495-screening set is not reported and some serum/CSF specimens may be paired. GEphyrin-positive cases: three female patients, with three available sera and two available CSF specimens. PhIP-seq: the Results report no GPHN enrichment in 10 amphiphysin-IgG control patients analyzed by PhIP-seq. The paper does not show that PhIP-seq was used to profile all 495 UNA specimens; this separate targeted control analysis is excluded from the main HuProt platform and its sample total. PhIP-seq may be represented later as a separate experiment if method/library and its full sample scope can be reconciled from Supplemental Methods. PLATFORM: HuProt Human Proteome Microarray v4.0 from CDI Laboratories. The paper describes >21,000 assayed proteins. IgG confirmed by immunofluorescence and study classification. METADATA: Specimen tissue and unclassified neural-antibody status for entire screening cohort are explicit; sex, age, diagnosis, MRI, cancer, immunotherapy and outcomes are described for the THREE characterized patients only, not verified as sample-linked annotations for the entire screen. Country=United States is attributed to the Mayo Clinic specimen screening and IRB; it does not establish each participant residence or nationality. DATA AVAILABILITY: Publisher Data availability explicitly states: All data pertaining to this article are available on request. DUPLICATES: Exact DOI, PMID and title not found in supplied atlas datasets.json (259) or publications.json (211); no exact registered publication match. A related unmerged Gilligan et al. candidate (study-032.json; DOI 10.1002/acn3.70238) studies unclassified synaptic antibody screening at Mayo Clinic, but this paper covers 2023-2025 and donor/specimen overlap cannot be confirmed. Do not infer independent participants across the two papers. SOURCES: https://onlinelibrary.wiley.com/doi/10.1002/ana.78278 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13587104/ ; https://pubmed.ncbi.nlm.nih.gov/42307210/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1002-ana-78278",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
