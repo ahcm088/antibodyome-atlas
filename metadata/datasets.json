@@ -18955,5 +18955,77 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000297",
+    "record_type": "PAPER",
+    "title": "Citrullination of the Human Proteome Array Reveals Autoantibody Neoepitopes in SCLC",
+    "summary": "Background: Autoantibodies (AAb) are increasingly used for diagnosis and as risk-based biomarkers in cancer and autoimmune diseases. Small cell lung cancer (SCLC) is a unique disease, associated with aberrant AAb production that often manifests as neurological autoimmunity. Posttranslational modifications (PTM) can generate neoepitopes targeted by AAb, and a key PTM driving immune responses is the conversion of arginine to citrulline mediated by the peptidyl-arginine deaminases (PAD). Methods: We used a native Human Proteome Array (HuProt) to detect human AAb from plasma of SCLC patients, modified the array using the enzymes PAD2 and PAD4, and assessed how the AAb profiles differed. Findings: We found 86 increased AAb against native proteins in SCLC. We show that PAD2 is the primary isozyme expressed in SCLC patients and that PAD2 and PAD4 can citrullinate >40% and 24% of the recombinant proteins on HuProt, respectively. Approximately 52% of proteins were citrullinated with either PAD isoform. Using these PAD modified arrays to probe SCLC patient plasma compared to healthy controls, we found 112 novel AAb against citrullinated proteins. Notably, only 10% of the SCLC AAb against citrullinated proteins also bound unmodified protein. Interpretation: These findings demonstrate that AAb screens that do not account for PTMs are missing a substantial portion of the autoreactome. Importantly, this work provides a high-throughput platform that is unmatched in its ability to assess the immune activating “citrullinome” in human disease. Funding: Funded by NIH R01 CA243328, U01 CA268066, and R01 CA281801.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma"
+    ],
+    "conditions": [
+      {
+        "name": "Before small cell lung cancer diagnosis",
+        "n": 17
+      },
+      {
+        "name": "healthy control",
+        "n": 17
+      },
+      {
+        "name": "Small cell lung cancer",
+        "n": 26
+      },
+      {
+        "name": "Benign pulmonary nodule",
+        "n": 26
+      }
+    ],
+    "total_sample_n": 86,
+    "available_metadata": [
+      "cohort",
+      "disease status",
+      "diagnosis timing"
+    ],
+    "ig_type": [
+      "IgG",
+      "IgM"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 23135
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7085282",
+    "related_atlas_ids": [
+      "AAB-000296"
+    ],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-2139-ssrn-7085282",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "SSRN preprint (posted 10 July 2026), DOI 10.2139/ssrn.7085282, not peer reviewed. Native HuProt version 4 antibody screen: two INDEPENDENT matched case-control cohorts, CHS prediagnostic SCLC cases 17 and matched controls 17 (34 plasma specimens), and Fred Hutch diagnostic/pretreatment SCLC cases 26 and benign pulmonary nodule controls 26 (52 plasma specimens). This gives 86 individual native-array samples; both IgG and IgM detected from each plasma sample, so do not double count isotype channels. PAD-modified HuProt follow-up uses Fred Hutch SCLC plasma n=8 and control plasma from 8 controls pooled (one control pool is not eight independent array profiles), probed on untreated, PAD2-treated, and PAD4-treated arrays. These are SUBSETS/REUSES of the Fred Hutch cohort, not additional 16 independent individuals; precise technical slide counts and how many independent pooled control profiles were measured are not reported. Methods mention serum in the PAD section despite plasma cohorts; sample_tissue follows verified plasma clinical samples. HuProt v4 from CDI Labs; anti-human IgG (Alexa Fluor 647) and IgM (DyLight 550) simultaneous detection; native array scanned Innopsys InnoScan, GenePix v6; modified arrays scanned GenePix 4000B, GenePix v7. The results explicitly describe 23,135 non-control protein features in PAD-treatment comparisons; this is the article-reported array protein denominator, NOT post-QC retained autoantibody targets, and may include isoforms (paper also describes approximately 23,000 unique full-length proteins and controls, and >20,000 human proteins). 9,951 PAD2 and 5,604 PAD4 proteins met >=2-fold citrullination threshold; union 10,208 citrullinated proteins; not the entire screen count. Age, sex, BMI, smoking history and diagnostic timepoint are case-control matching variables; race and hybridization day used as regression covariates, so these are available analytically but a public individual-level clinical table has not been verified. Data Sharing statement: \"Data are available from corresponding author upon reasonable request.\" No accession to quantitative HuProt matrices, raw GPR, or processed files verified. The PDF references Supplemental Tables 1-4, but they were not included in the supplied 18-page PDF; no data_content tags assigned. Potential participant reuse with Lastwika et al., Science Translational Medicine 2023 doi:10.1126/scitranslmed.eadd8469, explicitly cited as previous description of the same CHS and Fred Hutch recruitment cohorts. This earlier study used a DIFFERENT in-house 3600-capture-antibody complex assay, so do not designate as an exact duplicate of this HuProt profiling; no earlier work atlas_id was confidently identified from registries. Sources: user-supplied ssrn-7085282.pdf pp.1,3-7,8,13; https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7085282 ; https://pubmed.ncbi.nlm.nih.gov/36630482/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-2139-ssrn-7085282",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
