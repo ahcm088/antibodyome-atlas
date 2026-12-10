@@ -18569,5 +18569,69 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000291",
+    "record_type": "PAPER",
+    "title": "Insights Into the Antigenic Repertoire of Unclassified Synaptic Antibodies",
+    "summary": "Objective: We sought to characterize the sixth most common finding in our neuroimmunological laboratory practice (tissue assay-observed unclassified neural antibodies [UNAs]), combining protein microarray and phage immunoprecipitation sequencing (PhIP-Seq). Methods: Patient specimens (258; 133 serums; 125 CSF) meeting UNA criteria were profiled; October 2022–September 2023. Top-ranking candidate antigens were validated in silico, by dual-staining confocal microscopy, and ≥ 1 protein-specific assay. Clinical data were reviewed. Results: Among 21 patients, 11 autoantibodies were characterized (serum, 19; CSF, all 9 available). Autoantigens were CACNA1I, 1; CAMK2B, 2; CLIP2, 1; FMN2, 2; MAP1A, 2; MAP2, 5; NECAB1, 1; SNAP91, 3; SRCIN1, 1; SYNJ1, 1; SYT3, 2. Analytical validation was by confocal TIIFA (all), western blot (10/10 available), and cell-based assay (5/5 performed). Clinical accompaniments were: encephalitis, 6; brainstem encephalitis, 2; encephalomyelitis, 2; cerebellar ataxia, 2; longitudinally extensive transverse myelitis (LETM), 2; sensory neuronopathy, 1; peripheral neuropathy, 4, and movement disorders, 2. Inflammatory MRI abnormalities were identified in 5/16 patients (31%) with CNS disorders: T2 signal change (2), LETM (2), leptomeningeal enhancement (1). Seven of 8 (88%) had inflammatory CSF (pleocytosis, 5 [median 25.5 cells, range 7–294]; elevated IgG index/synthesis rate, 4; CSF-exclusive oligoclonal bands, 4). Six had paraneoplastic causation (lung cancer, 2; other, 4); 3 were postinfectious (1 each of COVID-19, HSV-1, and post-Group A streptococcal infection). Of 9 immunotherapy-treated patients, 5 improved. Interpretation: UNAs are partly accounted for by a repertoire of diverse mostly intracellular synaptic antigens. Their characterization is expedited by protein arrays and PhIPSeq. Further individual studies are needed to assess them as disease biomarkers.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum",
+      "Cerebrospinal fluid"
+    ],
+    "conditions": [
+      {
+        "name": "Synaptic unclassified neural antibody sample (serum)",
+        "n": 133
+      },
+      {
+        "name": "Synaptic unclassified neural antibody sample (CSF)",
+        "n": 125
+      }
+    ],
+    "total_sample_n": 258,
+    "available_metadata": [
+      "specimen type"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 21000
+      },
+      {
+        "platform_id": "phip-seq",
+        "n_proteins_reported": 490834
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://doi.org/10.1002/acn3.70238",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1002-acn3-70238",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "SCOPE: From Gilligan et al., Annals of Clinical and Translational Neurology, first online November 6, 2025; print 2026 (vol. 13, issue 3, pages 547-561), DOI 10.1002/acn3.70238, PMID 41195642. SCREENING COHORT: 258 synaptic unclassified neural antibody (UNA) specimens from 238 unique patients; 133 serum and 125 cerebrospinal-fluid specimens, collected/reviewed October 1, 2022 to September 30, 2023 at the Mayo Clinic Neuroimmunology Laboratory. These 258 specimens were screened using both HuProt v4 protein microarray and an in-house PhIP-Seq protocol. Conditions are specimen compartments and are NOT independent clinical case-control disease groups; all screened specimens were synaptic-UNA-positive by tissue indirect immunofluorescence. There is no reported healthy-control discovery-screening group. Broader pre-screened UNA material (331 specimens from 305 people: 184 serum, 147 CSF) is not part of the 258 dual-platform discovery profiles. Antigens initially considered in 61 patients (34 candidates); 11 validated antibodies were found in 17 original screened patients; 4 additional historical biorepository cases yielded 21 characterized patients overall. The latter counts represent validation and extension, not additional discovery microarrays. PLATFORMS: HuProt.v4 from CDI Laboratories is matched to existing atlas platform huprot-human-proteome-microarray-v4-0. In-house PhIP-Seq is represented conservatively by existing generic phip-seq platform; library scope, composition and its exact more-specific platform identity were NOT independently verified. IgG neural-antibody reactivity explicitly confirmed. CLINICAL METADATA: Serum-vs-CSF, source laboratory and synaptic UNA screening status apply to 258 source specimens. Detailed age, sex, syndrome/neurological phenotype, MRI/CSF findings, cancer association and treatment/outcomes are reported for characterized validation patients, NOT established for all 238 screening patients and not demonstrably linkable to a public sample matrix. AVAILABILITY: Authors explicitly state supporting research data are available from the corresponding author on reasonable request and are not publicly available due to privacy or ethical restrictions. Source URLs: https://doi.org/10.1002/acn3.70238 ; https://pubmed.ncbi.nlm.nih.gov/41195642/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1002-acn3-70238",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
