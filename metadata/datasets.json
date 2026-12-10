@@ -18756,5 +18756,60 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000294",
+    "record_type": "PAPER",
+    "title": "Autoantibody-Based Models for the Diagnosis and Activity Assessment of Takayasu Arteritis",
+    "summary": "The precise diagnosis and activity assessment of Takayasu arteritis (TA) remain challenging. Using a two-phase approach, we screened serum from 9 TA patients and 10 healthy controls via HuProt microarrays, identifying three novel autoantibodies (anti-Table 2, anti-TRAC, anti-LILRA5). These were validated by ELISA in 175 samples (61 active TA, 42 inactive TA, 72 controls). Logistic regression models were developed from training (70%) and test (30%) sets. For diagnosis, Model 1 achieved AUCs of 0.88 and 0.86, outperforming CRP (0.58) and ESR (0.61). For activity assessment, Model 2 achieved AUCs of 0.78 and 0.79, superior to CRP (0.62) and ESR (0.58). These novel autoantibody-based models enable accurate, non-invasive diagnosis and activity assessment in TA.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Takayasu arteritis",
+        "n": 9
+      },
+      {
+        "name": "Healthy control",
+        "n": 10
+      }
+    ],
+    "total_sample_n": 19,
+    "available_metadata": [],
+    "ig_type": [],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray",
+        "n_proteins_reported": 21155
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://link.springer.com/article/10.1007/s12265-026-10824-1",
+    "related_atlas_ids": [],
+    "country": [
+      "China"
+    ],
+    "publication_id": "doi-10-1007-s12265-026-10824-1",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "Primary publication: Wu et al., Journal of Cardiovascular Translational Research 19, article 96 (2026), DOI 10.1007/s12265-026-10824-1, PMID 42547663. HuProt discovery phase profiled 19 serum samples: 9 Takayasu arteritis (TA) patients and 10 healthy controls. An INDEPENDENT validation phase tested three candidate antigens by ELISA in 175 additional samples: 61 active TA, 42 inactive TA, 72 healthy controls; these ELISA-only samples are excluded from the 19-sample proteome-wide total and are NOT additional HuProt arrays. The authors report 21,155 purified full-length human proteins on the HuProt array. Exact HuProt version and detected immunoglobulin isotype are not specified in the examined main Methods and should not be assumed. The manuscript names candidates as anti-Table 2, anti-TRAC and anti-LILRA5; \"Table 2\" appears in the source text and is retained as printed. The discovery group was not divided into active and inactive TA in the stated counts. Available metadata are described in clinical tables for study participants, but a sample-linked antibody-intensity matrix and raw GPR files have not been verified as public. Data Availability explicitly states datasets are available from the corresponding author on reasonable request. The article has electronic Supplementary Material 1 (DOCX), not independently assessed for underlying intensity matrices. Related existing atlas entry AAB-000207 concerns a different Takayasu arteritis publication and should not be marked as an accession-level duplicate. Sources: https://link.springer.com/article/10.1007/s12265-026-10824-1 ; https://pubmed.ncbi.nlm.nih.gov/42547663/."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1007-s12265-026-10824-1",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
