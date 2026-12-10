@@ -18693,5 +18693,68 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000293",
+    "record_type": "PAPER",
+    "title": "B-cell dysregulation and broad autoantibody repertoire underlie the immunopathology of MIS-C",
+    "summary": "Multisystem inflammatory syndrome in children (MIS-C) shares clinical and laboratory features with other hyperinflammatory disorders, including hemophagocytic lymphohistiocytosis (HLH)1,2; however, it also presents with distinct manifestations such as myocarditis, gastrointestinal symptoms, and microangiopathy alongside the presence of autoantibodies that correlate with autoimmune-mediated tissue damage and inflammation.3 Although extensive research has been conducted to examine and characterize the distribution and subsets of cellular immune compartments, particularly T cells,1 studies within the humoral immune compartment have focused primarily on neutralizing antibodies. However, B-cell dysregulation, autoreactivity, and autoantibodies that contribute to immune pathology remain underexplored. Here, we have performed a systematic evaluation of B-cell subsets, autoantibodies, and correlations between immune phenotypes and clinical parameters to better understand how B-cell dysregulation contributes to immune manifestations observed in MIS-C.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Multisystem inflammatory syndrome in children",
+        "n": 14
+      },
+      {
+        "name": "Healthy controls",
+        "n": 11
+      },
+      {
+        "name": "COVID-19",
+        "n": 16
+      }
+    ],
+    "total_sample_n": 41,
+    "available_metadata": [
+      "COVID-19 disease stage"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "phip-seq-whole-human-proteome",
+        "n_proteins_reported": 490834
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.jacionline.org/article/S0091-6749(26)00495-1/fulltext",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1016-j-jaci-2026-07-004",
+    "curated_availability": {
+      "data_status": "unavailable",
+      "data_content": [],
+      "notes": "SOURCE AND SCOPE: Malik et al., J Allergy Clin Immunol 2026;158(4):1152-1156, DOI 10.1016/j.jaci.2026.07.004, PMID 42559789, is indexed as a Letter on B-cell dysregulation and broad autoantibody repertoires in multisystem inflammatory syndrome in children (MIS-C). The primary article and supplied Online Repository supplementary Methods identify phage immunoprecipitation sequencing (PhIP-seq), NOT HuProt protein microarray. ANTIBODY ASSAY: Human-proteome 90-mer peptide PhIP-seq and viral 56-mer Vir3 peptide libraries were screened. TISSUE/ISOTYPE: Supplementary PhIP-seq protocol explicitly uses serum and IgG; the main article also calls the phage experiment plasma, creating a terminology discrepancy. Serum is preferred as the detailed assay-method source. IgG is established via protocol rather than inferred from B-cell phenotypes. AVAILABILITY: Figures show peptide hit counts and top 30 enriched peptides, but neither supplied PDF nor supplementary DOCX provides a public sample-by-peptide read count/enrichment matrix, FASTQ archive, accession, or explicit author-on-request statement. SOURCES: main article https://www.jacionline.org/article/S0091-6749(26)00495-1/fulltext (uploaded PIIS0091674926004951.pdf, pp 1,3-5); supplementary online methods (uploaded mmc1(2).docx, especially PhIP-Seq Screening); DOI https://doi.org/10.1016/j.jaci.2026.07.004 ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1016-j-jaci-2026-07-004",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
