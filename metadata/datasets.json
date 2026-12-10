@@ -18811,5 +18811,73 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000295",
+    "record_type": "PAPER",
+    "title": "Multiomics profiling of APECED peripheral blood highlights compositional increases in alternatively activated B cell subsets",
+    "summary": "APECED (Autoimmune PolyEndocrinopathy Candidiasis Ectodermal Dystrophy) is a rare syndrome of multi-organ autoimmunity driven by the presence of self-reactive T cells and autoantibodies caused by mutations in the gene Autoimmune regulator (AIRE). Compared to the well-defined role of AIRE in establishing and maintaining T cell central tolerance, less is known about how AIRE deficiency impacts B cell phenotypes that may contribute to a breakdown in peripheral B cell tolerance. Here we analyzed serum and peripheral blood cells from APECED patients and healthy donors using autoantibody profiling, proteomics, flow cytometry, scRNAseq based subset analysis, BCRseq, and autoantigen binding assays finding significant changes to the APECED B cell compartment. We show that while Naive and Transitional B cells are reduced, alternatively activated B cell subsets are expanded in APECED patients including IgM CD27+ and class switched Atypical B cells which exhibit BCR chain features prone to autoreactivity. Antibodies derived from either APECED or Healthy class switched atypical B cells bind autoantigens at significantly higher rates than control IgG B cells. Serum autoantibodies and proteomics highlight APECED common and patient variable changes. These results together show that APECED causes a compositional shift towards subsets that may promote broken B cell tolerance and autoimmunity.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Autoimmune PolyEndocrinopathy Candidiasis Ectodermal Dystrophy",
+        "n": 10
+      },
+      {
+        "name": "Healthy control",
+        "n": 10
+      }
+    ],
+    "total_sample_n": 20,
+    "available_metadata": [
+      "age",
+      "sex",
+      "ethnicity",
+      "height",
+      "weight",
+      "BMI",
+      "allergies",
+      "medications",
+      "clinical manifestations",
+      "skin manifestations"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray",
+        "n_proteins_reported": 21000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.biorxiv.org/content/10.64898/2026.07.24.740518v1",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-64898-2026-07-24-740518",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "BioRxiv v1 posted 27 July 2026; Galbavy et al., DOI 10.64898/2026.07.24.740518. Human APECED and matched healthy donor cohort: n=10 per group (7 females and 3 males each; whole blood and serum collected); HuProt/CDI Laboratories serum autoantibody profiling with Alexa 647 anti-human IgG Fc-specific detection. Assay samples are serum; peripheral blood/PBMC scRNA-seq and BCR-seq, Olink Explore 3072 serum proteomics, and recombinant B-cell-derived antibody bead assays are distinct experimental modalities and are not counted as additional HuProt specimens. Human 10-patient APECED clinical metadata include age, sex, ethnicity, medications, clinical manifestations/skin manifestations; donor-level metadata for all controls and array-linked matrix are not verified here. Data availability text states flow cytometry, autoantibody profiling and other assay data are provided in supplemental material, and additional data/material are available upon request; however the downloadable supplementary antibody-intensity files and raw GPRs were not independently retrieved or checked. GEO GSE339254 is submitted for single-cell multiomics/proteomics: it is NOT verified as a HuProt accession and is therefore NOT entered in source_ids.geo_id. Similar existing atlas APECED/AIRE studies AAB-000099 and AAB-000117 are topic-related but no shared source accession or same publication was established; related_atlas_ids left empty. Sources: https://www.biorxiv.org/content/10.64898/2026.07.24.740518v1 ; https://www.researchgate.net/publication/410880143_Multiomics_profiling_of_APECED_peripheral_blood_highlights_compositional_increases_in_alternatively_activated_B_cell_subsets ; https://labs.sciety.org/articles/by?article_doi=10.64898%2F2026.07.24.740518 ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-64898-2026-07-24-740518",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
