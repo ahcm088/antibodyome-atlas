@@ -19144,5 +19144,68 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000300",
+    "record_type": "PAPER",
+    "title": "Antibody Profiles in Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections",
+    "summary": "Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections (PANDAS) is characterized by prepubertal abrupt onset of obsessive-compulsive disorder (OCD). The sine qua non is group A streptococcus (GAS) infection, which is hypothesized to elicit an IgG-class anti-GAS antibody response that cross-reacts with antigens in the basal ganglia. However, the association between GAS antibody (GAS-IgG) levels and PANDAS has been inconsistent, and qualitative differences in GAS-IgG profiles have not been carefully evaluated in well-phenotyped cohorts. Moreover, independent studies have yet to converge on anti-neural autoantibodies that are specific to PANDAS. Here, we used phage display immunoprecipitation sequencing (PhIP-Seq) to perform ultra-deep anti-pathogen antibody repertoire profiling of serum from definitive pediatric PANDAS patients (N = 34) collected as part of a prior double-blind, placebo-controlled clinical trial of intravenous immunoglobulin (IVIg). PANDAS cases were compared to pediatric controls without a history of neuropsychiatric illness (N = 31). To assess for objective evidence of neuroglial injury, serum neurofilament light (NfL) and glial fibrillary acidic protein (GFAP) levels were compared to healthy pediatric controls. Within PANDAS, NfL and GFAP levels were compared between pre- and post-treatment sera. To evaluate for central autoantibodies, a subset of baseline cerebrospinal fluid (CSF) samples (N = 25) was profiled by full-length human protein microarray. Though GAS reactivity by PhIP-Seq was well correlated with clinical anti-DNaseB and anti-streptolysin O titers, there were no quantitative or qualitative differences in GAS-IgG profiles between PANDAS and controls. Furthermore, NfL and GFAP levels did not differ between cases and controls. Within PANDAS, changes in NfL or GFAP levels at six weeks did not differ between placebo and IVIg groups. However, CSF autoantibody profiling by protein microarray revealed infrequent but notable candidate autoantibodies. In one patient, we identified autoantibodies against Argonaute family proteins (AGO-IgG), a marker of autoimmune sensory neuropathy. Longitudinal measurement of AGO-IgG in sera revealed that titers were unchanged after placebo, but decreased after IVIg, coinciding with symptomatic improvement, including a decrease in that patient’s CY-BOCS score. Overall, these results do not support an etiologic role for GAS-IgG in PANDAS. However, some individuals diagnosed with PANDAS may harbor anti-neural autoantibodies.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum",
+      "Cerebrospinal fluid"
+    ],
+    "conditions": [
+      {
+        "name": "Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections",
+        "n": 25
+      },
+      {
+        "name": "Healthy control",
+        "n": 42
+      }
+    ],
+    "total_sample_n": 67,
+    "available_metadata": [
+      "sample tissue"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 21000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "NCT01281969",
+        "NCT00298246"
+      ]
+    },
+    "dataset_link": "https://www.biorxiv.org/content/10.64898/2026.05.11.724168v1.full",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-64898-2026-05-11-724168",
+    "curated_availability": {
+      "data_status": "unavailable",
+      "data_content": [],
+      "notes": "IDENTITY: Esparza TJ, Lee NF, Pekar M, Khil PP, Bartley CM. Antibody Profiles in Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections. bioRxiv preprint, 14 May 2026; doi:10.64898/2026.05.11.724168; PMID 42182424; PMCID PMC13192674. EXPERIMENTS AND SAMPLE DENOMINATORS: The abstract explicitly reports 34 PANDAS and 31 pediatric healthy-control sera in the PanSeq pathogen-targeted PhIP-seq screening (65 sera total). It separately reports 25 baseline PANDAS CSF samples screened by HuProt v4.0 (subset of the PANDAS cohort). The PANDAS CSF samples overlap individuals with PANDAS serum and are not additional participants. Healthy-serum reference z-score distributions (N=42) were used to score CSF HuProt array profiles; the full text does not establish whether these 42 sera were freshly assayed in this investigation or pre-existing reference measurements, so these are not added to the total. ASSAYS: PanSeq exposure phage-display immunoprecipitation sequencing (PhIP-seq) for IgG responses to bacterial/viral/pathogen peptides (~753,000 peptides in the library; not 753,000 distinct proteins). Separately, CDI Labs HuProt Human Proteome Microarray v4.0 screened 25 PANDAS CSF samples using a ~21,000-protein array. OUTCOMES AND ASSOCIATED MEASUREMENTS: Participants came from prior NIH study NCT01281969 and control study NCT00298246; trial enrollment and treatment arms are not mapped to each assay specimen in the available report. DATA AVAILABILITY: No verified raw sequencing accession and no verified data-availability promise for the quantitative screening data. DUPLICATES: No DOI/PMID/title match in the supplied 259 dataset or 211 publication records. This study is a preprint, not peer-reviewed. SOURCE: https://pmc.ncbi.nlm.nih.gov/articles/PMC13192674/ ; https://pubmed.ncbi.nlm.nih.gov/42182424/ ; https://www.biorxiv.org/content/10.64898/2026.05.11.724168v1.full ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-64898-2026-05-11-724168",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
