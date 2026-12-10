@@ -19087,5 +19087,62 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000299",
+    "record_type": "PAPER",
+    "title": "Proteome-wide serology reveals immune-defined subtypes of gastrointestinal disease in systemic sclerosis",
+    "summary": "Background Gastrointestinal (GI) involvement in systemic sclerosis (SSc) affects up to 90% of patients and is a major driver of morbidity and mortality. Despite its clinical importance, GI disease in SSc is highly heterogeneous, with upper and lower GI manifestations representing distinct phenotypic extremes whose underlying immunologic basis remains poorly defined. Methods: We performed unbiased, proteome-wide autoantibody profiling using a human protein microarray comprising >21,000 full-length proteins (>80% of the human proteome). Sera from patients with SSc and isolated upper GI dysmotility (n=23), isolated lower GI dysmotility (n=17), and non-SSc controls (n=20) were analyzed. Enriched autoantibodies were identified using Fisher’s exact test, and unsupervised clustering was applied to define serology-based patient subsets and relate immune signatures to clinical phenotypes. Results: Distinct autoantibody profiles differentiated patients with upper versus lower GI disease. Upper GI–predominant SSc was characterized by enrichment of previously unreported autoantibodies, including those targeting TiSSc1/2 (newly identified proteins encoded within the MIRLET7BHG locus), FAM9C, SPATA20, FAM110D, EMILIN1, CARD14, SMN1, KCTD7, and PHYHD1, whereas lower GI disease was associated with antibodies against HAO2, KLHL7, SUFU, APPL1, BNIP2, UCHL3, ZNF385A, LIMD1, MAGEA9, and PPP2R3C. Serology-driven clustering identified four reproducible subgroups with distinct patterns of GI, pulmonary, vascular, and autonomic involvement, defining clinically meaningful disease phenotypes that extend beyond traditional anatomic classification. Conclusions: Proteome-scale serological profiling reveals previously unrecognized autoimmune signatures underlying GI heterogeneity in SSc. These findings support a shift from anatomy-based to serology-defined classification of SSc GI disease and provide a foundation for biomarker development, patient stratification, and precision medicine approaches in this population.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Systemic sclerosis",
+        "n": 40
+      },
+      {
+        "name": "healthy control",
+        "n": 20
+      }
+    ],
+    "total_sample_n": 60,
+    "available_metadata": [
+      "gastrointestinal dysmotility location"
+    ],
+    "ig_type": [],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 21000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.biorxiv.org/content/10.64898/2026.05.19.724137v1",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-64898-2026-05-19-724137",
+    "curated_availability": {
+      "data_status": "unavailable",
+      "data_content": [],
+      "notes": "IDENTITY: McMahan ZH, Puttapaka S, Hulett T, et al. Proteome-wide serology reveals immune-defined subtypes of gastrointestinal disease in systemic sclerosis. bioRxiv preprint, posted 21 May 2026, DOI 10.64898/2026.05.19.724137, PMID 42239272, PMCID PMC13228441. SAMPLES: The primary abstract explicitly reports 23 serum specimens/patients with systemic sclerosis (SSc) and isolated upper gastrointestinal dysmotility, 17 with SSc and isolated lower gastrointestinal dysmotility, and 20 non-SSc controls (total 60). These groups are disjoint in the abstract. PLATFORM: Full-text Methods explicitly specify CDI Laboratories HuProt Human Proteome Microarray v4.0, featuring more than 21,000 unique full-length human proteins and isoforms, with duplicate spots and reported technical replicates. Net antigen signal is described as background-subtracted median spot intensity, log2 transformed and median-total-signal normalized per sample. IMMUNOGLOBULIN: High-throughput autoantibody reactivity is verified; specific secondary antibody/isotype for the HuProt run could not be independently confirmed. METADATA: Phenotype (upper/lower isolated GI dysmotility and non-SSc control), SSc diagnosis, GI symptom burden (UCLA GIT 2.0), and additional GI/pulmonary/vascular/autonomic clinical descriptors are described in the manuscript/tables, but no machine-readable 60-row donor metadata sheet was verified. DUPLICATES: Supplied snapshots of datasets.json (259 entries) and publications.json (211 entries) contain no exact match for DOI, PMID, paper title, or authors McMahan/Puttapaka. Existing systemic sclerosis autoantibody study AAB-000174 uses a different publication/assay, not a confirmed shared source. SOURCES: https://www.biorxiv.org/content/10.64898/2026.05.19.724137v1 ; https://pubmed.ncbi.nlm.nih.gov/42239272/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13228441/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-64898-2026-05-19-724137",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
