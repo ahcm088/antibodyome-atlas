@@ -18633,5 +18633,65 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000292",
+    "record_type": "DATASET",
+    "title": "Thymic keratin 76 shapes skin-specific central tolerance",
+    "summary": "Keratin gene mutations are often associated with inflammatory skin disorders, in which the ensuing immunopathology is generally attributed to disrupted barrier integrity and consequent microbial invasion. Here, we challenge this paradigm by demonstrating a role for keratin 76 (Krt76) in thymic central tolerance to skin-targeting autoimmune responses. We show that transfer of Krt76-/- thymic lobes under the kidney capsules of athymic recipients is sufficient to induce expansion of effector T cells in the secondary lymphoid organs, T cell skin infiltration, and autoantibody reactivity to both skin and oral mucosa tissue. Mechanistically, we demonstrate that loss of thymic Krt76 expression disrupts canonical differentiation of the thymic medulla and impacts the development of post-AIRE-expressing keratinocyte-like mimetic medullary epithelial cells (termed CorneoTECs). Notably, Krt76-expressing CorneoTECs differentially express a specific skin and oral mucosa-associated gene signature, including skin-specific tissue self-antigens (TSAs). Importantly, in the absence of Krt76 this skin and oral mucosa TSA signature is almost entirely lost, and T cell negative selection is affected. Collectively, these data highlight a heretofore unanticipated role for Krt76 in thymic central tolerance to skin and oral mucosa-targeting T cells and suggest that loss-of-keratin-associated skin disorders could also include autoimmune pathologies.",
+    "organism": [
+      "Mus musculus"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "thymus graft recipients",
+        "n": 10
+      }
+    ],
+    "total_sample_n": 10,
+    "available_metadata": [
+      "thymus graft genotype",
+      "experimental group",
+      "mouse model"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 23156
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.64898/2026.08.27.747460"
+      ]
+    },
+    "dataset_link": "https://www.biorxiv.org/content/10.64898/2026.08.27.747460v1.full",
+    "related_atlas_ids": [],
+    "country": [],
+    "publication_id": "doi-10-64898-2026-08-27-747460",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "differential_expression"
+      ],
+      "notes": "PREPRINT: Gelmetti et al., Thymic keratin 76 shapes skin-specific central tolerance, bioRxiv preprint version 1, DOI 10.64898/2026.08.27.747460 (not verified as a peer-reviewed publication). BIOLOGICAL SCOPE: HuProt autoantibody profiling was done on mouse serum from Foxn1nu nude recipients grafted with Control (Krt76-/+) or Krt76-/- thymus. The Methods state n=5 animals/genotype combined; this candidate interprets that as five animals in each of two transplantation groups, totaling ten individual animal sera. ASSAY: HuProt Human Proteome Microarray v4.0 (CDI Labs) with IgG reactivity, processed by PEPperPRINT GmbH. Mouse serum reacts to human-proteome targets; organism is Mus musculus (antibody-producing organism). Intensity differences were calculated against secondary-antibody controls. The reported downstream procedure removed control spots, required >=70% sequence homology to mouse counterparts and tissue-restricted expression annotations, logarithmized positive intensity differences, and used log2 fold changes between Krt76-/-/nu and Control/nu. DATA AVAILABILITY: The online preprint describes Supplementary Table 2 with IgG autoantibody protein-specificity and log2 intensity-difference/fold-change analyses. No public raw GPR archive, complete sample-by-protein matrix, or accession-specific antibody data repository was independently confirmed. The data-availability statement promises future deposition of scRNA-seq files, not of HuProt antibody data. METADATA: genotype/transplanted thymus group, experimental recipient model and biospecimen type are supported by Methods; per-animal identifiers and full demographic details are unverified. PRIMARY SOURCE: https://www.biorxiv.org/content/10.64898/2026.08.27.747460v1.full ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-64898-2026-08-27-747460",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-09",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
