@@ -18505,5 +18505,69 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000290",
+    "record_type": "PAPER",
+    "title": "Copine-4 Paraneoplastic Autoimmune Encephalitis",
+    "summary": "We characterize copine-4 (CPNE4)-IgG and report clinical associations. Among 844 samples with unclassified neural IgGs identified by mouse-brain indirect immunofluorescence assay over 2 years, 5 samples (serum, 3; CSF, 2) from 3 patients produced a distinctive cerebrum-restricted synaptic pattern. Protein microarray disclosed CPNE4 “top hit” in those 3 patients; specificity was confirmed by 3 CPNE4-specific assays (confocal IFA, cell-based, and western blot). Median onset age was 67 years (range 60–68); all had encephalitis: a brainstem syndrome during immune checkpoint inhibitor therapy for lung cancer (2) and anti-NMDA-receptor encephalitis accompanied by neuroectoderm-lineage cancer (1). To date, CPNE4-IgG has paraneoplastic encephalitis significance.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum",
+      "Cerebrospinal fluid"
+    ],
+    "conditions": [
+      {
+        "name": "autoimmune encephalitis",
+        "n": 5
+      }
+    ],
+    "total_sample_n": 5,
+    "available_metadata": [
+      "specimen type",
+      "age at symptom onset",
+      "sex",
+      "cancer diagnosis",
+      "neurological phenotype",
+      "immune checkpoint inhibitor treatment",
+      "MRI findings",
+      "treatment",
+      "neurological outcomes"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 21000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://onlinelibrary.wiley.com/doi/10.1002/acn3.70545",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1002-acn3-70545",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "SCOPE: Fang et al. (2026), DOI 10.1002/acn3.70545. PAPER-level cohort of 844 serum/CSF specimens with unclassified neural IgG identified during mouse-brain indirect immunofluorescence screening at the Mayo Clinic Neuroimmunology Laboratory (October 2022 to September 2024); the article describes these residual samples as screened with HuProt v4.0 (>21,000 human proteins). Only five CPNE4-reactive specimens (3 serum, 2 CSF) from three patients showed the characteristic pattern. The article elsewhere states \"remaining 841 unclassified samples\" in connection with CPNE4 top-50 protein-array ranking, which appears to be a count at the patient rather than specimen level and cannot be fully reconciled without the source sample manifest.  Only the HuProt platform is listed to represent the discovery screening; v4.0 platform_id reused. The paper reports >21,000 human protein targets. AVAILABILITY: publisher states \"Data are available from the corresponding author upon reasonable request\". METADATA: the manuscript provides specimen type, screening group, CPNE4 positivity, and detailed case-level clinical characteristics (sex, onset age, cancer subtype, ICI exposure, neurologic symptoms, MRI, CSF characteristics, treatments and outcomes) for the 3 CPNE4-positive patients. Country United States refers to the Mayo Clinic testing site, not independently confirmed recruitment geography for all patients.  PRIMARY SOURCES: https://onlinelibrary.wiley.com/doi/10.1002/acn3.70545 ; https://pubmed.ncbi.nlm.nih.gov/42830418/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC13635405/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1002-acn3-70545",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-08",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
