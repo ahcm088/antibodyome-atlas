@@ -19461,5 +19461,65 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000305",
+    "record_type": "DATASET",
+    "title": "Proteome-wide autoantibody profiling in systemic sclerosis patients and healthy controls using HuProt protein microarrays",
+    "summary": "This study aimed to identify autoantibody targets in systemic sclerosis (SSc) through proteome-wide screening using HuProt v4.0 human protein microarrays (CDI Laboratories). Serum samples from 11 patients with SSc and 28 healthy controls were analyzed for IgG autoantibody reactivity against more than 21,000 full-length human proteins. Arrays were incubated with diluted serum, followed by fluorescent detection of bound human IgG and confirmation of printed proteins using anti-GST antibodies. Fluorescence signals were acquired using an Innoscan 1100AL scanner and processed using GenePix and the R package arrayrank (https://github.com/DrAhmetYalcinkaya/arrayrank). The resulting autoantibody reactivity profiles were compared between SSc patients and healthy controls to identify candidate autoantigens associated with systemic sclerosis.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Healthy control",
+        "n": 28
+      },
+      {
+        "name": "Systemic sclerosis",
+        "n": 11
+      }
+    ],
+    "total_sample_n": 39,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 21000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": "E-MTAB-17958",
+      "other_accessions": [
+        "10.6019/E-MTAB-17958",
+        "A-GEOD-22059"
+      ]
+    },
+    "dataset_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-17958",
+    "related_atlas_ids": [],
+    "country": [],
+    "publication_id": null,
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "raw"
+      ],
+      "notes": "PRIMARY SOURCE: curator-supplied EMBL-EBI BioStudies submission JSON for ArrayExpress E-MTAB-17958, released 2026-12-10 (dataset DOI 10.6019/E-MTAB-17958). The verified title and summary are taken exactly from the deposited study metadata. SUMMARY PROVENANCE: summary reproduces the study-level Description field verbatim, not a peer-reviewed publication abstract; no linked research publication or original journal abstract was identified in the supplied JSON. SAMPLES: submission identifies 39 assays/samples, 28 disease=normal controls and 11 disease=Systemic Sclerosis, corroborated by factor and source-characteristic tables and 39 uniquely named raw GenePix .gpr files. These are 39 assay files; the submission describes serum from 39 people, but patient-level uniqueness is not independently audited from the SDRF. ASSAY: HuProt v4.0 full-length human protein microarrays (CDI Laboratories), profiling serum IgG; more than 21,000 proteins is nominal array coverage. DATA AVAILABILITY: BioStudies metadata lists 39 raw .gpr files plus IDF and SDRF. AVAILABLE METADATA: disease, organism, organism part, sample identifiers and raw file names are identifiable from the study record; sex, age, treatment, clinical subtype, and detailed patient-level phenotypes are not reported here. COUNTRY: Uppsala University is the submitter affiliation, not verified specimen recruitment location, therefore country=[]. PUBLICATION: 10.6019/E-MTAB-17958 is a DATASET DOI, not a peer-reviewed article DOI; publication_id=null and no new_publication is proposed. A-GEOD-22059 is a BioStudies array-design identifier, not a GEO study accession. DUPLICATES: exact E-MTAB-17958 was absent from the previously supplied datasets.json/publications.json; related systemic sclerosis antibodyome work may exist, but the supplied metadata does not establish cohort overlap. Platform ID huprot-human-proteome-microarray-v4-0 is already present in the provided platforms registry. SOURCES: https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-17958 ; uploaded E-MTAB-17958.json."
+    },
+    "provenance": {
+      "seed_id": "direct-accession-E-MTAB-17958",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-11",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
