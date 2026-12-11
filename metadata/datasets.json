@@ -19270,5 +19270,75 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000302",
+    "record_type": "PAPER",
+    "title": "SARS-CoV-2-Induced IgG Repertoires Shape Gamma-Delta T Cell Responses: Evidence for Direct IgG-Membrane Interaction According to Disease Severity",
+    "summary": "Immunoglobulin G (IgG) is a central component of humoral immunity in coronavirus disease 2019 (COVID-19); however, increasing evidence suggests that infection-induced IgG repertoires exert immunomodulatory effects beyond classical antiviral functions. In this study, we investigated whether IgG from patients with moderate or severe COVID-19 directly modulates human peripheral γδ T cells and whether these effects are associated with disease severity-dependent IgG idiotype profiles. Purified IgG from non-exposed healthy controls, moderate COVID-19 patients, or severe COVID-19 patients was incubat-ed with peripheral blood mononuclear cells from healthy donors. γδ T cell phenotype, subset distribution, homing markers, and cytokine production were assessed by flow cytometry, while direct IgG–cell interactions were evaluated using fluorescent IgG binding assays. In parallel, proteomic profiling using human proteome microarrays was performed to identify γδ T cell-expressed protein targets recognized by COVID-19-induced IgG. IgG from SARS-CoV-2-infected individuals selectively reduced Vγ9+Vδ2+ γδ T cells, altered memory differentiation, downregulated CCR5, CCR6, and CD161 expression, and reshaped cytokine production in a severity-dependent manner. COVID-19 IgG bound directly to the γδ T cell membrane without inducing apoptosis, indicating a non-cytotoxic mechanism of modulation. Proteomic analysis revealed a marked expansion and diversification of γδ T cell-associated IgG targets in COVID-19, particularly in severe disease, with enrichment of pathways related to immune signaling and inflammation. Collectively, these findings identify γδ T cells as direct functional targets of SARS-CoV-2-induced IgG repertoires and demonstrate that disease severity shapes IgG idiotype networks with distinct immunomodulatory capacities. This work highlights a previously underappreciated antibody-mediated mechanism contributing to immune dysregulation in COVID-19.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Healthy control",
+        "n": 40
+      },
+      {
+        "name": "COVID-19",
+        "n": 79
+      }
+    ],
+    "total_sample_n": 119,
+    "available_metadata": [
+      "COVID-19 disease severity",
+      "COVID-19 sample collection date",
+      "COVID-19 sex",
+      "COVID-19 age",
+      "COVID-19 illness onset",
+      "COVID-19 positivity date",
+      "COVID-19 HC entry",
+      "COVID-19 previous use of medications",
+      "COVID-19 medications",
+      "COVID-19 outcome",
+      "COVID-19 comorbidities",
+      "COVID-19 complications"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 7387
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.mdpi.com/2073-4409/15/5/401",
+    "related_atlas_ids": [],
+    "country": [
+      "Brazil"
+    ],
+    "publication_id": "doi-10-3390-cells15050401",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "PRIMARY SOURCE: Moreira et al., Cells 2026, 15(5), article 401, DOI 10.3390/cells15050401, PMID 41827835, PMCID PMC12985050; Methods 2.1 and 2.5, Results 3.2, Supplementary Materials and Data Availability Statement. COHORT VERSUS ASSAY: Methods 2.1 reports 39 moderate COVID-19 patients, 40 severe COVID-19 patients, and 40 pre-pandemic healthy serum controls (119 serum donors). PLATFORM: Methods 2.5 identifies HuProt Human Proteome Microarrays v4.0, CDI Labs; 7,387 gamma-delta T-cell-expressed human proteins identified with Human Protein Atlas are the study's analyzed subset, not the nominal full-platform size. Serum diluted 1:500, IgG detected with Fc-specific anti-human IgG DyLight-680. AVAILABILITY: publication states data supporting the findings are available from corresponding author upon reasonable request; supplementary Table S1 describes COVID patient characteristics and Table S2 lists the 7,387 examined targets, but a public complete sample-by-protein signal matrix or raw array files and independent GEO/ArrayExpress accession were not verified. CLINICAL METADATA: paper reports group demographics and references supplementary patient information. COUNTRY: serum specimens were collected at the Clinical Hospital of the University of Sao Paulo, Brazil. DUPLICATES: DOI and matching article title were not found in the provided datasets. Previous related COVID-19 antibody studies are not assumed to share this cohort. Reuse of pre-existing HuProt v4.0 platform_id confirmed in platforms.json. Repository's schema/dataset.schema.json and scripts/add_candidate.py were not available in the local runtime; no repository dry-run or merge was performed. Supplement source: https://www.mdpi.com/article/10.3390/cells15050401/s1 ; full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12985050/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-3390-cells15050401",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-11",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
