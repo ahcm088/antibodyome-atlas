@@ -19708,5 +19708,62 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000309",
+    "record_type": "PAPER",
+    "title": "Humoral immune response to tumor-associated antigen Ubiquilin 1 (UBQLN1) and its tumor-promoting potential in lung cancer",
+    "summary": "Background: This study aims to investigate the expression of UBQLN1 in lung cancer (LC) tissue and the diagnostic capability of autoantibody to UBQLN1 (anti-UBQLN1) in the detection of LC and the discrimination of pulmonary nodules (PNs). Methods: Sera from 798 participants were used to discover and validate the level of autoantibodies via HuProt microarray and Enzyme-linked immunosorbent assay (ELISA). Logistic regression analysis was applied to establish model. Receiver operating characteristic curve (ROC) analysis was performed to evaluate the diagnostic potential. Immunohistochemistry was performed to detect UBQLN1 expression in 88 LC tissues and 88 para-tumor tissues. qRT-PCR and western blotting were performed to detect the expression of UBQLN1 at the mRNA and protein levels, respectively. Trans-well assay and cell counting kit-8 (CCK-8) was used to investigate the function of UBQLN1. Results: Anti-UBQLN1 was identified with the highest fold change by protein microarray. The level of anti-UBQLN1 in LC patients was obviously higher than that in NC or patients with benign lung disease of validation cohort 1 (P<0.05). The area under the curve (AUC) of anti-UBQLN1 was 0.610 (95%CI: 0.508-0.713) while reached at 0.822 (95%CI: 0.784-0.897) when combining anti-UBQLN1 with CEA, CYFRA21-1, CA125 and three CT indicators (vascular notch sign, lobulation sign and mediastinal lymph node enlargement) in the discrimination of PNs. UBQLN1 protein was overexpressed in lung adenocarcinoma (LUAD) tissues compared to para-tumor tissues. UBQLN1 knockdown remarkably inhibited the migration, invasion and proliferation of LUAD cell lines. Conclusions: Anti-UBQLN1 might be a potential biomarker for the diagnosis of LC and the discrimination of PNs.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Lung cancer",
+        "n": 10
+      },
+      {
+        "name": "Healthy control",
+        "n": 10
+      }
+    ],
+    "total_sample_n": 20,
+    "available_metadata": [],
+    "ig_type": [
+      "unknown"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v3-1",
+        "n_proteins_reported": 21000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": "S-EPMC10908023",
+      "other_accessions": []
+    },
+    "dataset_link": "https://link.springer.com/article/10.1186/s12885-024-12019-w",
+    "related_atlas_ids": [],
+    "country": [
+      "China"
+    ],
+    "publication_id": "doi-10-1186-s12885-024-12019-w",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "IDENTITY AND SCOPE: Wang Y, Ouyang S, Liu M, et al., BMC Cancer 2024;24:283, DOI 10.1186/s12885-024-12019-w, PMID 38431566. HUPROT DISCOVERY VS VALIDATION: Results/Study design explicitly describes serum from 10 lung-cancer patients and 10 healthy individuals used respectively as two serum pools for candidate discovery. IMPORTANT AMBIGUITY: Results also state supplementary Fig. S1 shows UBQLN1 SNR in 20 individuals and Table 1 calls 10 LC plus 10 NC \"detected through protein microarray\". PLATFORM: Methods explicitly identify HuProt v3.1 purchased from BCBIO (Guangzhou, China); existing atlas platform ID reused. Protein array used LuxScan 10K-A, 532-nm fluorescence, F/B SNR and across-array z-scores. ISOTYPE: HuProt Methods give a 1:1000 secondary antibody dilution but do not identify the anti-human immunoglobulin isotype specificity, so ig_type=[\"unknown\"] rather than assuming IgG. DATA: Article Data Availability states datasets used/analyzed are available from the corresponding author on reasonable request; no publicly downloadable comprehensive HuProt raw or processed arrays verified. CLINICAL METADATA: Age, sex, clinical groups and some CT characteristics reported in aggregate; publicly obtainable per-sample annotations cross-linked to HuProt profiles were not verified, so available_metadata=[]. COUNTRY: Patients were recruited at First Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan, China. DUPLICATE SCREEN: No exact DOI/title matching the current article was found in the supplied historical datasets.json and publications.json via identifier searches. PRIMARY SOURCES: https://link.springer.com/article/10.1186/s12885-024-12019-w ; https://pubmed.ncbi.nlm.nih.gov/38431566/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10908023/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1186-s12885-024-12019-w",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-11",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
