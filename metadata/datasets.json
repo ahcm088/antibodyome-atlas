@@ -19578,5 +19578,78 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000307",
+    "record_type": "PAPER",
+    "title": "Exploration of the diagnostic and prognostic roles of decreased autoantibodies in lung cancer",
+    "summary": "Introduction: Tumor-associated antigens (TAA) are proteins expressed during the growth and development of tumor cells, and TAA autoantibodies (TAAbs) can be detected in the serum of lung cancer patients, which can be utilized in the early screening of lung cancer. Almost all the TAAbs applied for diagnosis are those elevated, however, there are still large numbers of autoantibodies detected to decrease in tumor serums, and their functions were rarely known. Diagnosing malignant small lung nodules (≤3cm) in CT scans remains a challenge in clinical practice. Methods: In this study, we applied the HuProt array and the bioinformatics analysis to assess the diagnostic values of the decreased autoantibodies in lung cancers. Results: In total, 15 types of decreased autoantibodies were identified, and 6 of them were constructed into a predictive model for early lung cancer, reaching a sensitivity of 76.19% and a specificity of 55.74%. We combined with 4 elevated TAAbs, the sensitivity and the specificity of the 10-marker model can attain 80.0% and 87.0%, respectively, which is higher than that of the commonly used 7-TAAbs model in diagnosis for early-stage lung cancer. Moreover, 5 of the decreased autoantibodies can also be applied for supervising bone metastasis in lung adenocarcinoma. A follow-up process for 13 patients diagnosed with early-stage lung cancer revealed that 10 of the 15 decreased autoantibodies would recover to a higher level after the tumor was resected. Bioinformatic analysis indicated that the 15 biomarkers were strongly correlated with the prognosis of lung cancer patients. Conclusion: We confirmed the importance of the decreased autoantibodies in lung cancer, providing new diagnostic and therapeutic strategies.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Lung cancer",
+        "n": 80
+      },
+      {
+        "name": "Healthy control",
+        "n": 20
+      },
+      {
+        "name": "Early-stage lung cancer",
+        "n": 105
+      },
+      {
+        "name": "Lung benign lesion",
+        "n": 101
+      }
+    ],
+    "total_sample_n": 306,
+    "available_metadata": [
+      "cancer type"
+    ],
+    "ig_type": [
+      "unknown"
+    ],
+    "platforms": [
+      {
+        "platform_id": "human-proteome-microarray-focused-autoantigen-array",
+        "n_proteins_reported": 199
+      },
+      {
+        "platform_id": "huprot-human-proteome-microarray-v3-0",
+        "n_proteins_reported": 20240
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1538071/full",
+    "related_atlas_ids": [
+      "AAB-000199"
+    ],
+    "country": [
+      "China"
+    ],
+    "publication_id": "doi-10-3389-fimmu-2025-1538071",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "IDENTITY: Ye Y, Huang Y, Pan J. Exploration of the diagnostic and prognostic roles of decreased autoantibodies in lung cancer. Front Immunol. 2025;16:1538071. DOI: 10.3389/fimmu.2025.1538071; PMID: 39949782; PMCID: PMC11821978. PRIOR DATA REANALYSIS AND DUPLICATE OVERLAP: Methods state this is reanalysis of previously collected serology from Pan J et al., Mol Cell Proteomics. 2017;16:2069-2078, DOI 10.1074/mcp.RA117.000212. This primary antecedent is already curated as atlas AAB-000199 and is listed in publications.json as doi-10-1074-mcp-ra117-000212. Consequently related_atlas_ids=[\"AAB-000199\"]. This is a DISTINCT secondary publication, but NOT a new independent antibodyome cohort. The source reports initial discovery HuProt profiling of 80 lung cancer plus 20 healthy individuals (100 profiles), reusing the earlier study. MAIN ASSAY AND SAMPLE ACCOUNTING: Main 2025 analysis compares 105 early lung cancer (75 stage IA NSCLC and 30 SCLC <=3 cm) versus 101 lung benign lesion (55 pneumonia, 26 COPD, 20 pulmonary tuberculosis) specimens on an LC-focused protein array containing 199 selected candidate proteins. conditions counts are mutually exclusive and sum to 206. These are the disease groups explicitly used for the focused-array case-control comparison; total_sample_n=206 therefore refers ONLY to the primary focused-array comparison and does NOT imply all 206 are newly sampled or distinct from 2017 publication. Article also describes 305 advanced lung cancers, 35 colorectal, 61 hepatic, 27 cervical, 48 esophageal, 51 gastric, 14 ovarian and 15 systemic lupus erythematosus specimens for specificity assessment; additional metastasis analysis in 99 lung cancer patients and 13 followed pre/post surgery, but sample overlap and number of distinct physical array specimens across these analyses cannot be reconciled. Do not add these counts to total_sample_n. PLATFORMS: Study states preliminary HuProt from CDI Laboratories screened 20,240 unique full-length proteins; version is not named in the 2025 paper, but previous study in existing atlas identifies HuProt v3.0; linked prior phase is thus assigned existing platform_id huprot-human-proteome-microarray-v3-0 with n_proteins_reported=20240. Primary 2025 comparisons use LC Focused Arrays of 199 selected proteins; ISOTYPE: The 2025 paper does not specify isotype-specific detection reagents for focused-array analyses. Earlier AAB-000199 records IgG and IgM, but it is not demonstrated whether both were measured in this 2025 reanalysis. AVAILABILITY: Article Data Availability says original contributions are in article/supplementary material and further inquiries should be directed to corresponding author. GSE60052 and GSE135304 cited in article are external transcriptomic validation datasets, NOT antibodyome depositions, so source_ids.geo_id=null.COUNTRY: Clinical recruitment/sample collection described at Fujian Provincial Hospital, China. REPOSITORY DUPLICATE SCREEN: No exact current DOI/title found in supplied datasets.json/publications.json. Related original cohort AAB-000199 is a confirmed reuse, not an exact publication duplicate. SOURCES: https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1538071/full ; https://pubmed.ncbi.nlm.nih.gov/39949782/ ; https://doi.org/10.1074/mcp.RA117.000212 ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-3389-fimmu-2025-1538071",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-11",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
