@@ -19404,5 +19404,62 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000304",
+    "record_type": "PAPER",
+    "title": "Somatic deficiency of the human E3 ubiquitin ligase CBL in leukocytes impairs B cell but not T cell development and function",
+    "summary": "The E3 ubiquitin ligase Casitas B-lineage lymphoma (CBL) promotes positive selection and antigen responses in mouse T lymphocytes by ubiquitinating ZAP70. Conversely, mouse CBL and CBL-B mutually redundantly regulate SYK ubiquitination and B cell receptor signaling. Here we studied individuals with somatically homozygous CBL loss-of-function variants in leukocytes. Human CBL is largely redundant for the development and function of human T cells. Conversely, B cell development is altered at the immature stage, with a tenfold increase in transitional cells, enhanced survival of autoreactive clones and impaired tolerance manifested by autoantibody production. B cell maturation is intrinsically impaired by reduced apoptosis and dysregulated B cell receptor signaling. CBL deficiency impairs humoral immunity by limiting memory B cell formation and reducing class switching and somatic hypermutation. Consequently, antigen-specific B cell generation and adaptive immune memory are disrupted, predisposing individuals to infection. Human CBL is critical for B cell development and function but redundant for T cell biology.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Somatic CBL loss of heterozygosity (CBL-LOH)",
+        "n": 8
+      },
+      {
+        "name": "Healthy control",
+        "n": 8
+      }
+    ],
+    "total_sample_n": 16,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray",
+        "n_proteins_reported": 20000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.nature.com/articles/s41590-025-02381-7",
+    "related_atlas_ids": [],
+    "country": [
+      "multicenter"
+    ],
+    "publication_id": "doi-10-1038-s41590-025-02381-7",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "IDENTITY: Vatovec T, Neehus A-L, Jackson KJL, et al. Nature Immunology 27:308-322 (2026), DOI 10.1038/s41590-025-02381-7, PMID 41540267. Original publisher page https://www.nature.com/articles/s41590-025-02381-7 ASSAY-SPECIFIC N: Fig. 7c explicitly describes one HuProt protein microarray per individual, CBL loss-of-heterozygosity (CBL-LOH) n=8 and age-matched healthy donors n=8, totaling 16 individual arrays/serum or plasma specimens. PLATFORM: CDI Laboratories HuProt protein microarrays; publisher Fig. 7d states screening against 20,000 full-length human proteins. Serum dilution 1:2,000; Alexa Fluor 647 anti-human IgG detects IgG. GenePix signal intensities were background-subtracted and normalized for interexperiment differences. AVAILABILITY: Publisher states all raw data and resources available from corresponding authors upon request. No independent public GEO/ArrayExpress HuProt accession verified. GSE307942 and GSE307131 are bulk RNA-seq, and PRJNA1328925 is BCR sequencing; excluded from antibodyome source_ids. METADATA: Fig. 7 identifies group and P1-P8 CBL-LOH specimen labels and age-matched HD controls, but the completeness of individual-level clinical/assay metadata and specimen-level mapping within downloadable files was not confirmed; only assay group entered as available_metadata. COUNTRY: recruitment is multi-institutional/international and all microarray specimen-origin countries could not be independently assigned; country=[]. DUPLICATES: Neither exact DOI, title nor PMID matched the curator-supplied datasets.json and publications.json text lookups. SOURCES: https://www.nature.com/articles/s41590-025-02381-7 ; https://pubmed.ncbi.nlm.nih.gov/41540267/ ; https://static-content.springer.com/esm/art%3A10.1038%2Fs41590-025-02381-7/MediaObjects/41590_2025_2381_MOESM4_ESM.xlsx ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1038-s41590-025-02381-7",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-11",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
