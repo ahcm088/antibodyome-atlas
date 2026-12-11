@@ -19340,5 +19340,69 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000303",
+    "record_type": "DATASET",
+    "title": "Humoral IgG1 responses to tumor antigens underpin clinical outcomes in immune checkpoint blockade",
+    "summary": "Tumor-infiltrating T cells have been the primary focus of cancer immunotherapy; however, accumulating evidence points to a critical role for B cells and plasma cells in shaping responses to immune checkpoint blockade. In this study, we investigated the humoral immune response in 38 patients with hepatocellular carcinoma treated with neoadjuvant anti-programmed cell death protein 1 (PD-1) therapy. In responders, defined by more than 50% tumor necrosis, we observed on-treatment enrichment of clonally expanded IgG1+ plasma cells within the tumor. Clonal tracking revealed that anti-PD-1 treatment expanded preexisting B cell clones associated with favorable clinical outcomes. Moreover, serum from responders contained IgG1 antibodies specific to cancer/testis antigens, including NY-ESO-1, and these humoral responses were linked to tumor-reactive T cell activity. We independently validated these findings across seven additional cohorts, encompassing single-cell and bulk sequencing data from 500 patients, spatial transcriptomics from seven patients and survival analyses from 1,582 patients. Our findings apply to recently approved treatments, such as PD-1 and vascular endothelial growth factor A (VEGF-A) blockade, but not to chemotherapy alone, suggesting broad relevance to individuals treated with immunotherapy. Collectively, our results demonstrate that PD-1 blockade induces tumor-specific IgG1+ plasma cell responses that complement cellular immunity and contribute to clinical benefit, underscoring a coordinated humoral−cellular axis in effective antitumor immunity.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Hepatocellular carcinoma",
+        "n": 48
+      }
+    ],
+    "total_sample_n": 48,
+    "available_metadata": [
+      "treatment",
+      "cohort",
+      "clinical response to treatment",
+      "treatment timepoint"
+    ],
+    "ig_type": [
+      "IgG",
+      "IgA"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 21000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "10.5281/zenodo.17393774"
+      ]
+    },
+    "dataset_link": "https://doi.org/10.5281/zenodo.17393774",
+    "related_atlas_ids": [],
+    "country": [
+      "United States"
+    ],
+    "publication_id": "doi-10-1038-s41591-025-04177-6",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "significant"
+      ],
+      "notes": "PRIMARY SOURCE: Gonzalez-Kozlova et al., Nature Medicine 32:978-991 (2026), DOI 10.1038/s41591-025-04177-6, PMID 41593194, https://www.nature.com/articles/s41591-025-04177-6 . ASSAY-SPECIFIC SAMPLES: Results explicitly state HuProt seromic profiling on 32 paired pretreatment/posttreatment serum specimens from 16 patients with HCC treated with neoadjuvant anti-PD-1 (8 responders and 8 non-responders). The 32 entries represent longitudinal specimens, not 32 unique patients. The four disjoint condition counts of 8 each are derived from 8 responders and 8 non-responders sampled at two timepoints. Clinical response is defined as more than 50% tumor necrosis after therapy. The discovery cohort D1 has 38 patients (27 treated, 11 untreated); Validation cohorts (Radiation+PD-1, Extended Fig. 4) reports 16 additional HuProt samples. PLATFORM: Methods names CDI Labs HuProt Human Proteome Microarray version 4.0, full-length human proteins and isoforms printed in duplicate, serum dilution 1:500, goat anti-human IgG Fc DyLight 550 and goat anti-human IgA alpha-chain DyLight 650. AVAILABILITY: Data availability links a study-generated Zenodo deposit (DOI 10.5281/zenodo.17393774). Nature supplementary Table 1 (41591_2025_4177_MOESM2_ESM.xlsx) is expressly described by the publisher as providing seromics autoantibody quantification and statistical results. The external accessions GSE206325, GSE238264, GSE120575, GSE151530 and EGAS00001007547 refer to transcriptomic reanalysis, not new seromic assay accessions, so these are intentionally excluded from source_ids. COUNTRY: Study D1 and V2 clinical tissue sampling was undertaken at Mount Sinai Hospital, United States; origin of every study participant is not inferred from author affiliations. DUPLICATES: Exact DOI, authors and title were not found in the supplied datasets.json / publications.json registry searches, and Zenodo identifier was not found in datasets.json; no exact matching publication was found. SOURCE LINKS: https://www.nature.com/articles/s41591-025-04177-6 ; https://doi.org/10.5281/zenodo.17393774 ; https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-04177-6/MediaObjects/41591_2025_4177_MOESM2_ESM.xlsx ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1038-s41591-025-04177-6",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-11",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
