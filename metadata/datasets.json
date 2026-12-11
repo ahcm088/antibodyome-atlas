@@ -19207,5 +19207,68 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000301",
+    "record_type": "DATASET",
+    "title": "Transfer of IgG from long COVID patients induces symptomology in mice",
+    "summary": "SARS-CoV-2 infections have led to a surge in long COVID, a post-infectious syndrome in which autoantibodies are proposed to play a pathogenic role, analogous to fibromyalgia. Here, we test this hypothesis by transferring total IgG from long COVID patients into mice. We stratified patients into three subgroups using plasma levels of glial fibrillary acidic protein (GFAP), neurofilament light chain (NFL), and interferon-β, with subgroup-specific pathways supported by plasma proteomics. Transfer of pooled total IgG induces pronounced and persistent mechanical hypersensitivity. Notably, IgG collected 2 years later from the same long COVID patients who remained symptomatic reproduced mechanical allodynia in mice, demonstrating longitudinal stability of pathogenic activity. Proteome-wide autoantibody profiling identifies elevated, subgroup-linked autoreactivities that persist over time and are validated by independent assays. Together, these findings demonstrate that long COVID IgG can induce mechanical hypersensitivity in mice, support a causal role for autoantibodies in long COVID pathogenesis, and may establish a murine model for therapeutic development.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma"
+    ],
+    "conditions": [
+      {
+        "name": "healthy control",
+        "n": 1
+      },
+      {
+        "name": "Long COVID",
+        "n": 3
+      }
+    ],
+    "total_sample_n": 4,
+    "available_metadata": [
+      "group-level pooled sample designation",
+      "biomarker-based subgroup definition"
+    ],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray",
+        "n_proteins_reported": 21225
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": null,
+      "other_accessions": []
+    },
+    "dataset_link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13130648/",
+    "related_atlas_ids": [],
+    "country": [
+      "Netherlands"
+    ],
+    "publication_id": "doi-10-1016-j-xcrm-2026-102693",
+    "curated_availability": {
+      "data_status": "available",
+      "data_content": [
+        "processed",
+        "normalized"
+      ],
+      "notes": "ASSAY UNIT: The HuProt discovery experiment used pooled Protein G-purified human IgG, not individual donor sera applied separately to 68 arrays. Total_sample_n=4 describe distinct pooled group-level HuProt profiles, not independent participants or technical array replicates. DONOR COUNTS UNDERLYING POOLS: LC-1 n=12 (increased GFAP and/or NFL), LC-2 n=10 (lower GFAP/NFL, higher IFN-beta), LC-3 n=12 (lower GFAP/NFL and IFN-beta), giving 34 unique long-COVID donors; HC-pre comprised 34 pre-pandemic healthy donors. These 68 donors are contributors to pools, NOT 68 distinct HuProt profiles. Plasma/serum was used to isolate IgG; the specimen metadata reflects the plasma source, not mouse tissues. OTHER EXPERIMENTS NOT COUNTED: 31/34 long-COVID donor samples were separately measured with the Olink plasma-proteomics panel; 19 patients and 7 healthy controls were assessed in a 2024 follow-up; subselected targets were validated using Luminex. None of these is an additional HuProt discovery specimen. PLATFORM: HuProt human proteome array (CDI Laboratories), reported as >21,000 human intra-/extracellular proteins; array version NOT stated, so reuse existing non-version-specific platform_id. Alexa Fluor 647 anti-human IgG Fc detection; GenePix 4000B scanning; spotwise local-background subtraction, robust linear-model normalization, calibration to on-array IgG controls. DATA: Article Key Resources Table lists HuProt autoantibody profile as supplementary Table S5; the data and code availability statement says full-array HuProt autoantibody intensity is in supplementary table, and other data may be shared upon request.  data_content denotes the reported processed/normalized values, not GPR raw files. A previous 2024 bioRxiv version (DOI 10.1101/2024.05.30.596590) exists; this is an earlier publication version, not an independent new cohort. No exact DOI/PMID/title match was found in local datasets.json or publications.json; no atlas ID assigned as a related record without verified overlap. Country denotes study clinical collection in the Netherlands. SOURCE: Chen H-J et al., Cell Reports Medicine 7(4):102693 (2026), DOI 10.1016/j.xcrm.2026.102693, PMID 41881023, PMCID PMC13130648. Primary open-access full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC13130648/ ; publisher: https://www.sciencedirect.com/science/article/pii/S2666379126001102 . "
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1016-j-xcrm-2026-102693",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-10",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
