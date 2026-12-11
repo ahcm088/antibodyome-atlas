@@ -19651,5 +19651,62 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000308",
+    "record_type": "PAPER",
+    "title": "Autoantibody Response Toward Chromatin in Patients With Juvenile Idiopathic Arthritis",
+    "summary": "Objective: Patients with juvenile idiopathic arthritis (JIA) frequently exhibit antinuclear antibodies (ANAs), but the specific antigen target recognized by them and the presence of additional autoantibody specificities in patients with JIA remains elusive. Methods: Plasma samples from 110 untreated patients with active JIA, as well as from 14 children with unspecified arthritis and 151 age- and sex-matched healthy children, were analyzed with multiple modern clinical-grade autoantibody assays, including automated indirect immunofluorescence to screen for ANAs with HEp-2 cells, and specific immune assays to detect reactivity to individual autoantigens. In addition, a HuProt proteome microarray was used to screen for novel autoantibody targets in plasma samples from five patients with ANA-positive JIA and four ANA-negative healthy controls. Results: Homogeneous nuclear ANA staining, indicating reactivity toward chromatin, was detected in most (61.8%) patients with JIA but rarely in healthy controls (2.6%; P < 0.0001). No antibody reactivity to specific nuclear antigens or other autoantigens associated with connective tissue diseases was detected. However, 20% of patients with JIA harbored antibodies against double-stranded DNA (dsDNA)–nucleosome complexes (compared with 2.6% of controls, P < 0.0001). Finally, the proteome microarray revealed core histone H2A variant H2AFY, part of the nucleosome, to be the most widely recognized human protein by autoantibodies of patients with JIA. Conclusion: Autoantibody reactivity in JIA primarily targets chromatin, but the epitopes targeted are likely either posttranslationally modified or multimolecule epitopes, such as dsDNA–nucleosome complexes, rather than epitopes on individual native proteins or purified dsDNA.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Plasma"
+    ],
+    "conditions": [
+      {
+        "name": "Juvenile idiopathic arthritis",
+        "n": 5
+      },
+      {
+        "name": "Healthy control",
+        "n": 4
+      }
+    ],
+    "total_sample_n": 9,
+    "available_metadata": [],
+    "ig_type": [
+      "IgG"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray-v4-0",
+        "n_proteins_reported": 23100
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": "S-EPMC12936893",
+      "other_accessions": []
+    },
+    "dataset_link": "https://doi.org/10.1002/art.43315",
+    "related_atlas_ids": [],
+    "country": [
+      "Finland"
+    ],
+    "publication_id": "doi-10-1002-art-43315",
+    "curated_availability": {
+      "data_status": "unavailable",
+      "data_content": [],
+      "notes": "SCOPE: HuProt v4.0 assay only, not the full clinical antibody-screening cohort. The publication reports 110 active JIA cases, 14 children with unspecified arthritis, and 151 healthy controls (275 clinical participants); only five selected ANA-positive JIA samples and four ANA-negative healthy controls underwent HuProt profiling, totaling nine independent plasma specimens. The 14 unspecified-arthritis cases were not included in the HuProt subset. Selected JIA participants were female, had early-onset JIA and high-titer homogeneous nuclear ANA staining; healthy controls were matched by age and sex. HUPROT: HuProt Human Proteome Microarray v4.0 (Cambridge Protein Arrays Ltd). The source says >21,000 distinct proteins and isoform variants. ISOTYPE: IgG is explicit in the supplementary file. AVAILABILITY: Published Figure 2C reports selected protein-specific HuProt Z-scores/significant targets and a heatmap, including H2AFY and six additional candidates; available refers only to these selective published results, not a downloadable full HuProt matrix. No GEO/ArrayExpress accession, raw array fluorescence or per-sample full feature matrix was independently verified. DUPLICATE SCREEN: no DOI/title match in supplied atlas datasets.json or publications.json; no matching title among previously recovered candidate study titles.  PRIMARY SOURCES: https://doi.org/10.1002/art.43315 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12936893/ ; https://pubmed.ncbi.nlm.nih.gov/40976864/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-1002-art-43315",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-11",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
