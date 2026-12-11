@@ -19521,5 +19521,62 @@
       "reviewed_by": null,
       "reviewed_at": null
     }
+  },
+  {
+    "atlas_id": "AAB-000306",
+    "record_type": "PAPER",
+    "title": "Diagnostic value of anti-Kaiso autoantibody in axial spondyloarthritis",
+    "summary": "Objective: Axial spondyloarthritis (axSpA) is a chronic rheumatic disease predominantly characterized by inflammation and progressive structural damage. Patients are often diagnosed very late, which delays the optimal treatment period. Early diagnosis of axSpA, especially non-radiographic axSpA (nr-axSpA), remains a major challenge. This study aimed to investigate the diagnostic value of anti-Kaiso autoantibodies in axSpA and their correlation with clinical disease indicators. Methods: Two pooled serum samples (seven patients with nr-axSpA and seven healthy controls) were profiled using HuProt arrays to investigate the diagnostic value of autoantibodies in nr-axSpA. Levels of anti-Kaiso autoantibodies in patients with axSpA and controls were determined using the Meso Scale Discovery assay system. Receiver operating characteristic curve analysis was performed to evaluate the diagnostic performance of anti-Kaiso autoantibodies in axSpA. Pearson’s correlation was used to assess the correlation between anti-Kaiso autoantibodies and clinical parameters. Results: Seven candidate autoantibodies were present in the serum of patients with nr-axSpA. The levels of anti-Kaiso autoantibodies were significantly higher in the nr-axSpA group than in the other groups. It can differentiate nr-axSpA from ankylosing spondylitis (AS), healthy controls, and rheumatoid arthritis. The level of early-stage AS among patients with nr-axSpA decreased when they progressed to the late stage. Of all patients with axSpA, serum anti-Kaiso autoantibody levels were positively correlated with the C-reactive protein level and the Bath Ankylosing Spondylitis Disease Activity Index score and negatively correlated with disease duration. Conclusion: Anti-Kaiso autoantibody may be a valuable diagnostic biomarker for early-stage AS in the nr-axSpA period and may be a potential therapeutic target.",
+    "organism": [
+      "Homo sapiens"
+    ],
+    "sample_tissue": [
+      "Serum"
+    ],
+    "conditions": [
+      {
+        "name": "Non-radiographic axial spondyloarthritis (nr-axSpA)",
+        "n": 1
+      },
+      {
+        "name": "Healthy control",
+        "n": 1
+      }
+    ],
+    "total_sample_n": 2,
+    "available_metadata": [],
+    "ig_type": [
+      "unknown"
+    ],
+    "platforms": [
+      {
+        "platform_id": "huprot-human-proteome-microarray",
+        "n_proteins_reported": 20000
+      }
+    ],
+    "source_ids": {
+      "geo_id": null,
+      "arrayexpress_id": "S-EPMC10098150",
+      "other_accessions": []
+    },
+    "dataset_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1156350/full",
+    "related_atlas_ids": [],
+    "country": [
+      "China"
+    ],
+    "publication_id": "doi-10-3389-fimmu-2023-1156350",
+    "curated_availability": {
+      "data_status": "upon_request",
+      "data_content": [],
+      "notes": "IDENTITY: Feng X, Tong W, Li J, Xu Y, Zhu S, Xu W. Diagnostic value of anti-Kaiso autoantibody in axial spondyloarthritis. Front Immunol. 2023;14:1156350. DOI 10.3389/fimmu.2023.1156350; PMID 37063878; PMCID PMC10098150. SAMPLE ACCOUNTING: Original HuProt discovery includes exactly TWO pooled serum analytical specimens: one pool made from seven people with non-radiographic axial spondyloarthritis (nr-axSpA) and one pool made from seven healthy controls. conditions[].n=1 for each pool and total_sample_n=2 denotes assayed pools, NOT 14 independent microarray specimens. No independent biological replicates are reported for either group. VALIDATION: Meso Scale Discovery (MSD) anti-Kaiso immunoassay tested n=50 nr-axSpA, n=40 ankylosing spondylitis (AS), n=40 rheumatoid arthritis (RA), and n=45 healthy controls (175 individuals), but these are NOT the HuProt cohort; their counts are excluded from conditions and total_sample_n.  PLATFORM: Methods section 2.2 specifies CDI Laboratories HuProt human proteome arrays with duplicate spots of approximately 20,000 GST-tagged human proteins. ISOTYPE: The anti-Kaiso MSD validation explicitly uses anti-human IgG secondary antibody, but the manuscript does not explicitly confirm the isotype-specific detection reagent used for the HuProt screening. Data availability statement says original contributions are in article/supplementary material and further inquiries may be directed to corresponding author. METADATA: No individual HuProt sample-to-clinical covariate table exists for these two pooled specimens in the inspected text.COUNTRY: Study participants were recruited at Changhai Hospital, Shanghai, China. DUPLICATE SCREEN: Exact DOI/title/PMID absent from supplied datasets.json and publications.json. SOURCES: https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1156350/full ; https://pubmed.ncbi.nlm.nih.gov/37063878/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10098150/ ."
+    },
+    "provenance": {
+      "seed_id": "direct-doi-10-3389-fimmu-2023-1156350",
+      "search_batch": "direct-input",
+      "enrichment_method": "llm_assisted",
+      "curated_at": "2026-12-11",
+      "reviewed_by": null,
+      "reviewed_at": null
+    }
   }
 ]
