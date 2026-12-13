@@ -119,6 +119,7 @@
       Data lives as version-controlled JSON in the <a href="https://github.com/ahcm088/antibodyome-atlas" target="_blank" rel="noopener">antibodyome-atlas</a> repository. There is no server behind this page: it reads the same files the R and Python clients read and filters them in your browser.
     </div>
     <div class="links">
+      <a href="records/">All records</a>
       <a href="https://github.com/ahcm088/antibodyome-atlas/blob/main/schema/README.md" target="_blank" rel="noopener">Data model</a>
       <a href="https://github.com/ahcm088/antibodyome-atlas/blob/main/metadata/seeds_template.csv" target="_blank" rel="noopener">Add a dataset</a>
       <a href="https://github.com/ahcm088/antibodyome-atlas/actions/workflows/check_links.yml" target="_blank" rel="noopener">Link-check history</a>
@@ -127,19 +128,7 @@
   </div>
 </footer>
 
-<script>
-  (function () {
-    var root = document.documentElement;
-    try { var t = localStorage.getItem("aab-theme"); if (t) root.setAttribute("data-theme", t); } catch (e) {}
-    document.getElementById("themeToggle").addEventListener("click", function () {
-      var dark = root.getAttribute("data-theme") ||
-        (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-      var next = dark === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("aab-theme", next); } catch (e) {}
-    });
-  })();
-</script>
+<script src="js/theme.js"></script>
 <script type="module" src="js/catalog-app.js"></script>
 </body>
 </html>

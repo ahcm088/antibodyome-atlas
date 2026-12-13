@@ -246,7 +246,8 @@ function Detail({ ctx, d, rels, openRecord }) {
         <div class="btn-row">
           <a class="btn primary" href=${d.dataset_link} target="_blank" rel="noopener">View source ↗</a>
           ${pub && html`<${CopyButton} text=${pub.citation} label="Copy citation" />`}
-          <${CopyButton} text=${() => new URL(recordUrl(d.atlas_id), location.href).href} label="Copy link to record" />
+          <a class="btn" href=${`records/${d.atlas_id}.html`}>Record page</a>
+          <${CopyButton} text=${() => new URL(`records/${d.atlas_id}.html`, location.href).href} label="Copy link to record" />
           ${caseMondo && html`<a class="btn" href=${`cohorts.html?d=${encodeURIComponent(caseMondo.mondo_id)}${REF !== "main" ? `&ref=${REF}` : ""}`}>Find cohorts: ${ctx.mondo.labels[caseMondo.mondo_id] || caseMondo.name}</a>`}
           <a class="btn" href=${issueUrl(d)} target="_blank" rel="noopener">Report a problem ↗</a>
         </div>

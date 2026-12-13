@@ -103,19 +103,7 @@
   </div>
 </footer>
 
-<script>
-  (function () {
-    var root = document.documentElement;
-    try { var t = localStorage.getItem("aab-theme"); if (t) root.setAttribute("data-theme", t); } catch (e) {}
-    document.getElementById("themeToggle").addEventListener("click", function () {
-      var dark = root.getAttribute("data-theme") ||
-        (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-      var next = dark === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("aab-theme", next); } catch (e) {}
-    });
-  })();
-</script>
+<script src="js/theme.js"></script>
 <script type="module" src="js/cohorts-app.js"></script>
 </body>
 </html>

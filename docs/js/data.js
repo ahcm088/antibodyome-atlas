@@ -5,20 +5,30 @@ import { prepare } from "./cohorts.js";
 export const REPO = "ahcm088/antibodyome-atlas";
 const ref = new URLSearchParams(location.search).get("ref") || "";
 export const REF = /^[\w.\/-]+$/.test(ref) ? ref : "main";
-const DATA_BASE = REF === "local" ? "../metadata" : `https://raw.githubusercontent.com/${REPO}/${REF}/metadata`;
 
 const get = (url) => fetch(url).then((r) => {
   if (!r.ok) throw new Error(`${url} → HTTP ${r.status}`);
   return r.json();
 });
 
+// The deployed site carries a snapshot of metadata/ from its own commit
+// (scripts/build_site.py), so code and data always match. Other refs, and a
+// plain docs/ preview without the snapshot, read GitHub directly.
+async function getData(name) {
+  if (REF === "local") return get(`../metadata/${name}`);
+  if (REF === "main") {
+    try { return await get(`data/metadata/${name}`); } catch (e) { /* no snapshot: fall through */ }
+  }
+  return get(`https://raw.githubusercontent.com/${REPO}/${REF}/metadata/${name}`);
+}
+
 export async function loadAtlas({ linkStatus = false } = {}) {
   const [datasets, platforms, publications, mondo, links] = await Promise.all([
-    get(`${DATA_BASE}/datasets.json`),
-    get(`${DATA_BASE}/platforms.json`),
-    get(`${DATA_BASE}/publications.json`),
+    getData("datasets.json"),
+    getData("platforms.json"),
+    getData("publications.json"),
     get("data/mondo_terms.json").catch(() => null),
-    linkStatus ? get(`${DATA_BASE}/link_status.json`) : Promise.resolve([]),
+    linkStatus ? getData("link_status.json") : Promise.resolve([]),
   ]);
   const ctx = prepare(datasets, platforms, mondo);
   ctx.platforms = platforms;

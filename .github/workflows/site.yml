@@ -8,6 +8,7 @@ on:
       - "metadata/**"
       - "tests/site/**"
       - "scripts/build_site_data.py"
+      - "scripts/build_site.py"
       - ".github/workflows/site.yml"
   pull_request:
     paths:
@@ -15,6 +16,7 @@ on:
       - "metadata/**"
       - "tests/site/**"
       - "scripts/build_site_data.py"
+      - "scripts/build_site.py"
   workflow_dispatch: {}
 
 jobs:
@@ -38,3 +40,6 @@ jobs:
 
       - name: Frozen MONDO hierarchy covers every mondo_id
         run: python scripts/build_site_data.py --check
+
+      - name: Site builds (record pages, valid JSON-LD, sitemap)
+        run: python scripts/build_site.py --out _site
