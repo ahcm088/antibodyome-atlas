@@ -112,7 +112,14 @@ Both packages are live: `aabatlas` on PyPI, `AAbAtlas` on [r-universe](https://a
 
 ### Front-end
 
-Prefer browsing over code? [`docs/index.html`](docs/index.html) is a single static page — no build step, no framework — that fetches the same `metadata/*.json` files (via jsDelivr's GitHub CDN) and renders them as a sortable, filterable table: search by title/condition, filter by organism/record type/data availability, click a row to expand its full summary, conditions, platform, and citation, and see a per-record link-health status sourced straight from `link_status.json`.
+Prefer browsing over code? [`docs/index.html`](docs/index.html), the **catalog**, is a faceted search over every record:
+- Free-text search over titles, summaries, conditions, accessions, platforms and citations.
+- A disease filter that follows MONDO.
+- Filters whose counts update with every other active filter: organism, availability, data deposited, sample type, study design, platform family and technology, isotype, variables, overlap and curation status.
+- Per-record badges for overlaps and records not yet human-reviewed.
+- An expandable detail per record: groups with role and MONDO id, platforms with per-platform n, clickable overlaps with their evidence, accessions, citation and curation status. From there you can open the cohort finder for the record's disease or report a problem as a pre-filled GitHub issue.
+- A link per record: `?id=AAB-000043`.
+- Export of the current result as CSV, a DOI list for a reference manager, or R/Python code.
 
 [`docs/cohorts.html`](docs/cohorts.html), the **cohort finder**, answers "which data can I use for this disease?":
 - Pick a disease. The search follows the MONDO hierarchy, so subtypes are included.
@@ -122,7 +129,7 @@ Prefer browsing over code? [`docs/index.html`](docs/index.html) is a single stat
 
 Filters cover sample type, platform, data access, required variables and minimum group sizes. The whole query lives in the URL, so a result can be shared or cited. `?ref=v1.0.0` pins a data release.
 
-All calculations run in the browser: `docs/js/cohorts.js` and `docs/js/power.js`, tested in `tests/site/`. The page reads the JSON from `raw.githubusercontent.com`. Its only build-time input is `docs/data/mondo_terms.json`, the MONDO ancestors frozen by `scripts/build_site_data.py` so visitors never depend on an external API. Libraries are vendored in `docs/vendor/`, so there is no npm and no build step.
+All calculations run in the browser: `docs/js/catalog.js`, `docs/js/cohorts.js` and `docs/js/power.js`, tested in `tests/site/`. The page reads the JSON from `raw.githubusercontent.com`. Its only build-time input is `docs/data/mondo_terms.json`, the MONDO ancestors frozen by `scripts/build_site_data.py` so visitors never depend on an external API. Libraries are vendored in `docs/vendor/`, so there is no npm and no build step.
 
 It's served by GitHub Pages once enabled: **Settings → Pages → Source → Deploy from a branch → `main` / `docs`**. After that it's live at `https://ahcm088.github.io/antibodyome-atlas/` and rebuilds itself on every visit — there's nothing to redeploy when the data changes.
 

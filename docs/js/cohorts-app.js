@@ -1,18 +1,12 @@
 // Cohort finder page. State lives in the URL so any result can be shared or cited.
 import { html, render, useState, useEffect, useMemo } from "../vendor/htm-preact-3.1.1.module.js";
-import { prepare, findCohorts, diseaseSuggestions, queryLabel, groupMatcher, evaluate, antibodyPlatforms, largestPanel } from "./cohorts.js";
+import { findCohorts, queryLabel, groupMatcher, evaluate, antibodyPlatforms, largestPanel } from "./cohorts.js";
 import { detectableD, detectableProportion } from "./power.js";
-
-const REPO = "ahcm088/antibodyome-atlas";
-const params = new URLSearchParams(location.search);
-// ?ref=v1.0.0 pins a data release; ?ref=local reads ../metadata when the repo root is served locally.
-const REF = /^[\w.\/-]+$/.test(params.get("ref") || "") ? params.get("ref") : "main";
-const DATA_BASE = REF === "local" ? "../metadata" : `https://raw.githubusercontent.com/${REPO}/${REF}/metadata`;
+import { csvCell } from "./catalog.js";
+import { REF, loadAtlas, readParams, writeParams, today, codeSnippet, downloadText, recordUrl } from "./data.js";
+import { DiseasePicker, CopyButton, Code } from "./ui.js";
 
 const DEFAULTS = { d: "", ctrl: "healthy", pol: "all", tis: [], fam: "", tech: "", avail: false, raw: false, cov: [], minc: 0, minh: 0, inc: [], exc: [], m: null, a: 0.05, pw: 0.8, p0: 0.02 };
-const LISTS = ["tis", "cov", "inc", "exc"];
-const NUMS = ["minc", "minh", "m", "a", "pw", "p0"];
-const BOOLS = ["avail", "raw"];
 
 const STATUS = {
   available: ["good", "Data available"],
@@ -29,65 +23,17 @@ const REL_LABEL = {
 };
 const CONTROL_LABEL = { healthy: "healthy controls", other: "other-disease controls", any: "controls" };
 
-function readState() {
-  const s = { ...DEFAULTS };
-  for (const [k, v] of params) {
-    if (!(k in DEFAULTS)) continue;
-    if (LISTS.includes(k)) s[k] = v ? v.split("|") : [];
-    else if (NUMS.includes(k)) s[k] = v === "" || isNaN(+v) ? DEFAULTS[k] : +v;
-    else if (BOOLS.includes(k)) s[k] = v === "1";
-    else s[k] = v;
-  }
-  return s;
-}
-
-function writeState(s) {
-  const p = new URLSearchParams();
-  if (REF !== "main") p.set("ref", REF);
-  for (const k of Object.keys(DEFAULTS)) {
-    const v = s[k];
-    if (LISTS.includes(k)) { if (v.length) p.set(k, v.join("|")); }
-    else if (BOOLS.includes(k)) { if (v) p.set(k, "1"); }
-    else if (v !== DEFAULTS[k] && v !== "" && v != null) p.set(k, String(v));
-  }
-  const qs = p.toString();
-  history.replaceState(null, "", qs ? "?" + qs : location.pathname);
-}
-
-async function loadAll() {
-  const get = (url) => fetch(url).then((r) => {
-    if (!r.ok) throw new Error(`${url} → HTTP ${r.status}`);
-    return r.json();
-  });
-  const [datasets, platforms, publications, mondo] = await Promise.all([
-    get(`${DATA_BASE}/datasets.json`),
-    get(`${DATA_BASE}/platforms.json`),
-    get(`${DATA_BASE}/publications.json`),
-    get("data/mondo_terms.json").catch(() => null),
-  ]);
-  const ctx = prepare(datasets, platforms, mondo);
-  ctx.pubById = new Map(publications.map((p) => [p.publication_id, p]));
-  ctx.familyLabel = new Map();
-  for (const p of platforms) {
-    if (!p.family) continue;
-    const cur = ctx.familyLabel.get(p.family);
-    if (!cur || p.name.length < cur.length) ctx.familyLabel.set(p.family, p.name);
-  }
-  return ctx;
-}
-
 const fmt = (n) => (n == null ? "—" : n.toLocaleString("en-US"));
 const pct = (x) => (x * 100).toFixed(x < 0.1 ? 1 : 0) + "%";
-const today = () => new Date().toISOString().slice(0, 10);
 
 function App() {
   const [ctx, setCtx] = useState(null);
   const [error, setError] = useState(null);
-  const [s, setS] = useState(readState);
+  const [s, setS] = useState(() => readParams(DEFAULTS));
   const set = (patch) => setS((prev) => ({ ...prev, ...patch }));
 
-  useEffect(() => { loadAll().then(setCtx, (e) => setError(e.message)); }, []);
-  useEffect(() => writeState(s), [s]);
+  useEffect(() => { loadAtlas().then(setCtx, (e) => setError(e.message)); }, []);
+  useEffect(() => writeParams(s, DEFAULTS), [s]);
 
   if (error) return html`<div class="wrap empty"><div class="big">Could not load the atlas</div>${error}</div>`;
   if (!ctx) return html`<div class="loading">Loading the atlas…</div>`;
@@ -115,7 +61,7 @@ function Finder({ ctx, s, set }) {
         <h1>Find independent cohorts for a disease</h1>
         <p>Pick a disease. The finder lists every record that profiled it, keeps one record from each group that reuses the same specimens, and estimates what the pooled cohort could detect.</p>
         ${s.d ? html`<${Chosen} ctx=${ctx} query=${s.d} n=${facetRows.length} onClear=${() => set({ d: "", inc: [], exc: [] })} />`
-              : html`<${Picker} ctx=${ctx} onPick=${pickDisease} /><${QuickPicks} ctx=${ctx} onPick=${pickDisease} />`}
+              : html`<${DiseasePicker} ctx=${ctx} onPick=${pickDisease} autofocus /><${QuickPicks} ctx=${ctx} onPick=${pickDisease} />`}
       </div>
     </section>
     ${s.d ? html`
@@ -132,34 +78,6 @@ function Finder({ ctx, s, set }) {
         </main>
       </div>` : html`<${Explainer} />`}
   `;
-}
-
-function Picker({ ctx, onPick }) {
-  const [q, setQ] = useState("");
-  const [active, setActive] = useState(0);
-  const [open, setOpen] = useState(false);
-  const items = useMemo(() => diseaseSuggestions(q, ctx), [q, ctx]);
-  const onKey = (e) => {
-    if (e.key === "ArrowDown") { e.preventDefault(); setActive((a) => Math.min(a + 1, items.length - 1)); setOpen(true); }
-    else if (e.key === "ArrowUp") { e.preventDefault(); setActive((a) => Math.max(a - 1, 0)); }
-    else if (e.key === "Enter" && items[active]) onPick(items[active].query);
-    else if (e.key === "Escape") setOpen(false);
-  };
-  return html`
-    <div class="picker">
-      <input type="search" placeholder="Disease, e.g. lupus, Alzheimer, lung cancer…" value=${q} autofocus
-        role="combobox" aria-label="Disease" aria-expanded=${open && items.length > 0} aria-controls="suggest" aria-autocomplete="list"
-        onInput=${(e) => { setQ(e.target.value); setActive(0); setOpen(true); }}
-        onFocus=${() => setOpen(true)} onBlur=${() => setOpen(false)} onKeyDown=${onKey} />
-      ${open && items.length > 0 && html`
-        <ul class="suggest" id="suggest" role="listbox">
-          ${items.map((it, i) => html`
-            <li role="option" aria-selected=${i === active} onMouseDown=${(e) => { e.preventDefault(); onPick(it.query); }}>
-              <span class="s-label">${it.label}${it.via && html` <span class="s-via">(${it.via})</span>`}</span>
-              <span class="s-n">${it.records} record${it.records === 1 ? "" : "s"}</span>
-            </li>`)}
-        </ul>`}
-    </div>`;
 }
 
 function QuickPicks({ ctx, onPick }) {
@@ -321,7 +239,6 @@ function Power({ res, s, set }) {
 
 function Results({ ctx, res, s, set }) {
   const [code, setCode] = useState(null);
-  const [copied, setCopied] = useState(false);
   const toggle = (r) => {
     const id = r.d.atlas_id;
     const inc = s.inc.filter((x) => x !== id);
@@ -336,12 +253,11 @@ function Results({ ctx, res, s, set }) {
     blocks[blocks.length - 1].rows.push(r);
   }
   const selected = res.rows.filter((r) => r.selected);
-  const copyLink = () => navigator.clipboard.writeText(location.href).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1400); });
 
   return html`
     <div class="results-head">
       <h2>${res.matched} record${res.matched === 1 ? "" : "s"} in ${res.blocks} independent group${res.blocks === 1 ? "" : "s"}</h2>
-      <button class="btn" onClick=${copyLink}>${copied ? "Copied" : "Copy link"}</button>
+      <${CopyButton} text=${() => location.href} label="Copy link" />
       <button class="btn" onClick=${() => downloadCsv(ctx, res, s)}>Download CSV</button>
       <button class="btn" aria-pressed=${code === "r"} onClick=${() => setCode(code === "r" ? null : "r")}>R</button>
       <button class="btn" aria-pressed=${code === "py"} onClick=${() => setCode(code === "py" ? null : "py")}>Python</button>
@@ -365,7 +281,7 @@ function Record({ ctx, r, s, onToggle }) {
       <input type="checkbox" checked=${r.selected} onChange=${onToggle} aria-label=${`Count ${d.atlas_id}`} />
       <div>
         <div class="top">
-          <span class="id">${d.atlas_id}</span>
+          <a class="id" href=${recordUrl(d.atlas_id)} title="Open in the catalog">${d.atlas_id}</a>
           <a class="title" href=${d.dataset_link} target="_blank" rel="noopener">${d.title}</a>
           <span class="counts">${fmt(r.ev.caseN)} cases · ${fmt(r.controlN)} controls</span>
         </div>
@@ -386,30 +302,14 @@ function Record({ ctx, r, s, onToggle }) {
     </div>`;
 }
 
-function Code({ text }) {
-  const [copied, setCopied] = useState(false);
-  return html`<div class="code"><pre>${text}</pre>
-    <button class="btn" onClick=${() => navigator.clipboard.writeText(text).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1400); })}>${copied ? "Copied" : "Copy"}</button></div>`;
-}
-
 function snippet(lang, ctx, selected, s) {
   const ids = selected.map((r) => r.d.atlas_id);
   const dl = selected.filter((r) => (r.d.curated_availability || {}).data_status === "available").map((r) => r.d.atlas_id);
-  const head = `antibodyome-atlas cohort finder: ${queryLabel(s.d, ctx)}, ${today()}, data ref "${REF}"`;
-  const q = (xs) => xs.map((x) => `"${x}"`).join(", ");
-  if (lang === "r") {
-    return `# ${head}\nlibrary(AAbAtlas)\nids <- c(${q(ids)})\nds <- aab_datasets(ref = "${REF}")\ncohort <- ds[ds$atlas_id %in% ids, ]\n` +
-      (dl.length ? `\n# records with downloadable data\nfor (id in c(${q(dl)})) aab_download(id, destdir = "atlas_data", ref = "${REF}")\n` : "");
-  }
-  return `# ${head}\nimport aabatlas\n\nids = [${q(ids)}]\nds = aabatlas.list_datasets(ref="${REF}")\ncohort = ds[ds["atlas_id"].isin(ids)]\n` +
-    (dl.length ? `\n# records with downloadable data\nfor atlas_id in [${q(dl)}]:\n    aabatlas.download(atlas_id, destdir="atlas_data", ref="${REF}")\n` : "");
+  return codeSnippet(lang, ids, dl, `antibodyome-atlas cohort finder: ${queryLabel(s.d, ctx)}, ${today()}, data ref "${REF}"`);
 }
 
 function downloadCsv(ctx, res, s) {
-  const cell = (v) => {
-    const t = v == null ? "" : String(v);
-    return /[",\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t;
-  };
+  const cell = csvCell;
   const header = ["atlas_id", "counted", "title", "cases", "controls", "case_groups", "sample_type", "platforms", "data_status", "geo_id", "link", "not_counted_because", "warnings", "citation"];
   const lines = [header.join(",")];
   for (const r of res.rows) {
@@ -427,12 +327,7 @@ function downloadCsv(ctx, res, s) {
     ].map(cell).join(","));
   }
   lines.push("", cell(`# ${queryLabel(s.d, ctx)}; ${CONTROL_LABEL[s.ctrl]}; overlap policy ${s.pol}; data ref ${REF}; ${today()}; ${location.href}`));
-  const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8" });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = `atlas-cohorts-${today()}.csv`;
-  a.click();
-  URL.revokeObjectURL(a.href);
+  downloadText(lines.join("\n"), `atlas-cohorts-${today()}.csv`);
 }
 
 function Explainer() {
