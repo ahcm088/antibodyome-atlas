@@ -81,7 +81,12 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
      platform, so never look up "the" spec of a platform and reuse it.
      Check `metadata/platforms.json` for an existing `platform_id` matching
      the platform name (use `scripts/atlas_common.make_platform_id`)
-     before treating it as new.
+     before treating it as new; match on `family` + `version` too, since
+     the same array is often spelled differently. One entry per physical
+     array: if a study ran several arrays (e.g. NAPPA GST1–GST4 + FLAG),
+     list each as its own platform. New platforms need `family`,
+     `version`, `technology` and `measures_antibodies`
+     (see `schema/platform.schema.json`).
    - `source_ids`: `geo_id` / `arrayexpress_id` / `other_accessions` as
      applicable. `geo_id` is the GSE accession (never the numeric GEO UID
      `200xxxxxx`); `arrayexpress_id` is `E-XXXX-N`. Everything else

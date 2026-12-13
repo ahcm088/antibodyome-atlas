@@ -30,7 +30,9 @@ aab_publications <- function(ref = "main") {
 #'
 #' @inheritParams aab_raw_url
 #' @return A [tibble::tibble()] with columns `platform_id`, `name`,
-#'   `technology`. Per-study protein/feature counts live on
+#'   `family`, `version`, `technology`, `measures_antibodies`. Filter on
+#'   `family` (e.g. `"huprot"`) to match a product line across versions.
+#'   Per-study protein/feature counts live on
 #'   the dataset record (`aab_datasets()$platforms`), not here — see
 #'   `schema/README.md` in the atlas repo for why.
 #' @export

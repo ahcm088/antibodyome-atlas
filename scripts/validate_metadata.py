@@ -21,6 +21,7 @@ PAIRS = [
 def check_references(datasets, publications, platforms):
     pub_ids = {p["publication_id"] for p in publications}
     plat_ids = {p["platform_id"] for p in platforms}
+    antibody_plats = {p["platform_id"] for p in platforms if p.get("measures_antibodies", True)}
     atlas_ids = {d["atlas_id"] for d in datasets}
     errors = []
     for d in datasets:
@@ -33,7 +34,7 @@ def check_references(datasets, publications, platforms):
         for rel in d.get("related_atlas_ids", []):
             if rel not in atlas_ids:
                 errors.append(f"[{aid}] related_atlas_ids references unknown atlas_id {rel!r}")
-        per_platform = [p.get("n_samples") for p in d.get("platforms", [])]
+        per_platform = [p.get("n_samples") for p in d.get("platforms", []) if p["platform_id"] in antibody_plats]
         total = d.get("total_sample_n")
         if total is not None and per_platform and all(isinstance(n, int) for n in per_platform):
             if not max(per_platform) <= total <= sum(per_platform):
