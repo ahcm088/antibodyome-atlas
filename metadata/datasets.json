@@ -18244,7 +18244,7 @@
     "conditions": [
       {
         "name": "before immunization",
-        "n": 3
+        "n": 2
       },
       {
         "name": "Control boost",
