@@ -114,6 +114,16 @@ Both packages are live: `aabatlas` on PyPI, `AAbAtlas` on [r-universe](https://a
 
 Prefer browsing over code? [`docs/index.html`](docs/index.html) is a single static page — no build step, no framework — that fetches the same `metadata/*.json` files (via jsDelivr's GitHub CDN) and renders them as a sortable, filterable table: search by title/condition, filter by organism/record type/data availability, click a row to expand its full summary, conditions, platform, and citation, and see a per-record link-health status sourced straight from `link_status.json`.
 
+[`docs/cohorts.html`](docs/cohorts.html), the **cohort finder**, answers "which data can I use for this disease?":
+- Pick a disease. The search follows the MONDO hierarchy, so subtypes are included.
+- The finder lists every record that profiled that disease, with its cases and controls.
+- Records that reuse the same specimens or scans (`relations`, plus subseries of one GEO superseries) are grouped, and only the combination with the most cases is counted.
+- It estimates the smallest effect the pooled cohort could detect across every antigen tested.
+
+Filters cover sample type, platform, data access, required variables and minimum group sizes. The whole query lives in the URL, so a result can be shared or cited. `?ref=v1.0.0` pins a data release.
+
+All calculations run in the browser: `docs/js/cohorts.js` and `docs/js/power.js`, tested in `tests/site/`. The page reads the JSON from `raw.githubusercontent.com`. Its only build-time input is `docs/data/mondo_terms.json`, the MONDO ancestors frozen by `scripts/build_site_data.py` so visitors never depend on an external API. Libraries are vendored in `docs/vendor/`, so there is no npm and no build step.
+
 It's served by GitHub Pages once enabled: **Settings → Pages → Source → Deploy from a branch → `main` / `docs`**. After that it's live at `https://ahcm088.github.io/antibodyome-atlas/` and rebuilds itself on every visit — there's nothing to redeploy when the data changes.
 
 ## Data model
@@ -482,6 +492,9 @@ pip install -r requirements.txt
 python scripts/validate_metadata.py   # schema + referential integrity check
 python scripts/check_links.py         # run a link check locally
 python scripts/detect_overlap.py detect   # propose relations between GEO records (review, then `apply`)
+python scripts/build_site_data.py     # after adding mondo_ids: refresh the site's frozen MONDO hierarchy
+node --test "tests/site/*.test.mjs"   # cohort finder and power calculations
+python -m http.server 8000            # then open http://localhost:8000/docs/cohorts.html?ref=local
 ```
 
 R package: `Rscript -e 'rcmdcheck::rcmdcheck("r-package")'`

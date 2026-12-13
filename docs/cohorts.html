@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cohort finder · antibodyome-atlas</title>
+<meta name="description" content="Find independent autoantibody-profiling cohorts for a disease, with overlapping records collapsed and the detectable effect size estimated.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230a0a0a'/%3E%3Crect x='2' y='2' width='4' height='4' fill='%230059d6'/%3E%3Crect x='10' y='2' width='4' height='4' fill='%23fff'/%3E%3Crect x='2' y='10' width='4' height='4' fill='%23fff'/%3E%3Crect x='10' y='10' width='4' height='4' fill='%230059d6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<style>
+  .intro { padding: 30px 0 22px; border-bottom: 1px solid var(--border); }
+  .intro h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 6px; }
+  .intro p { margin: 0 0 18px; color: var(--ink-secondary); max-width: 70ch; font-size: 0.9rem; }
+
+  /* disease picker */
+  .picker { position: relative; max-width: 640px; }
+  .picker input { width: 100%; padding: 10px 12px; font-size: 1rem; }
+  .suggest { position: absolute; z-index: 25; left: 0; right: 0; top: calc(100% + 2px); background: var(--surface); border: 1px solid var(--border-strong); max-height: 360px; overflow-y: auto; margin: 0; padding: 0; list-style: none; }
+  .suggest li { padding: 8px 12px; cursor: pointer; display: flex; gap: 10px; align-items: baseline; }
+  .suggest li[aria-selected="true"], .suggest li:hover { background: var(--accent-soft); }
+  .suggest .s-label { flex: 1; }
+  .suggest .s-via { color: var(--ink-muted); font-size: 0.76rem; }
+  .suggest .s-n { font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-muted); white-space: nowrap; }
+  .chosen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .chosen .name { font-size: 1.1rem; font-weight: 700; }
+  .chosen .meta { color: var(--ink-muted); font-size: 0.8rem; }
+  .quick { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; align-items: center; }
+  .quick button { background: none; border: 1px solid var(--border-strong); padding: 3px 9px; font-size: 0.76rem; cursor: pointer; color: var(--ink-secondary); }
+  .quick button:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* layout */
+  .layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; padding-top: 22px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .filters { align-self: start; position: sticky; top: 72px; max-height: calc(100vh - 86px); overflow-y: auto; padding-right: 4px; }
+  @media (max-width: 860px) { .filters { position: static; max-height: none; order: 2; } }
+  .filters fieldset { border: none; border-bottom: 1px solid var(--border); margin: 0; padding: 0 0 14px; }
+  .filters fieldset + fieldset { padding-top: 14px; }
+  .filters legend { padding: 0; margin-bottom: 8px; }
+  .opt { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--ink-secondary); padding: 2px 0; cursor: pointer; }
+  .opt .n { margin-left: auto; font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-muted); }
+  .opt-help { font-size: 0.74rem; color: var(--ink-muted); margin: 4px 0 0 21px; }
+  .filters select { width: 100%; margin-top: 4px; }
+  .min-row { display: flex; gap: 10px; }
+  .min-row label { flex: 1; font-size: 0.78rem; color: var(--ink-secondary); }
+  .min-row input { width: 100%; margin-top: 3px; }
+
+  /* summary */
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); }
+  @media (max-width: 640px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
+  .tile { padding: 14px 16px; border-right: 1px solid var(--border); }
+  .tile:last-child { border-right: none; }
+  @media (max-width: 640px) { .tile:nth-child(2) { border-right: none; } .tile:nth-child(-n+2) { border-bottom: 1px solid var(--border); } }
+  .tile .n { font-family: var(--font-mono); font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; display: block; }
+  .tile .l { margin-top: 2px; display: block; }
+  .note { font-size: 0.82rem; color: var(--ink-secondary); margin: 10px 0 0; }
+  .note.bad { color: var(--critical); font-weight: 600; }
+
+  /* power */
+  .panel { border: 1px solid var(--border); margin-top: 18px; padding: 14px 16px; }
+  .panel h2 { font-size: 0.95rem; margin: 0 0 4px; }
+  .panel .sub { font-size: 0.8rem; color: var(--ink-muted); margin: 0 0 12px; }
+  .power-inputs { display: flex; flex-wrap: wrap; gap: 12px; }
+  .power-inputs label { font-size: 0.76rem; color: var(--ink-secondary); display: flex; flex-direction: column; gap: 3px; }
+  .power-inputs input { width: 110px; }
+  .power-out { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  @media (max-width: 640px) { .power-out { grid-template-columns: 1fr; } }
+  .power-out .box { background: var(--accent-soft); padding: 12px 14px; }
+  .power-out .big { font-family: var(--font-mono); font-size: 1.3rem; font-weight: 700; }
+  .power-out p { margin: 4px 0 0; font-size: 0.8rem; color: var(--ink-secondary); }
+
+  /* results */
+  .results-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 26px 0 10px; }
+  .results-head h2 { font-size: 0.95rem; margin: 0 auto 0 0; }
+  .block { border: 1px solid var(--border); margin-bottom: 10px; }
+  .block.multi { border-color: var(--border-strong); }
+  .block-head { padding: 7px 12px; border-bottom: 1px solid var(--border); background: var(--row-hover); font-size: 0.76rem; color: var(--ink-secondary); }
+  .rec { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; padding: 12px; }
+  .rec + .rec { border-top: 1px solid var(--border); }
+  .rec.off { opacity: 0.62; }
+  .rec input { margin-top: 4px; align-self: start; }
+  .rec .top { display: flex; gap: 10px; align-items: baseline; }
+  .rec .id { font-family: var(--font-mono); font-size: 0.76rem; color: var(--ink-muted); flex: none; }
+  .rec .title { font-weight: 600; text-decoration: none; flex: 1; min-width: 0; }
+  .rec .title:hover { color: var(--accent); text-decoration: underline; }
+  .rec .counts { font-family: var(--font-mono); font-size: 0.8rem; white-space: nowrap; flex: none; }
+  @media (max-width: 640px) {
+    .rec .top { flex-wrap: wrap; justify-content: space-between; }
+    .rec .title { flex-basis: 100%; order: 2; }
+  }
+  .rec .facts { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; font-size: 0.78rem; color: var(--ink-secondary); }
+  .rec .facts b { font-weight: 600; color: var(--ink-muted); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; margin-right: 4px; }
+  .rec .chip-row { margin-top: 6px; }
+  .rec .why { margin-top: 6px; font-size: 0.78rem; color: var(--ink-secondary); }
+  .warn { font-size: 0.72rem; padding: 2px 7px; border: 1px solid var(--warning); color: var(--warning); }
+  .chip.role { border-style: dashed; }
+
+  .code { position: relative; margin-top: 10px; }
+  .code pre { margin: 0; padding: 12px 14px; border: 1px solid var(--border); background: var(--row-hover); overflow-x: auto; font-family: var(--font-mono); font-size: 0.76rem; line-height: 1.55; }
+  .code .btn { position: absolute; top: 8px; right: 8px; }
+
+  .empty { padding: 50px 0; text-align: center; color: var(--ink-muted); }
+  .empty .big { font-weight: 700; font-size: 1.05rem; color: var(--ink); margin-bottom: 4px; }
+  .loading { padding: 60px 0; text-align: center; color: var(--ink-muted); font-family: var(--font-mono); font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="./" aria-label="antibodyome-atlas"><span class="swatch"></span><span class="text">antibodyome-atlas</span></a>
+    <nav>
+      <a class="nav-link" href="./">Catalog</a>
+      <a class="nav-link" href="cohorts.html" aria-current="page">Cohort finder</a>
+      <a class="nav-link ext" href="https://github.com/ahcm088/antibodyome-atlas" target="_blank" rel="noopener">GitHub</a>
+      <a class="nav-link ext" href="https://github.com/ahcm088/antibodyome-atlas/tree/main/r-package" target="_blank" rel="noopener">R</a>
+      <a class="nav-link ext" href="https://github.com/ahcm088/antibodyome-atlas/tree/main/python-package" target="_blank" rel="noopener">Python</a>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div id="app"><div class="loading">Loading the atlas…</div></div>
+
+<footer>
+  <div class="wrap">
+    <div>
+      Everything on this page is computed in your browser from the atlas JSON on GitHub; nothing you enter is sent anywhere.
+      Overlaps are detected from GEO deposits only, so records outside GEO may still share specimens.
+    </div>
+    <div class="links">
+      <a href="https://github.com/ahcm088/antibodyome-atlas/blob/main/schema/README.md" target="_blank" rel="noopener">Data model</a>
+      <a href="https://github.com/ahcm088/antibodyome-atlas/issues/new" target="_blank" rel="noopener">Report a problem</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    try { var t = localStorage.getItem("aab-theme"); if (t) root.setAttribute("data-theme", t); } catch (e) {}
+    document.getElementById("themeToggle").addEventListener("click", function () {
+      var dark = root.getAttribute("data-theme") ||
+        (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      var next = dark === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("aab-theme", next); } catch (e) {}
+    });
+  })();
+</script>
+<script type="module" src="js/cohorts-app.js"></script>
+</body>
+</html>
