@@ -91,47 +91,47 @@
       "Homo sapiens"
     ],
     "sample_tissue": [
-      "Serum or plasma (unspecified)"
+      "Serum"
     ],
     "conditions": [
       {
         "name": "systemic lupus erythematosus",
-        "n": null,
+        "n": 211,
         "role": "case",
         "mondo_id": "MONDO:0007915",
         "source_collection": null
       },
       {
         "name": "undifferentiated connective tissue disease",
-        "n": null,
+        "n": 9,
         "role": "disease_control",
         "mondo_id": "MONDO:0019527",
         "source_collection": null
       },
       {
         "name": "Sjögren's syndrome",
-        "n": null,
+        "n": 13,
         "role": "disease_control",
         "mondo_id": "MONDO:0010030",
         "source_collection": null
       },
       {
         "name": "systemic sclerosis",
-        "n": null,
+        "n": 41,
         "role": "disease_control",
         "mondo_id": "MONDO:0005100",
         "source_collection": null
       },
       {
         "name": "psoriatic arthritis",
-        "n": null,
+        "n": 2,
         "role": "disease_control",
         "mondo_id": "MONDO:0011849",
         "source_collection": null
       },
       {
         "name": "healthy control",
-        "n": null,
+        "n": 149,
         "role": "healthy_control",
         "mondo_id": null,
         "source_collection": null
@@ -141,7 +141,7 @@
       "case_control",
       "disease_control"
     ],
-    "total_sample_n": 1700,
+    "total_sample_n": 425,
     "available_metadata": [
       "age",
       "sex",
@@ -283,7 +283,8 @@
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69371",
     "related_atlas_ids": [
-      "AAB-000002"
+      "AAB-000002",
+      "AAB-000004"
     ],
     "country": [
       "Hungary",
@@ -309,6 +310,12 @@
         "type": "subseries_of",
         "evidence": "confirmed",
         "basis": "GEO: GSE69372 contains all 425 GSMs of GSE69371"
+      },
+      {
+        "atlas_id": "AAB-000004",
+        "type": "shared_samples",
+        "evidence": "confirmed",
+        "basis": "both subseries of GSE69372; 425 of 425/425 sample titles match once the analyte (IgG, IgM, C3...) is removed (e.g. patient#1, patient#10, patient#100)"
       }
     ]
   },
@@ -394,7 +401,8 @@
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69370",
     "related_atlas_ids": [
-      "AAB-000002"
+      "AAB-000002",
+      "AAB-000003"
     ],
     "country": [
       "Hungary",
@@ -420,6 +428,12 @@
         "type": "subseries_of",
         "evidence": "confirmed",
         "basis": "GEO: GSE69372 contains all 425 GSMs of GSE69370"
+      },
+      {
+        "atlas_id": "AAB-000003",
+        "type": "shared_samples",
+        "evidence": "confirmed",
+        "basis": "both subseries of GSE69372; 425 of 425/425 sample titles match once the analyte (IgG, IgM, C3...) is removed (e.g. patient#1, patient#10, patient#100)"
       }
     ]
   },
