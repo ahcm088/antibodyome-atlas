@@ -6732,7 +6732,7 @@
         "n": 21
       }
     ],
-    "total_sample_n": 120,
+    "total_sample_n": 62,
     "available_metadata": [
       "age",
       "sex"
@@ -6743,11 +6743,18 @@
     "platforms": [
       {
         "platform_id": "planar-antigen-microarray",
-        "n_proteins_reported": 3840
+        "n_proteins_reported": 3840,
+        "n_samples": null
       },
       {
         "platform_id": "nucleic-acid-programmable-protein-array",
-        "n_proteins_reported": 373
+        "n_proteins_reported": 80,
+        "n_samples": null
+      },
+      {
+        "platform_id": "bead-based-microarray",
+        "n_proteins_reported": 373,
+        "n_samples": null
       }
     ],
     "source_ids": {
@@ -6763,7 +6770,8 @@
     "publication_id": "doi-10-1021-pr500775a",
     "curated_availability": {
       "data_status": "unavailable",
-      "data_content": []
+      "data_content": [],
+      "notes": "Per abstract (PMID 25227461): 62 samples (OA/RA/HC), matching the conditions; total_sample_n was 120. 373 antigens were validated on bead-based arrays and NAPPA screened 80 preselected proteins, so NAPPA n_proteins_reported corrected 373 -> 80 and the bead array added. Per-platform sample split not in abstract (full text paywalled)."
     },
     "provenance": {
       "seed_id": "xlsx-row-106",
@@ -7975,7 +7983,7 @@
         "n": null
       }
     ],
-    "total_sample_n": 130,
+    "total_sample_n": 125,
     "available_metadata": [
       "Age",
       "Sex",
@@ -7995,11 +8003,13 @@
     "platforms": [
       {
         "platform_id": "in-house-planar-protein-microarrays",
-        "n_proteins_reported": 10820
+        "n_proteins_reported": 10820,
+        "n_samples": 5
       },
       {
         "platform_id": "targeted-bead-based-microarrays",
-        "n_proteins_reported": 127
+        "n_proteins_reported": 127,
+        "n_samples": 125
       }
     ],
     "source_ids": {
@@ -8017,7 +8027,8 @@
     "publication_id": "doi-10-1038-s41398-020-01079-8",
     "curated_availability": {
       "data_status": "unavailable",
-      "data_content": []
+      "data_content": [],
+      "notes": "Full text (PMC7676257): planar arrays on brain lysates from 5 randomly selected schizophrenia subjects, bead arrays on all 125 subjects; the 5 are a subset, so total_sample_n is 125 (was 130)."
     },
     "provenance": {
       "seed_id": "xlsx-row-126",
@@ -8065,15 +8076,18 @@
     "platforms": [
       {
         "platform_id": "invitrogen-protoarray-v5-1",
-        "n_proteins_reported": 7661
+        "n_proteins_reported": 7661,
+        "n_samples": 38
       },
       {
         "platform_id": "huprot-human-proteome-microarray-v3-1",
-        "n_proteins_reported": 15797
+        "n_proteins_reported": 15797,
+        "n_samples": 43
       },
       {
         "platform_id": "huprot-human-proteome-microarray-v4-0",
-        "n_proteins_reported": 17105
+        "n_proteins_reported": 17105,
+        "n_samples": 50
       }
     ],
     "source_ids": {
@@ -8089,7 +8103,8 @@
     "publication_id": "doi-10-1016-j-jtauto-2025-100277",
     "curated_availability": {
       "data_status": "upon_request",
-      "data_content": []
+      "data_content": [],
+      "notes": "Full text (PMC11870273) Table 1: 38 ProtoArray, 43 HuProt 3.1, 50 HuProt 4.0; each serum tested on a single array."
     },
     "provenance": {
       "seed_id": "xlsx-row-127",
@@ -8899,11 +8914,13 @@
     "platforms": [
       {
         "platform_id": "huprot-human-proteome-microarray-v4-0",
-        "n_proteins_reported": 17134
+        "n_proteins_reported": 17134,
+        "n_samples": 112
       },
       {
         "platform_id": "low-density-focused-microarray",
-        "n_proteins_reported": 32
+        "n_proteins_reported": 32,
+        "n_samples": 685
       }
     ],
     "source_ids": {
@@ -8924,7 +8941,8 @@
       "data_content": [
         "raw",
         "significant"
-      ]
+      ],
+      "notes": "Full text (PMC12032526): independent cohorts of 112 (HuProt discovery) and 685 (focused-array verification); the 449-person ELISA validation cohort is not counted."
     },
     "provenance": {
       "seed_id": "xlsx-row-140",
@@ -11685,7 +11703,7 @@
         "n": 12
       }
     ],
-    "total_sample_n": 24,
+    "total_sample_n": null,
     "available_metadata": [
       "age",
       "sex",
@@ -11697,19 +11715,23 @@
     "platforms": [
       {
         "platform_id": "42-100-prest-microarray",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": null
       },
       {
         "platform_id": "384-prest-microarray",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": null
       },
       {
         "platform_id": "immunoprecipitation-coupled-to-lc-ms-ms",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": null
       },
       {
         "platform_id": "prest-bead-arrays",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": 128
       }
     ],
     "source_ids": {
@@ -11731,7 +11753,7 @@
         "raw",
         "significant"
       ],
-      "notes": "raw data is mass spectrometry (MS)"
+      "notes": "raw data is mass spectrometry (MS) Per abstract (PMID 34628858): validation on 128 sera by PrEST bead arrays, beyond the 24 screening sera in conditions. Overlap between the two sets is not stated (full text paywalled), so total_sample_n set to null (was 24)."
     },
     "provenance": {
       "seed_id": "xlsx-row-186",
@@ -13283,7 +13305,7 @@
         "n": null
       }
     ],
-    "total_sample_n": 469,
+    "total_sample_n": 461,
     "available_metadata": [
       "diagnosis",
       "age at interview",
@@ -13298,11 +13320,13 @@
     "platforms": [
       {
         "platform_id": "in-house-planar-protein-microarrays",
-        "n_proteins_reported": 18914
+        "n_proteins_reported": 18914,
+        "n_samples": 8
       },
       {
         "platform_id": "targeted-bead-based-microarrays",
-        "n_proteins_reported": 380
+        "n_proteins_reported": 380,
+        "n_samples": 461
       }
     ],
     "source_ids": {
@@ -13318,7 +13342,8 @@
     "publication_id": "doi-10-1038-s41398-021-01596-0",
     "curated_availability": {
       "data_status": "upon_request",
-      "data_content": []
+      "data_content": [],
+      "notes": "Full text (PMC8438048): planar arrays on 8 plasma pools built from 24 individuals (4 per pool), bead arrays on all 461 individuals; the pooled individuals are part of the 461, so total_sample_n is 461 (was 469)."
     },
     "provenance": {
       "seed_id": "xlsx-row-212",
@@ -13536,15 +13561,18 @@
     "platforms": [
       {
         "platform_id": "whole-proteome-microarray",
-        "n_proteins_reported": 2200000
+        "n_proteins_reported": 2200000,
+        "n_samples": 10
       },
       {
         "platform_id": "targeted-design-microarray",
-        "n_proteins_reported": 174000
+        "n_proteins_reported": 174000,
+        "n_samples": 23
       },
       {
         "platform_id": "bead-based-microarray",
-        "n_proteins_reported": 133
+        "n_proteins_reported": 133,
+        "n_samples": 448
       }
     ],
     "source_ids": {
@@ -13563,7 +13591,8 @@
       "data_status": "available",
       "data_content": [
         "significant"
-      ]
+      ],
+      "notes": "Per abstract (PMID 28121444): 10 samples on the whole-proteome array, 23 on the targeted array, 448 on bead arrays. Whether the smaller sets are part of the 448 is not stated (full text not retrievable); total_sample_n left as the sum."
     },
     "provenance": {
       "seed_id": "xlsx-row-216",
@@ -13905,11 +13934,13 @@
     "platforms": [
       {
         "platform_id": "in-house-high-density-planar-antigen-array",
-        "n_proteins_reported": 14000
+        "n_proteins_reported": 14000,
+        "n_samples": 4
       },
       {
         "platform_id": "in-house-antigen-bead-array",
-        "n_proteins_reported": 204
+        "n_proteins_reported": 204,
+        "n_samples": null
       }
     ],
     "source_ids": {
@@ -13926,7 +13957,8 @@
     "publication_id": "doi-10-1080-08916934-2019-1581774",
     "curated_availability": {
       "data_status": "unavailable",
-      "data_content": []
+      "data_content": [],
+      "notes": "Per abstract (PMID 30835561): 4 selected individuals on the high-density array; bead arrays on longitudinal plasma from 193 individuals (sample count not in abstract, full text not retrievable)."
     },
     "provenance": {
       "seed_id": "xlsx-row-222",
@@ -15742,19 +15774,25 @@
       {
         "name": "at-risk pediatric control",
         "n": 45
+      },
+      {
+        "name": "pre-COVID-19 healthy control (SARS-CoV-2 library only)",
+        "n": 48
       }
     ],
-    "total_sample_n": 244,
+    "total_sample_n": 292,
     "available_metadata": [],
     "ig_type": [],
     "platforms": [
       {
         "platform_id": "phip-seq-t7-peptidome-phage-display-library",
-        "n_proteins_reported": 731724
+        "n_proteins_reported": 731724,
+        "n_samples": 244
       },
       {
         "platform_id": "phip-seq-sars-cov-2-library",
-        "n_proteins_reported": 38
+        "n_proteins_reported": 38,
+        "n_samples": 274
       }
     ],
     "source_ids": {
@@ -15772,7 +15810,8 @@
       "data_status": "available",
       "data_content": [
         "counts"
-      ]
+      ],
+      "notes": "Full text (PMC11324515): human peptidome PhIP-seq on 199 MIS-C + 45 at-risk controls; SARS-CoV-2 library on 181 of the MIS-C, all 45 controls, plus 48 pre-COVID-19 healthy donors (New York Blood Center) not otherwise in the record. total_sample_n is 292 (was 244) and the 48 donors added as a condition."
     },
     "provenance": {
       "seed_id": "xlsx-row-254",
@@ -15880,11 +15919,13 @@
     "platforms": [
       {
         "platform_id": "phip-seq-t7-peptidome-phage-display-library",
-        "n_proteins_reported": 413000
+        "n_proteins_reported": 413000,
+        "n_samples": null
       },
       {
         "platform_id": "huprot-v-3-1",
-        "n_proteins_reported": 16152
+        "n_proteins_reported": 16152,
+        "n_samples": null
       }
     ],
     "source_ids": {
@@ -15902,7 +15943,8 @@
     "publication_id": "doi-10-2337-db21-1172",
     "curated_availability": {
       "data_status": "upon_request",
-      "data_content": []
+      "data_content": [],
+      "notes": "Published text (PMC9797316) and preprint describe mouse-serum PhIP-seq (Aire-/- vs wild type; counts only in figures) and RLBA on human cohorts; HuProt use could not be confirmed in the text and should be checked against the supplement."
     },
     "provenance": {
       "seed_id": "xlsx-row-256",
@@ -19433,11 +19475,13 @@
     "platforms": [
       {
         "platform_id": "human-proteome-microarray-focused-autoantigen-array",
-        "n_proteins_reported": 199
+        "n_proteins_reported": 199,
+        "n_samples": 206
       },
       {
         "platform_id": "huprot-human-proteome-microarray-v3-0",
-        "n_proteins_reported": 20240
+        "n_proteins_reported": 20240,
+        "n_samples": 100
       }
     ],
     "source_ids": {
@@ -19456,7 +19500,7 @@
     "curated_availability": {
       "data_status": "upon_request",
       "data_content": [],
-      "notes": "IDENTITY: Ye Y, Huang Y, Pan J. Exploration of the diagnostic and prognostic roles of decreased autoantibodies in lung cancer. Front Immunol. 2025;16:1538071. DOI: 10.3389/fimmu.2025.1538071; PMID: 39949782; PMCID: PMC11821978. PRIOR DATA REANALYSIS AND DUPLICATE OVERLAP: Methods state this is reanalysis of previously collected serology from Pan J et al., Mol Cell Proteomics. 2017;16:2069-2078, DOI 10.1074/mcp.RA117.000212. This primary antecedent is already curated as atlas AAB-000199 and is listed in publications.json as doi-10-1074-mcp-ra117-000212. Consequently related_atlas_ids=[\"AAB-000199\"]. This is a DISTINCT secondary publication, but NOT a new independent antibodyome cohort. The source reports initial discovery HuProt profiling of 80 lung cancer plus 20 healthy individuals (100 profiles), reusing the earlier study. MAIN ASSAY AND SAMPLE ACCOUNTING: Main 2025 analysis compares 105 early lung cancer (75 stage IA NSCLC and 30 SCLC <=3 cm) versus 101 lung benign lesion (55 pneumonia, 26 COPD, 20 pulmonary tuberculosis) specimens on an LC-focused protein array containing 199 selected candidate proteins. conditions counts are mutually exclusive and sum to 206. These are the disease groups explicitly used for the focused-array case-control comparison; total_sample_n=206 therefore refers ONLY to the primary focused-array comparison and does NOT imply all 206 are newly sampled or distinct from 2017 publication. Article also describes 305 advanced lung cancers, 35 colorectal, 61 hepatic, 27 cervical, 48 esophageal, 51 gastric, 14 ovarian and 15 systemic lupus erythematosus specimens for specificity assessment; additional metastasis analysis in 99 lung cancer patients and 13 followed pre/post surgery, but sample overlap and number of distinct physical array specimens across these analyses cannot be reconciled. Do not add these counts to total_sample_n. PLATFORMS: Study states preliminary HuProt from CDI Laboratories screened 20,240 unique full-length proteins; version is not named in the 2025 paper, but previous study in existing atlas identifies HuProt v3.0; linked prior phase is thus assigned existing platform_id huprot-human-proteome-microarray-v3-0 with n_proteins_reported=20240. Primary 2025 comparisons use LC Focused Arrays of 199 selected proteins; ISOTYPE: The 2025 paper does not specify isotype-specific detection reagents for focused-array analyses. Earlier AAB-000199 records IgG and IgM, but it is not demonstrated whether both were measured in this 2025 reanalysis. AVAILABILITY: Article Data Availability says original contributions are in article/supplementary material and further inquiries should be directed to corresponding author. GSE60052 and GSE135304 cited in article are external transcriptomic validation datasets, NOT antibodyome depositions, so source_ids.geo_id=null.COUNTRY: Clinical recruitment/sample collection described at Fujian Provincial Hospital, China. REPOSITORY DUPLICATE SCREEN: No exact current DOI/title found in supplied datasets.json/publications.json. Related original cohort AAB-000199 is a confirmed reuse, not an exact publication duplicate. SOURCES: https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1538071/full ; https://pubmed.ncbi.nlm.nih.gov/39949782/ ; https://doi.org/10.1074/mcp.RA117.000212 ."
+      "notes": "IDENTITY: Ye Y, Huang Y, Pan J. Exploration of the diagnostic and prognostic roles of decreased autoantibodies in lung cancer. Front Immunol. 2025;16:1538071. DOI: 10.3389/fimmu.2025.1538071; PMID: 39949782; PMCID: PMC11821978. PRIOR DATA REANALYSIS AND DUPLICATE OVERLAP: Methods state this is reanalysis of previously collected serology from Pan J et al., Mol Cell Proteomics. 2017;16:2069-2078, DOI 10.1074/mcp.RA117.000212. This primary antecedent is already curated as atlas AAB-000199 and is listed in publications.json as doi-10-1074-mcp-ra117-000212. Consequently related_atlas_ids=[\"AAB-000199\"]. This is a DISTINCT secondary publication, but NOT a new independent antibodyome cohort. The source reports initial discovery HuProt profiling of 80 lung cancer plus 20 healthy individuals (100 profiles), reusing the earlier study. MAIN ASSAY AND SAMPLE ACCOUNTING: Main 2025 analysis compares 105 early lung cancer (75 stage IA NSCLC and 30 SCLC <=3 cm) versus 101 lung benign lesion (55 pneumonia, 26 COPD, 20 pulmonary tuberculosis) specimens on an LC-focused protein array containing 199 selected candidate proteins. conditions counts are mutually exclusive and sum to 206. These are the disease groups explicitly used for the focused-array case-control comparison; total_sample_n=206 therefore refers ONLY to the primary focused-array comparison and does NOT imply all 206 are newly sampled or distinct from 2017 publication. Article also describes 305 advanced lung cancers, 35 colorectal, 61 hepatic, 27 cervical, 48 esophageal, 51 gastric, 14 ovarian and 15 systemic lupus erythematosus specimens for specificity assessment; additional metastasis analysis in 99 lung cancer patients and 13 followed pre/post surgery, but sample overlap and number of distinct physical array specimens across these analyses cannot be reconciled. Do not add these counts to total_sample_n. PLATFORMS: Study states preliminary HuProt from CDI Laboratories screened 20,240 unique full-length proteins; version is not named in the 2025 paper, but previous study in existing atlas identifies HuProt v3.0; linked prior phase is thus assigned existing platform_id huprot-human-proteome-microarray-v3-0 with n_proteins_reported=20240. Primary 2025 comparisons use LC Focused Arrays of 199 selected proteins; ISOTYPE: The 2025 paper does not specify isotype-specific detection reagents for focused-array analyses. Earlier AAB-000199 records IgG and IgM, but it is not demonstrated whether both were measured in this 2025 reanalysis. AVAILABILITY: Article Data Availability says original contributions are in article/supplementary material and further inquiries should be directed to corresponding author. GSE60052 and GSE135304 cited in article are external transcriptomic validation datasets, NOT antibodyome depositions, so source_ids.geo_id=null.COUNTRY: Clinical recruitment/sample collection described at Fujian Provincial Hospital, China. REPOSITORY DUPLICATE SCREEN: No exact current DOI/title found in supplied datasets.json/publications.json. Related original cohort AAB-000199 is a confirmed reuse, not an exact publication duplicate. SOURCES: https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1538071/full ; https://pubmed.ncbi.nlm.nih.gov/39949782/ ; https://doi.org/10.1074/mcp.RA117.000212 . Full text (PMC11821978): HuProt screening on 80 lung cancer + 20 healthy; focused array on 101 benign lesions + 105 early-stage lung cancer."
     },
     "provenance": {
       "seed_id": "direct-doi-10-3389-fimmu-2025-1538071",
