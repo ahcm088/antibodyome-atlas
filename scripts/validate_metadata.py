@@ -33,6 +33,11 @@ def check_references(datasets, publications, platforms):
         for rel in d.get("related_atlas_ids", []):
             if rel not in atlas_ids:
                 errors.append(f"[{aid}] related_atlas_ids references unknown atlas_id {rel!r}")
+        per_platform = [p.get("n_samples") for p in d.get("platforms", [])]
+        total = d.get("total_sample_n")
+        if total is not None and per_platform and all(isinstance(n, int) for n in per_platform):
+            if not max(per_platform) <= total <= sum(per_platform):
+                errors.append(f"[{aid}] total_sample_n {total} outside [max, sum] of platforms[].n_samples {per_platform}")
     return errors
 
 

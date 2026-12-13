@@ -3855,7 +3855,7 @@
         "n": null
       }
     ],
-    "total_sample_n": 60,
+    "total_sample_n": 30,
     "available_metadata": [
       "interferon signature"
     ],
@@ -3865,11 +3865,13 @@
     "platforms": [
       {
         "platform_id": "intel-array-v2",
-        "n_proteins_reported": 2079
+        "n_proteins_reported": 2079,
+        "n_samples": 30
       },
       {
         "platform_id": "utz-lab-histone-protein-and-peptide-array",
-        "n_proteins_reported": 87
+        "n_proteins_reported": 87,
+        "n_samples": 30
       }
     ],
     "source_ids": {
@@ -3888,7 +3890,8 @@
       "data_content": [
         "raw",
         "median"
-      ]
+      ],
+      "notes": "GSE34070 deposits the same 30 sera on both GPL14944 and GPL14945; total_sample_n counts them once (was 60)."
     },
     "provenance": {
       "seed_id": "xlsx-row-61",
@@ -3918,7 +3921,7 @@
         "n": null
       }
     ],
-    "total_sample_n": 1115,
+    "total_sample_n": 559,
     "available_metadata": [
       "age at diagnosis",
       "sex",
@@ -3932,11 +3935,13 @@
     "platforms": [
       {
         "platform_id": "bead-based-custom-synovial-antigen-array-stanford-robinson-lab-v1-0",
-        "n_proteins_reported": 21
+        "n_proteins_reported": 21,
+        "n_samples": 559
       },
       {
         "platform_id": "bio-plex-pro-human-cytokine-and-chemokine-assays-stanford-robinson-lab-v1-0",
-        "n_proteins_reported": 36
+        "n_proteins_reported": 36,
+        "n_samples": 556
       }
     ],
     "source_ids": {
@@ -3958,7 +3963,8 @@
       "data_content": [
         "raw",
         "normalized"
-      ]
+      ],
+      "notes": "GSE32021: 559 sera on the antigen array (GPL14554); 553 of them were also run on the cytokine panel (GPL14556), which is not an antibody assay. total_sample_n was 1115 (sum of both)."
     },
     "provenance": {
       "seed_id": "xlsx-row-62",
@@ -3988,7 +3994,7 @@
         "n": null
       }
     ],
-    "total_sample_n": 62,
+    "total_sample_n": 37,
     "available_metadata": [
       "cell type",
       "disease status",
@@ -4000,15 +4006,18 @@
     "platforms": [
       {
         "platform_id": "illumina-genome-analyzer",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": 20
       },
       {
         "platform_id": "illumina-genome-analyzer-iix",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": 5
       },
       {
         "platform_id": "invitrogen-protoarray-v5-0",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": 37
       }
     ],
     "source_ids": {
@@ -4029,7 +4038,8 @@
       "data_content": [
         "raw",
         "normalized"
-      ]
+      ],
+      "notes": "GSE33029: 37 ProtoArray antibody profiles (GPL14689); the other 25 GSMs are Illumina sequencing, not antibody data. total_sample_n was 62."
     },
     "provenance": {
       "seed_id": "xlsx-row-63",
@@ -4461,11 +4471,13 @@
     "platforms": [
       {
         "platform_id": "huprot-human-proteome-microarray-v4-0",
-        "n_proteins_reported": 21065
+        "n_proteins_reported": 21065,
+        "n_samples": 16
       },
       {
         "platform_id": "bcbio-human-custom-proteome-microarray",
-        "n_proteins_reported": 182
+        "n_proteins_reported": 182,
+        "n_samples": 180
       }
     ],
     "source_ids": {
@@ -5596,11 +5608,13 @@
     "platforms": [
       {
         "platform_id": "invitrogen-protoarray-v5-0",
-        "n_proteins_reported": 9480
+        "n_proteins_reported": 9480,
+        "n_samples": 111
       },
       {
         "platform_id": "protoarray-custom-service",
-        "n_proteins_reported": 151
+        "n_proteins_reported": 151,
+        "n_samples": 633
       }
     ],
     "source_ids": {
@@ -6115,11 +6129,13 @@
     "platforms": [
       {
         "platform_id": "synovial-protein-array-0-5k-v1-0",
-        "n_proteins_reported": 556
+        "n_proteins_reported": 556,
+        "n_samples": 10
       },
       {
         "platform_id": "synovial-protein-array-0-5k-v2-0",
-        "n_proteins_reported": 545
+        "n_proteins_reported": 545,
+        "n_samples": 13
       }
     ],
     "source_ids": {
@@ -13458,11 +13474,13 @@
     "platforms": [
       {
         "platform_id": "utz-lab-whole-protein-autoantigen-array-v2-0",
-        "n_proteins_reported": 144
+        "n_proteins_reported": 144,
+        "n_samples": 40
       },
       {
         "platform_id": "human-epigenome-microarray-platform-v1-0",
-        "n_proteins_reported": 160
+        "n_proteins_reported": 160,
+        "n_samples": 78
       }
     ],
     "source_ids": {
@@ -16304,11 +16322,13 @@
     "platforms": [
       {
         "platform_id": "huprot-human-proteome-microarray-v1",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": null
       },
       {
         "platform_id": "huprot-human-proteome-microarray-v2",
-        "n_proteins_reported": null
+        "n_proteins_reported": null,
+        "n_samples": null
       }
     ],
     "source_ids": {
@@ -18263,11 +18283,13 @@
     "platforms": [
       {
         "platform_id": "huprot-human-proteome-microarray-v3-1",
-        "n_proteins_reported": 17200
+        "n_proteins_reported": 17200,
+        "n_samples": null
       },
       {
         "platform_id": "huprot-human-proteome-microarray-v4-0",
-        "n_proteins_reported": 17200
+        "n_proteins_reported": 17200,
+        "n_samples": null
       }
     ],
     "source_ids": {
@@ -18391,11 +18413,13 @@
     "platforms": [
       {
         "platform_id": "huprot-human-proteome-microarray-v4-0",
-        "n_proteins_reported": 21000
+        "n_proteins_reported": 21000,
+        "n_samples": 258
       },
       {
         "platform_id": "phip-seq",
-        "n_proteins_reported": 490834
+        "n_proteins_reported": 490834,
+        "n_samples": 258
       }
     ],
     "source_ids": {

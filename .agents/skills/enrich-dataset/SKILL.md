@@ -58,7 +58,13 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
    - `total_sample_n`: an integer, or `null` if unconfirmed. If the source reports it per-cohort
      instead of overall, sum only if that's an honest reconstruction, and
      note it.
-   - `platforms`: array of `{platform_id, n_proteins_reported}`.
+   - `total_sample_n` counts distinct antibody-profiled samples: a
+     specimen run on two platforms counts once, and sequencing/cytokine
+     samples deposited alongside do not count.
+   - `platforms`: array of `{platform_id, n_proteins_reported, n_samples}`.
+     When there is more than one platform, set `n_samples` per platform
+     (GEO: count GSMs per GPL; papers: discovery vs. validation cohort),
+     or `null` if the source does not say.
      `n_proteins_reported` is what THIS study reports (post-QC, subset
      analyzed, etc.) — it varies paper to paper even for the same named
      platform, so never look up "the" spec of a platform and reuse it.

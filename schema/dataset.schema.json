@@ -40,7 +40,10 @@
         "additionalProperties": false
       }
     },
-    "total_sample_n": { "type": ["integer", "null"] },
+    "total_sample_n": {
+      "type": ["integer", "null"],
+      "description": "Distinct antibody-profiled samples in this record. A specimen measured on several platforms counts once, and non-antibody assays (sequencing, cytokine panels) do not count. Per-platform counts live in platforms[].n_samples."
+    },
     "available_metadata": {
       "type": "array",
       "items": { "type": "string" },
@@ -62,7 +65,11 @@
             "type": "string",
             "description": "Reference to platforms.json platform_id."
           },
-          "n_proteins_reported": { "type": ["integer", "null"] }
+          "n_proteins_reported": { "type": ["integer", "null"] },
+          "n_samples": {
+            "type": ["integer", "null"],
+            "description": "Samples assayed on THIS platform (e.g. GEO GSMs for its GPL). Needed whenever a record lists more than one platform, because discovery and validation arrays usually profile different numbers of samples. Absent = not yet curated; null = source does not say."
+          }
         },
         "additionalProperties": false
       }
