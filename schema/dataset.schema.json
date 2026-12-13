@@ -25,7 +25,15 @@
     },
     "sample_tissue": {
       "type": "array",
-      "items": { "type": "string" }
+      "description": "Controlled vocabulary; UBERON ids in schema/README.md. 'Serum or plasma (unspecified)' only when the source does not say which.",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Serum", "Plasma", "Serum or plasma (unspecified)", "Cerebrospinal fluid", "Tear fluid", "Saliva",
+          "Umbilical cord blood", "Bronchoalveolar lavage fluid", "Peritoneal fluid", "Cell culture supernatant",
+          "Brain tissue", "Liver tissue"
+        ]
+      }
     },
     "conditions": {
       "type": "array",
@@ -34,11 +42,33 @@
         "type": "object",
         "required": ["name"],
         "properties": {
-          "name": { "type": "string" },
-          "n": { "type": ["integer", "null"] }
+          "name": { "type": "string", "description": "One group per entry, as labeled by the source." },
+          "n": { "type": ["integer", "null"] },
+          "role": {
+            "type": ["string", "null"],
+            "enum": ["case", "healthy_control", "disease_control", "experimental_control", "technical_control", null],
+            "description": "case = the condition(s) the study is about. disease_control = another disease used as comparator. experimental_control = vehicle, wild type, pre-immunization. technical_control = assay negative/positive control samples. null = mixed or unclear group."
+          },
+          "mondo_id": {
+            "type": ["string", "null"],
+            "pattern": "^MONDO:[0-9]{7}$",
+            "description": "MONDO disease id for human case/disease_control groups, set only on an exact label/synonym match (or a curator-verified mapping). null = no exact MONDO term (subgroups, phenotypes, non-diseases)."
+          }
         },
         "additionalProperties": false
       }
+    },
+    "study_design": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "case_control", "disease_control", "case_only", "healthy_cohort", "longitudinal", "intervention",
+          "continuous_outcome", "animal_model", "in_vitro", "methods_or_review"
+        ]
+      },
+      "description": "Design tags, several may apply. case_control: cases vs healthy controls. disease_control: includes another disease as comparator. case_only: cases with no control group. healthy_cohort: healthy individuals only. longitudinal: repeated samples from the same individuals, incl. pre/post pairs. intervention: treatment, immunization, vaccination, transplant or diet is the variable studied. continuous_outcome: autoantibodies analyzed against a continuous measure (disease activity, BMI). animal_model / in_vitro: non-human organism / culture supernatants. methods_or_review: no study cohort."
     },
     "total_sample_n": {
       "type": ["integer", "null"],
