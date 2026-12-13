@@ -38,11 +38,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200032016",
+      "geo_id": "GSE32016",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE32016"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32016",
     "related_atlas_ids": [
@@ -121,11 +119,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200069372",
+      "geo_id": "GSE69372",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE69372"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69372",
     "related_atlas_ids": [
@@ -205,11 +201,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200069371",
+      "geo_id": "GSE69371",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE69371"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69371",
     "related_atlas_ids": [
@@ -288,11 +282,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200069370",
+      "geo_id": "GSE69370",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE69370"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69370",
     "related_atlas_ids": [
@@ -357,11 +349,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200180737",
+      "geo_id": "GSE180737",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE180737"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180737",
     "related_atlas_ids": [
@@ -426,11 +416,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200180742",
+      "geo_id": "GSE180742",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE180742"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180742",
     "related_atlas_ids": [
@@ -494,11 +482,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200032019",
+      "geo_id": "GSE32019",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE32019"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32019",
     "related_atlas_ids": [
@@ -564,11 +550,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200114043",
+      "geo_id": "GSE114043",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE114043"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114043",
     "related_atlas_ids": [],
@@ -630,11 +614,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200180740",
+      "geo_id": "GSE180740",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE180740"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180740",
     "related_atlas_ids": [
@@ -699,11 +681,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200180741",
+      "geo_id": "GSE180741",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE180741"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180741",
     "related_atlas_ids": [
@@ -768,11 +748,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200180738",
+      "geo_id": "GSE180738",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE180738"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180738",
     "related_atlas_ids": [
@@ -846,11 +824,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200222764",
+      "geo_id": "GSE222764",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE222764"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222764",
     "related_atlas_ids": [
@@ -925,11 +901,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200222760",
+      "geo_id": "GSE222760",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE222760"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222760",
     "related_atlas_ids": [
@@ -993,11 +967,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200017926",
+      "geo_id": "GSE17926",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE17926"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17926",
     "related_atlas_ids": [],
@@ -1054,11 +1026,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200065234",
+      "geo_id": "GSE65234",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE65234"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65234",
     "related_atlas_ids": [
@@ -1120,11 +1090,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200180739",
+      "geo_id": "GSE180739",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE180739"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180739",
     "related_atlas_ids": [
@@ -1189,11 +1157,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200097905",
+      "geo_id": "GSE97905",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE97905"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97905",
     "related_atlas_ids": [],
@@ -1241,11 +1207,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200062599",
+      "geo_id": "GSE62599",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE62599"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62599",
     "related_atlas_ids": [],
@@ -1301,10 +1265,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200063503",
+      "geo_id": "GSE63503",
       "arrayexpress_id": null,
       "other_accessions": [
-        "GSE63503",
         "PMDE94"
       ]
     },
@@ -1373,11 +1336,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200048154",
+      "geo_id": "GSE48154",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE48154"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48154",
     "related_atlas_ids": [
@@ -1436,11 +1397,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200069662",
+      "geo_id": "GSE69662",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE69662"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69662",
     "related_atlas_ids": [],
@@ -1509,11 +1468,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200032543",
+      "geo_id": "GSE32543",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE32543"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32543",
     "related_atlas_ids": [
@@ -1576,11 +1533,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200058949",
+      "geo_id": "GSE58949",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE58949"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58949",
     "related_atlas_ids": [],
@@ -1641,11 +1596,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200023731",
+      "geo_id": "GSE23731",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE23731"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE23731",
     "related_atlas_ids": [],
@@ -1721,11 +1674,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200070618",
+      "geo_id": "GSE70618",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE70618"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70618",
     "related_atlas_ids": [],
@@ -1785,11 +1736,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200069680",
+      "geo_id": "GSE69680",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE69680"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69680",
     "related_atlas_ids": [],
@@ -1842,11 +1791,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200077949",
+      "geo_id": "GSE77949",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE77949"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77949",
     "related_atlas_ids": [],
@@ -1906,11 +1853,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200018023",
+      "geo_id": "GSE18023",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE18023"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE18023",
     "related_atlas_ids": [
@@ -1965,11 +1910,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200045515",
+      "geo_id": "GSE45515",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE45515"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45515",
     "related_atlas_ids": [],
@@ -2036,11 +1979,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200067068",
+      "geo_id": "GSE67068",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE67068"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67068",
     "related_atlas_ids": [],
@@ -2102,11 +2043,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200079516",
+      "geo_id": "GSE79516",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE79516"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79516",
     "related_atlas_ids": [
@@ -2165,11 +2104,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200088784",
+      "geo_id": "GSE88784",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE88784"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE88784",
     "related_atlas_ids": [
@@ -2229,11 +2166,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200068114",
+      "geo_id": "GSE68114",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE68114"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68114",
     "related_atlas_ids": [
@@ -2294,11 +2229,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200068116",
+      "geo_id": "GSE68116",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE68116"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68116",
     "related_atlas_ids": [
@@ -2359,11 +2292,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200068115",
+      "geo_id": "GSE68115",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE68115"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68115",
     "related_atlas_ids": [
@@ -2424,11 +2355,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200068118",
+      "geo_id": "GSE68118",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE68118"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68118",
     "related_atlas_ids": [
@@ -2489,11 +2418,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200068117",
+      "geo_id": "GSE68117",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE68117"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68117",
     "related_atlas_ids": [
@@ -2550,11 +2477,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200065276",
+      "geo_id": "GSE65276",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE65276"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65276",
     "related_atlas_ids": [
@@ -2609,11 +2534,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200065277",
+      "geo_id": "GSE65277",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE65277"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65277",
     "related_atlas_ids": [
@@ -2668,11 +2591,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200065278",
+      "geo_id": "GSE65278",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE65278"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65278",
     "related_atlas_ids": [
@@ -2729,11 +2650,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200078192",
+      "geo_id": "GSE78192",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE78192"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78192",
     "related_atlas_ids": [],
@@ -2803,11 +2722,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200039087",
+      "geo_id": "GSE39087",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE39087"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39087",
     "related_atlas_ids": [],
@@ -2882,11 +2799,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200074763",
+      "geo_id": "GSE74763",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE74763"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74763",
     "related_atlas_ids": [],
@@ -2958,11 +2873,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200029654",
+      "geo_id": "GSE29654",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE29654"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29654",
     "related_atlas_ids": [],
@@ -3029,11 +2942,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200029676",
+      "geo_id": "GSE29676",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE29676"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29676",
     "related_atlas_ids": [],
@@ -3093,11 +3004,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200062283",
+      "geo_id": "GSE62283",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE62283"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62283",
     "related_atlas_ids": [],
@@ -3155,11 +3064,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200032691",
+      "geo_id": "GSE32691",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE32691"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32691",
     "related_atlas_ids": [
@@ -3222,11 +3129,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200048153",
+      "geo_id": "GSE48153",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE48153"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48153",
     "related_atlas_ids": [
@@ -3283,11 +3188,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200059687",
+      "geo_id": "GSE59687",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE59687"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59687",
     "related_atlas_ids": [],
@@ -3353,11 +3256,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200095718",
+      "geo_id": "GSE95718",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE95718"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95718",
     "related_atlas_ids": [],
@@ -3417,11 +3318,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200137422",
+      "geo_id": "GSE137422",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE137422"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137422",
     "related_atlas_ids": [],
@@ -3481,11 +3380,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200152029",
+      "geo_id": "GSE152029",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE152029"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152029",
     "related_atlas_ids": [],
@@ -3547,11 +3444,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200079517",
+      "geo_id": "GSE79517",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE79517"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79517",
     "related_atlas_ids": [
@@ -3612,11 +3507,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200079498",
+      "geo_id": "GSE79498",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE79498"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79498",
     "related_atlas_ids": [
@@ -3676,11 +3569,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200068119",
+      "geo_id": "GSE68119",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE68119"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68119",
     "related_atlas_ids": [
@@ -3746,11 +3637,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200083507",
+      "geo_id": "GSE83507",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE83507"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83507",
     "related_atlas_ids": [],
@@ -3809,11 +3698,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200133096",
+      "geo_id": "GSE133096",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE133096"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133096",
     "related_atlas_ids": [],
@@ -3870,11 +3757,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200023609",
+      "geo_id": "GSE23609",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE23609"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE23609",
     "related_atlas_ids": [],
@@ -3929,11 +3814,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200128077",
+      "geo_id": "GSE128077",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE128077"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128077",
     "related_atlas_ids": [],
@@ -3990,11 +3873,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200034070",
+      "geo_id": "GSE34070",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE34070"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE34070",
     "related_atlas_ids": [],
@@ -4059,11 +3940,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200032021",
+      "geo_id": "GSE32021",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE32021"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32021",
     "related_atlas_ids": [
@@ -4133,11 +4012,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200033029",
+      "geo_id": "GSE33029",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE33029"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33029",
     "related_atlas_ids": [
@@ -4196,11 +4073,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200088785",
+      "geo_id": "GSE88785",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE88785"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE88785",
     "related_atlas_ids": [
@@ -4264,11 +4139,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200180743",
+      "geo_id": "GSE180743",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE180743"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE180743",
     "related_atlas_ids": [
@@ -4327,11 +4200,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200222765",
+      "geo_id": "GSE222765",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE222765"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222765",
     "related_atlas_ids": [
@@ -4399,11 +4270,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200034555",
+      "geo_id": "GSE34555",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE34555"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE34555",
     "related_atlas_ids": [],
@@ -4456,11 +4325,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200057099",
+      "geo_id": "GSE57099",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE57099"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57099",
     "related_atlas_ids": [],
@@ -4523,11 +4390,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200223434",
+      "geo_id": "GSE223434",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE223434"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223434",
     "related_atlas_ids": [],
@@ -4604,11 +4469,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200168198",
+      "geo_id": "GSE168198",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE168198"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168198",
     "related_atlas_ids": [],
@@ -4673,11 +4536,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200212467",
+      "geo_id": "GSE212467",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE212467"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212467",
     "related_atlas_ids": [],
@@ -4741,11 +4602,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200286504",
+      "geo_id": "GSE286504",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE286504"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE286504",
     "related_atlas_ids": [
@@ -4805,11 +4664,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200065290",
+      "geo_id": "GSE65290",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE65290"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65290",
     "related_atlas_ids": [
@@ -4880,11 +4737,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200163395",
+      "geo_id": "GSE163395",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE163395"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163395",
     "related_atlas_ids": [],
@@ -4947,11 +4802,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200286503",
+      "geo_id": "GSE286503",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE286503"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE286503",
     "related_atlas_ids": [
@@ -5009,11 +4862,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200236355",
+      "geo_id": "GSE236255",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE236255"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236255",
     "related_atlas_ids": [
@@ -5079,11 +4930,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200286502",
+      "geo_id": "GSE286502",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE286502"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE286502",
     "related_atlas_ids": [
@@ -5150,11 +4999,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200292271",
+      "geo_id": "GSE292271",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE292271"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292271",
     "related_atlas_ids": [],
@@ -5217,11 +5064,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200290532",
+      "geo_id": "GSE290532",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE290532"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290532",
     "related_atlas_ids": [
@@ -5284,11 +5129,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200290527",
+      "geo_id": "GSE290527",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE290527"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290527",
     "related_atlas_ids": [
@@ -5355,11 +5198,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200290521",
+      "geo_id": "GSE290521",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE290521"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290521",
     "related_atlas_ids": [
@@ -5426,11 +5267,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200290549",
+      "geo_id": "GSE290549",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE290549"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290549",
     "related_atlas_ids": [
@@ -5498,11 +5337,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200260478",
+      "geo_id": "GSE260478",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE260478"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE260478",
     "related_atlas_ids": [
@@ -5566,11 +5403,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200260475",
+      "geo_id": "GSE260475",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE260475"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE260475",
     "related_atlas_ids": [
@@ -5641,11 +5476,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200236254",
+      "geo_id": "GSE236254",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE236254"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236254",
     "related_atlas_ids": [
@@ -5702,11 +5535,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200290594",
+      "geo_id": "GSE290594",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE290594"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290594",
     "related_atlas_ids": [
@@ -5773,11 +5604,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200048155",
+      "geo_id": "GSE48155",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE48155"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE048155",
     "related_atlas_ids": [
@@ -5828,11 +5657,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200231808",
+      "geo_id": "GSE231808",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE231808"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231808",
     "related_atlas_ids": [
@@ -5882,11 +5709,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200231798",
+      "geo_id": "GSE231798",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE231798"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231798",
     "related_atlas_ids": [
@@ -5934,11 +5759,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200231801",
+      "geo_id": "GSE231801",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE231801"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231801",
     "related_atlas_ids": [
@@ -5986,11 +5809,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200231807",
+      "geo_id": "GSE231807",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE231807"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231807",
     "related_atlas_ids": [
@@ -6051,11 +5872,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200148797",
+      "geo_id": "GSE148797",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE148797"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148797",
     "related_atlas_ids": [],
@@ -6113,11 +5932,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200018024",
+      "geo_id": "GSE18024",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE18024"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE18024",
     "related_atlas_ids": [
@@ -6177,11 +5994,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200018025",
+      "geo_id": "GSE18025",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE18025"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE18025",
     "related_atlas_ids": [
@@ -6240,11 +6055,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "20057388",
+      "geo_id": "GSE57388",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE57388"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57388",
     "related_atlas_ids": [],
@@ -6310,11 +6123,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200018073",
+      "geo_id": "GSE18073",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE18073"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE18073",
     "related_atlas_ids": [
@@ -6371,11 +6182,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200329268",
+      "geo_id": "GSE329268",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE329268"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE329268",
     "related_atlas_ids": [],
@@ -6435,11 +6244,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200296597",
+      "geo_id": "GSE296597",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE296597"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296597",
     "related_atlas_ids": [],
@@ -6493,10 +6300,8 @@
     ],
     "source_ids": {
       "geo_id": null,
-      "arrayexpress_id": null,
-      "other_accessions": [
-        "E-MTAB-8097"
-      ]
+      "arrayexpress_id": "E-MTAB-8097",
+      "other_accessions": []
     },
     "dataset_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-8097",
     "related_atlas_ids": [],
@@ -6559,10 +6364,8 @@
     ],
     "source_ids": {
       "geo_id": null,
-      "arrayexpress_id": null,
-      "other_accessions": [
-        "E-MTAB-5369"
-      ]
+      "arrayexpress_id": "E-MTAB-5369",
+      "other_accessions": []
     },
     "dataset_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-5369",
     "related_atlas_ids": [],
@@ -6691,7 +6494,7 @@
       }
     ],
     "source_ids": {
-      "geo_id": "PMDE225",
+      "geo_id": null,
       "arrayexpress_id": null,
       "other_accessions": [
         "PMDE225"
@@ -6756,11 +6559,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200050866",
+      "geo_id": "GSE50866",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE50866"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE50866",
     "related_atlas_ids": [],
@@ -6814,7 +6615,7 @@
       }
     ],
     "source_ids": {
-      "geo_id": "PMDE239",
+      "geo_id": null,
       "arrayexpress_id": null,
       "other_accessions": [
         "PMDE239"
@@ -7066,9 +6867,11 @@
       }
     ],
     "source_ids": {
-      "geo_id": "PMDE340",
+      "geo_id": null,
       "arrayexpress_id": null,
-      "other_accessions": []
+      "other_accessions": [
+        "PMDE340"
+      ]
     },
     "dataset_link": "https://linkinghub.elsevier.com/retrieve/pii/S0003-4967(24)18816-4",
     "related_atlas_ids": [],
@@ -7680,11 +7483,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200051101",
+      "geo_id": "GSE51101",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE51101"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51101",
     "related_atlas_ids": [
@@ -7740,11 +7541,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200051102",
+      "geo_id": "GSE51102",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE51102"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51102",
     "related_atlas_ids": [
@@ -7804,11 +7603,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200051100",
+      "geo_id": "GSE51100",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE51100"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51100",
     "related_atlas_ids": [
@@ -9348,10 +9145,8 @@
     ],
     "source_ids": {
       "geo_id": null,
-      "arrayexpress_id": null,
-      "other_accessions": [
-        "E-MTAB-12081"
-      ]
+      "arrayexpress_id": "E-MTAB-12081",
+      "other_accessions": []
     },
     "dataset_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12081",
     "related_atlas_ids": [],
@@ -10694,10 +10489,8 @@
     ],
     "source_ids": {
       "geo_id": null,
-      "arrayexpress_id": null,
-      "other_accessions": [
-        "E-MTAB-11947"
-      ]
+      "arrayexpress_id": "E-MTAB-11947",
+      "other_accessions": []
     },
     "dataset_link": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11947",
     "related_atlas_ids": [],
@@ -12292,11 +12085,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200032542",
+      "geo_id": "GSE32542",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE32542"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32542",
     "related_atlas_ids": [
@@ -13675,11 +13466,9 @@
       }
     ],
     "source_ids": {
-      "geo_id": "200032544",
+      "geo_id": "GSE32544",
       "arrayexpress_id": null,
-      "other_accessions": [
-        "GSE32544"
-      ]
+      "other_accessions": []
     },
     "dataset_link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32544",
     "related_atlas_ids": [
@@ -19556,8 +19345,10 @@
     ],
     "source_ids": {
       "geo_id": null,
-      "arrayexpress_id": "S-EPMC10098150",
-      "other_accessions": []
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "S-EPMC10098150"
+      ]
     },
     "dataset_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1156350/full",
     "related_atlas_ids": [],
@@ -19686,8 +19477,10 @@
     ],
     "source_ids": {
       "geo_id": null,
-      "arrayexpress_id": "S-EPMC12936893",
-      "other_accessions": []
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "S-EPMC12936893"
+      ]
     },
     "dataset_link": "https://doi.org/10.1002/art.43315",
     "related_atlas_ids": [],
@@ -19743,8 +19536,10 @@
     ],
     "source_ids": {
       "geo_id": null,
-      "arrayexpress_id": "S-EPMC10908023",
-      "other_accessions": []
+      "arrayexpress_id": null,
+      "other_accessions": [
+        "S-EPMC10908023"
+      ]
     },
     "dataset_link": "https://link.springer.com/article/10.1186/s12885-024-12019-w",
     "related_atlas_ids": [],

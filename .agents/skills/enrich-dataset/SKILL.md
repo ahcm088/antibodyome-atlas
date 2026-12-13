@@ -66,7 +66,10 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
      the platform name (use `scripts/atlas_common.make_platform_id`)
      before treating it as new.
    - `source_ids`: `geo_id` / `arrayexpress_id` / `other_accessions` as
-     applicable.
+     applicable. `geo_id` is the GSE accession (never the numeric GEO UID
+     `200xxxxxx`); `arrayexpress_id` is `E-XXXX-N`. Everything else
+     (PMDE, BioStudies `S-EPMC...`, PXD, Dryad DOIs) goes in
+     `other_accessions`, which must not repeat the two primary ids.
    - `dataset_link`: prefer the actual data/dataset landing page; fall back
      to the publisher link, then the PubMed link, only if no dataset page
      exists (this matches `record_type: PAPER` entries with no independent
