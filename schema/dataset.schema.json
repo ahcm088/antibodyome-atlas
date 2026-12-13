@@ -49,6 +49,10 @@
             "enum": ["case", "healthy_control", "disease_control", "experimental_control", "technical_control", null],
             "description": "case = the condition(s) the study is about. disease_control = another disease used as comparator. experimental_control = vehicle, wild type, pre-immunization. technical_control = assay negative/positive control samples. null = mixed or unclear group."
           },
+          "source_collection": {
+            "type": ["string", "null"],
+            "description": "Named cohort, biobank, repository or trial (NCT id) the group's samples were drawn from, as the source names it. Set only when the source states it; null = not stated, not 'no collection'. Groups sharing a collection across records are candidates for donor overlap."
+          },
           "mondo_id": {
             "type": ["string", "null"],
             "pattern": "^MONDO:[0-9]{7}$",
@@ -135,6 +139,29 @@
       "type": "array",
       "items": { "type": "string", "pattern": "^AAB-[0-9]{6}$" },
       "description": "Other atlas records this one relates to (e.g. sibling sub-series of a superseries). Points to atlas_id, not raw external accessions."
+    },
+    "relations": {
+      "type": "array",
+      "description": "Typed links to other atlas records, always reciprocal. Absence of a relation means 'not detected', never 'independent': detection only covers GEO deposits (scripts/detect_overlap.py) and curator findings.",
+      "items": {
+        "type": "object",
+        "required": ["atlas_id", "type", "evidence", "basis"],
+        "properties": {
+          "atlas_id": { "type": "string", "pattern": "^AAB-[0-9]{6}$" },
+          "type": {
+            "type": "string",
+            "enum": ["superseries_of", "subseries_of", "same_measurements", "shared_samples"],
+            "description": "same_measurements = the same array data deposited in both (shared GSMs or byte-identical raw files). shared_samples = the same specimens or donors measured again."
+          },
+          "evidence": {
+            "type": "string",
+            "enum": ["confirmed", "probable"],
+            "description": "confirmed = shared GSM accessions or identical raw files. probable = shared internal sample labels only."
+          },
+          "basis": { "type": "string", "description": "What the relation rests on, specific enough to re-check." }
+        },
+        "additionalProperties": false
+      }
     },
     "country": {
       "type": "array",

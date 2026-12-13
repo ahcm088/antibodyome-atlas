@@ -478,6 +478,9 @@
             "<dt>Conditions</dt><dd><div class=\"chip-row\">" + (conditions || "&mdash;") + "</div></dd>" +
             "<dt>Tissue</dt><dd>" + esc((d.sample_tissue || []).join(", ") || "—") + "</dd>" +
             "<dt>Design</dt><dd>" + esc((d.study_design || []).join(", ").replace(/_/g, " ") || "—") + "</dd>" +
+            "<dt>Overlaps with</dt><dd>" + esc((d.relations || []).map(function (r) {
+              return r.atlas_id + " (" + r.type.replace(/_/g, " ") + ", " + r.evidence + ")";
+            }).join("; ") || "—") + "</dd>" +
             "<dt>Ig type</dt><dd>" + esc((d.ig_type || []).join(", ") || "—") + "</dd>" +
             "<dt>Platform</dt><dd>" + esc(platformNames || "—") + "</dd>" +
             "<dt>Country</dt><dd>" + esc((d.country || []).join(", ") || "—") + "</dd>" +
