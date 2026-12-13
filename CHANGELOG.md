@@ -14,6 +14,7 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
 ## [Unreleased]
 
 ### Added
+- Site: cohort finder (`docs/cohorts.html`). It finds the records profiling a disease and its MONDO subtypes, and counts only an overlap-free combination of them. Subseries of one GEO superseries count as a probable overlap. It estimates the detectable effect of the pooled cohort. Everything is computed in the browser; `docs/data/mondo_terms.json` is the frozen MONDO hierarchy, checked in CI.
 - 50 records (AAB-000260 to AAB-000309), 48 publications, 5 platforms (PR #1).
 - CI validates `metadata/` against `schema/` on every pull request and push to `main`.
 - `relations`: typed, reciprocal links between records with their evidence.

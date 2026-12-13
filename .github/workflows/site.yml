@@ -1,0 +1,40 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "metadata/**"
+      - "tests/site/**"
+      - "scripts/build_site_data.py"
+      - ".github/workflows/site.yml"
+  pull_request:
+    paths:
+      - "docs/**"
+      - "metadata/**"
+      - "tests/site/**"
+      - "scripts/build_site_data.py"
+  workflow_dispatch: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Unit tests for the in-browser calculations
+        run: node --test "tests/site/*.test.mjs"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Frozen MONDO hierarchy covers every mondo_id
+        run: python scripts/build_site_data.py --check
