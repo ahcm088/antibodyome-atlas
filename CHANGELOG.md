@@ -21,7 +21,22 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
   `null` where the source does not give the split. Example: AAB-000069 (lung
   cancer, n=196) has 16 samples on HuProt v4 and 180 on a custom array.
 
+- `conditions[].role` (case / healthy, disease, experimental or technical
+  control) on every group; `conditions[].mondo_id` on 303 human disease
+  groups (exact MONDO label/synonym matches plus 14 verified mappings).
+- `study_design` tags on every record (case_control 219, case_only 66,
+  disease_control 61, animal_model 43, intervention 26, longitudinal 22,
+  healthy_cohort 6, continuous_outcome 5, methods_or_review 5, in_vitro 3).
+  Longitudinal/intervention/continuous tags come from keyword candidates
+  reviewed against titles, pending curator review.
+
 ### Changed
+- `sample_tissue` is a controlled vocabulary (12 terms, UBERON ids in
+  `schema/README.md`). The legacy `Plasma/Serum` bucket (252 records) is split
+  by each record's own text: 164 Serum, 30 Plasma, 13 both, 45
+  `Serum or plasma (unspecified)`.
+- 10 condition entries that listed several groups in one name are split into
+  one entry per group (counts `null` where the source gives no breakdown).
 - `source_ids.geo_id` is now always a GSE accession (`^GSE[0-9]+$`) and
   `source_ids.arrayexpress_id` an ArrayExpress accession (`^E-[A-Z]{4}-[0-9]+$`).
   102 records previously held the numeric GEO UID (`200xxxxxx`); non-GEO /
@@ -39,3 +54,6 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
 - AAB-000185: `total_sample_n` 24 → null (128 further validation sera; overlap unknown).
 - AAB-000253: 48 pre-COVID-19 donors run on the SARS-CoV-2 library added;
   `total_sample_n` 244 → 292.
+- Typos in condition labels (`helthy control`, `lung cacner`, `tripe-negative`,
+  `myastenia`, `eritematosus`, `pharingitis`, `sjörgen`, ...) and organism
+  `Rattus novergicus` → `Rattus norvegicus`.
