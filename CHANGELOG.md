@@ -79,6 +79,8 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
   which no longer repeats the primary ids.
 
 ### Fixed
+- AAB-000002 (SLE superseries GSE69372): `total_sample_n` 1700 → 425. Its 1700 GSMs are 425 patients measured four times (IgG, IgM, C3, C4). The group sizes, previously null, are filled from the subseries, and the sample type changes from `Serum or plasma (unspecified)` to `Serum`, as stated by both subseries.
+- AAB-000003 ↔ AAB-000004: new `shared_samples` relation (confirmed). The IgM and IgG subseries are the same 425 patients. `detect_overlap.py` now compares sibling subseries with the analyte removed from sample titles; across all 111 GEO series, this pair is the only one it finds.
 - AAB-000075: `geo_id` pointed to a nonexistent series; now GSE236255.
 - AAB-000286: preimmune group `n` 3 → 2 (GEO lists two preimmune samples).
 - `total_sample_n` no longer counts a specimen once per platform or counts

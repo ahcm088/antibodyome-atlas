@@ -11,6 +11,10 @@ Three signals, strongest first:
 Signal 3 alone is only `probable`: generic labels ("prototype histone",
 "subject hc 1") also collide across unrelated series, so every proposal
 must be reviewed before it is applied.
+Sibling subseries of one superseries are compared differently: there even
+generic titles identify a subject, once the analyte is removed
+("Patient#1-IgG" / "Patient#1-IgM"). A one-to-one match of every title is
+`confirmed` shared_samples; a partial match is `probable`.
 
 Usage:
   python scripts/detect_overlap.py detect [--report data/overlap_report.json]
@@ -106,6 +110,15 @@ def labels(sample):
     return {v for v in out if len(v) >= 4 and not GENERIC_LABEL.match(v)}
 
 
+# Analyte tokens that distinguish sibling subseries measuring the same
+# specimens ("Patient#1-IgG" / "Patient#1-IgM" / "Patient#1-C3").
+ANALYTE = re.compile(r"(?i)(^|[\s_#-])(igg\d?|igm|iga\d?|ige|igd|c1q|c3|c4)(?=$|[\s_#-])")
+
+
+def subject_label(sample):
+    return ANALYTE.sub(r"\1", (sample["title"] or "").lower()).strip(" _#-")
+
+
 def detect(report_path):
     datasets = json.loads((ROOT / "metadata" / "datasets.json").read_text(encoding="utf-8"))
     atlas_of = collections.defaultdict(list)
@@ -115,6 +128,12 @@ def detect(report_path):
     existing = {(d["atlas_id"], r["atlas_id"]) for d in datasets for r in d.get("relations") or []}
     series = {gse: fetch_series(gse) for gse in sorted(atlas_of)}
     gsms = {gse: {s["gsm"]: s for s in ss} for gse, ss in series.items()}
+
+    # Superseries in the atlas, by subseries.
+    parents = collections.defaultdict(set)
+    for a, b in itertools.permutations(sorted(series), 2):
+        if set(gsms[b]) and set(gsms[a]) > set(gsms[b]):
+            parents[b].add(a)
 
     proposals = []
 
@@ -135,6 +154,20 @@ def detect(report_path):
             else:
                 propose(a, b, "same_measurements", "confirmed", f"GEO: {len(shared)} GSMs deposited in both {a} and {b}")
             continue
+
+        # Sibling subseries: within one submission, even generic numbered
+        # titles identify a subject, so compare them with the analyte removed.
+        common_parent = sorted(parents[a] & parents[b])
+        if common_parent:
+            la = collections.Counter(subject_label(s) for s in gsms[a].values())
+            lb = collections.Counter(subject_label(s) for s in gsms[b].values())
+            shared = sorted((set(la) & set(lb)) - {""})
+            if len(shared) >= MIN_SHARED_LABELS:
+                one_to_one = set(la) == set(lb) and max(la.values()) == 1 and max(lb.values()) == 1
+                propose(a, b, "shared_samples", "confirmed" if one_to_one else "probable",
+                        f"both subseries of {common_parent[0]}; {len(shared)} of {sum(la.values())}/{sum(lb.values())} "
+                        f"sample titles match once the analyte (IgG, IgM, C3...) is removed (e.g. {', '.join(shared[:3])})")
+                continue
 
         by_label_a = collections.defaultdict(list)
         for s in gsms[a].values():
