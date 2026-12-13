@@ -131,7 +131,12 @@ Filters cover sample type, platform, data access, required variables and minimum
 
 All calculations run in the browser: `docs/js/catalog.js`, `docs/js/cohorts.js` and `docs/js/power.js`, tested in `tests/site/`. The page reads the JSON from `raw.githubusercontent.com`. Its only build-time input is `docs/data/mondo_terms.json`, the MONDO ancestors frozen by `scripts/build_site_data.py` so visitors never depend on an external API. Libraries are vendored in `docs/vendor/`, so there is no npm and no build step.
 
-It's served by GitHub Pages once enabled: **Settings → Pages → Source → Deploy from a branch → `main` / `docs`**. After that it's live at `https://ahcm088.github.io/antibodyome-atlas/` and rebuilds itself on every visit — there's nothing to redeploy when the data changes.
+Every record also has a **static page**, `records/AAB-000043.html`:
+- It is readable without JavaScript and is a permanent link you can cite.
+- DATASET records carry schema.org `Dataset` JSON-LD, so search engines such as Google Dataset Search can index them.
+- `records/` lists every record, and `sitemap.xml` lists every page.
+
+The site is live at `https://ahcm088.github.io/antibodyome-atlas/`. On every push to `main`, [`pages.yml`](.github/workflows/pages.yml) runs `scripts/build_site.py`, which builds it from `docs/`, a snapshot of `metadata/` from the same commit, and the record pages. It then deploys the result, so the site and its data always match. This needs **Settings → Pages → Source → GitHub Actions**. To preview the deployed version locally, run `python scripts/build_site.py --out _site && python -m http.server -d _site`.
 
 ## Data model
 

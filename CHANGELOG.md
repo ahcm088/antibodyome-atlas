@@ -14,6 +14,7 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
 ## [Unreleased]
 
 ### Added
+- Site: a static page per record (`records/AAB-xxxxxx.html`) with schema.org Dataset JSON-LD for DATASET records, a crawlable record list and `sitemap.xml`. These are built by `scripts/build_site.py` and deployed by the `pages.yml` workflow with a snapshot of `metadata/` from the same commit.
 - Site: the catalog is rebuilt as a faceted search, with:
   - a MONDO disease filter;
   - live-counted filters for the curated fields (design, sample type, platform, variables, overlap, curation);
