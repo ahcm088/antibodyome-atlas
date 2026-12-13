@@ -11,19 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css">
 <style>
-  .intro { padding: 30px 0 22px; border-bottom: 1px solid var(--border); }
-  .intro h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 6px; }
-  .intro p { margin: 0 0 18px; color: var(--ink-secondary); max-width: 70ch; font-size: 0.9rem; }
-
-  /* disease picker */
-  .picker { position: relative; max-width: 640px; }
-  .picker input { width: 100%; padding: 10px 12px; font-size: 1rem; }
-  .suggest { position: absolute; z-index: 25; left: 0; right: 0; top: calc(100% + 2px); background: var(--surface); border: 1px solid var(--border-strong); max-height: 360px; overflow-y: auto; margin: 0; padding: 0; list-style: none; }
-  .suggest li { padding: 8px 12px; cursor: pointer; display: flex; gap: 10px; align-items: baseline; }
-  .suggest li[aria-selected="true"], .suggest li:hover { background: var(--accent-soft); }
-  .suggest .s-label { flex: 1; }
-  .suggest .s-via { color: var(--ink-muted); font-size: 0.76rem; }
-  .suggest .s-n { font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-muted); white-space: nowrap; }
+  .picker { max-width: 640px; }
+  .picker input { padding: 10px 12px; font-size: 1rem; }
   .chosen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
   .chosen .name { font-size: 1.1rem; font-weight: 700; }
   .chosen .meta { color: var(--ink-muted); font-size: 0.8rem; }
@@ -31,30 +20,14 @@
   .quick button { background: none; border: 1px solid var(--border-strong); padding: 3px 9px; font-size: 0.76rem; cursor: pointer; color: var(--ink-secondary); }
   .quick button:hover { border-color: var(--accent); color: var(--accent); }
 
-  /* layout */
-  .layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; padding-top: 22px; }
-  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
-  .filters { align-self: start; position: sticky; top: 72px; max-height: calc(100vh - 86px); overflow-y: auto; padding-right: 4px; }
-  @media (max-width: 860px) { .filters { position: static; max-height: none; order: 2; } }
-  .filters fieldset { border: none; border-bottom: 1px solid var(--border); margin: 0; padding: 0 0 14px; }
-  .filters fieldset + fieldset { padding-top: 14px; }
-  .filters legend { padding: 0; margin-bottom: 8px; }
-  .opt { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--ink-secondary); padding: 2px 0; cursor: pointer; }
-  .opt .n { margin-left: auto; font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-muted); }
-  .opt-help { font-size: 0.74rem; color: var(--ink-muted); margin: 4px 0 0 21px; }
+  /* on narrow screens, results first and filters after */
+  @media (max-width: 860px) { .filters { order: 2; } }
   .filters select { width: 100%; margin-top: 4px; }
   .min-row { display: flex; gap: 10px; }
   .min-row label { flex: 1; font-size: 0.78rem; color: var(--ink-secondary); }
   .min-row input { width: 100%; margin-top: 3px; }
 
   /* summary */
-  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); }
-  @media (max-width: 640px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
-  .tile { padding: 14px 16px; border-right: 1px solid var(--border); }
-  .tile:last-child { border-right: none; }
-  @media (max-width: 640px) { .tile:nth-child(2) { border-right: none; } .tile:nth-child(-n+2) { border-bottom: 1px solid var(--border); } }
-  .tile .n { font-family: var(--font-mono); font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; display: block; }
-  .tile .l { margin-top: 2px; display: block; }
   .note { font-size: 0.82rem; color: var(--ink-secondary); margin: 10px 0 0; }
   .note.bad { color: var(--critical); font-weight: 600; }
 
@@ -72,8 +45,7 @@
   .power-out p { margin: 4px 0 0; font-size: 0.8rem; color: var(--ink-secondary); }
 
   /* results */
-  .results-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 26px 0 10px; }
-  .results-head h2 { font-size: 0.95rem; margin: 0 auto 0 0; }
+  .results-head { margin-top: 26px; }
   .block { border: 1px solid var(--border); margin-bottom: 10px; }
   .block.multi { border-color: var(--border-strong); }
   .block-head { padding: 7px 12px; border-bottom: 1px solid var(--border); background: var(--row-hover); font-size: 0.76rem; color: var(--ink-secondary); }
@@ -82,7 +54,8 @@
   .rec.off { opacity: 0.62; }
   .rec input { margin-top: 4px; align-self: start; }
   .rec .top { display: flex; gap: 10px; align-items: baseline; }
-  .rec .id { font-family: var(--font-mono); font-size: 0.76rem; color: var(--ink-muted); flex: none; }
+  .rec .id { font-family: var(--font-mono); font-size: 0.76rem; color: var(--ink-muted); flex: none; text-decoration: none; }
+  .rec .id:hover { color: var(--accent); text-decoration: underline; }
   .rec .title { font-weight: 600; text-decoration: none; flex: 1; min-width: 0; }
   .rec .title:hover { color: var(--accent); text-decoration: underline; }
   .rec .counts { font-family: var(--font-mono); font-size: 0.8rem; white-space: nowrap; flex: none; }
@@ -96,14 +69,6 @@
   .rec .why { margin-top: 6px; font-size: 0.78rem; color: var(--ink-secondary); }
   .warn { font-size: 0.72rem; padding: 2px 7px; border: 1px solid var(--warning); color: var(--warning); }
   .chip.role { border-style: dashed; }
-
-  .code { position: relative; margin-top: 10px; }
-  .code pre { margin: 0; padding: 12px 14px; border: 1px solid var(--border); background: var(--row-hover); overflow-x: auto; font-family: var(--font-mono); font-size: 0.76rem; line-height: 1.55; }
-  .code .btn { position: absolute; top: 8px; right: 8px; }
-
-  .empty { padding: 50px 0; text-align: center; color: var(--ink-muted); }
-  .empty .big { font-weight: 700; font-size: 1.05rem; color: var(--ink); margin-bottom: 4px; }
-  .loading { padding: 60px 0; text-align: center; color: var(--ink-muted); font-family: var(--font-mono); font-size: 0.8rem; }
 </style>
 </head>
 <body>

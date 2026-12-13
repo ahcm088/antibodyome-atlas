@@ -129,7 +129,55 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); margi
 .dot.critical { background: var(--critical); }
 .dot.muted { background: var(--ink-muted); }
 
+/* disease picker */
+.picker { position: relative; }
+.picker input { width: 100%; }
+.suggest { position: absolute; z-index: 25; left: 0; right: 0; min-width: 260px; top: calc(100% + 2px); background: var(--surface); border: 1px solid var(--border-strong); max-height: 360px; overflow-y: auto; margin: 0; padding: 0; list-style: none; }
+.suggest li { padding: 8px 12px; cursor: pointer; display: flex; gap: 10px; align-items: baseline; }
+.suggest li[aria-selected="true"], .suggest li:hover { background: var(--accent-soft); }
+.suggest .s-label { flex: 1; }
+.suggest .s-via { color: var(--ink-muted); font-size: 0.76rem; }
+.suggest .s-n { font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-muted); white-space: nowrap; }
+
+/* code block with copy button */
+.code { position: relative; margin-top: 10px; }
+.code pre { margin: 0; padding: 12px 14px; border: 1px solid var(--border); background: var(--row-hover); overflow-x: auto; font-family: var(--font-mono); font-size: 0.76rem; line-height: 1.55; }
+.code .btn { position: absolute; top: 8px; right: 8px; }
+
 .label-caps { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); font-weight: 700; }
+
+/* page intro */
+.intro { padding: 30px 0 22px; border-bottom: 1px solid var(--border); }
+.intro h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 6px; }
+.intro p { margin: 0 0 18px; color: var(--ink-secondary); max-width: 70ch; font-size: 0.9rem; }
+
+/* filters sidebar + results */
+.layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; padding-top: 22px; }
+@media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); } }
+.filters { align-self: start; position: sticky; top: 72px; max-height: calc(100vh - 86px); overflow-y: auto; padding-right: 4px; }
+@media (max-width: 860px) { .filters { position: static; max-height: none; } }
+.filters fieldset { border: none; border-bottom: 1px solid var(--border); margin: 0; padding: 0 0 14px; min-width: 0; }
+.filters fieldset + fieldset { padding-top: 14px; }
+.filters legend { padding: 0; margin-bottom: 8px; }
+.opt { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--ink-secondary); padding: 2px 0; cursor: pointer; }
+.opt .n { margin-left: auto; font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-muted); }
+.opt-help { font-size: 0.74rem; color: var(--ink-muted); margin: 4px 0 0 21px; }
+.link-btn { background: none; border: none; padding: 4px 0 0; color: var(--accent); font-size: 0.76rem; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); }
+@media (max-width: 640px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
+.tile { padding: 14px 16px; border-right: 1px solid var(--border); }
+.tile:last-child { border-right: none; }
+@media (max-width: 640px) { .tile:nth-child(2n) { border-right: none; } .tile { border-bottom: 1px solid var(--border); } }
+.tile .n { font-family: var(--font-mono); font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; display: block; }
+.tile .l { margin-top: 2px; display: block; }
+
+.results-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 10px; }
+.results-head h2 { font-size: 0.95rem; margin: 0 auto 0 0; }
+
+.empty { padding: 50px 0; text-align: center; color: var(--ink-muted); }
+.empty .big { font-weight: 700; font-size: 1.05rem; color: var(--ink); margin-bottom: 4px; }
+.loading { padding: 60px 0; text-align: center; color: var(--ink-muted); font-family: var(--font-mono); font-size: 0.8rem; }
 
 footer { border-top: 1px solid var(--border); padding: 28px 0 50px; margin-top: 40px; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 0.78rem; color: var(--ink-muted); }

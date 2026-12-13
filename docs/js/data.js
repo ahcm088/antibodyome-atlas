@@ -1,0 +1,98 @@
+// Loads the atlas JSON for every page. ?ref=v1.0.0 pins a data release;
+// ?ref=local reads ../metadata when the repo root is served locally.
+import { prepare } from "./cohorts.js";
+
+export const REPO = "ahcm088/antibodyome-atlas";
+const ref = new URLSearchParams(location.search).get("ref") || "";
+export const REF = /^[\w.\/-]+$/.test(ref) ? ref : "main";
+const DATA_BASE = REF === "local" ? "../metadata" : `https://raw.githubusercontent.com/${REPO}/${REF}/metadata`;
+
+const get = (url) => fetch(url).then((r) => {
+  if (!r.ok) throw new Error(`${url} → HTTP ${r.status}`);
+  return r.json();
+});
+
+export async function loadAtlas({ linkStatus = false } = {}) {
+  const [datasets, platforms, publications, mondo, links] = await Promise.all([
+    get(`${DATA_BASE}/datasets.json`),
+    get(`${DATA_BASE}/platforms.json`),
+    get(`${DATA_BASE}/publications.json`),
+    get("data/mondo_terms.json").catch(() => null),
+    linkStatus ? get(`${DATA_BASE}/link_status.json`) : Promise.resolve([]),
+  ]);
+  const ctx = prepare(datasets, platforms, mondo);
+  ctx.platforms = platforms;
+  ctx.publications = publications;
+  ctx.pubById = new Map(publications.map((p) => [p.publication_id, p]));
+  ctx.familyLabel = new Map();
+  for (const p of platforms) {
+    if (!p.family) continue;
+    const cur = ctx.familyLabel.get(p.family);
+    if (!cur || p.name.length < cur.length) ctx.familyLabel.set(p.family, p.name);
+  }
+  ctx.linkByAtlasId = new Map();
+  for (const r of links) {
+    const prev = ctx.linkByAtlasId.get(r.atlas_id);
+    if (!prev || r.checked_at > prev.checked_at) ctx.linkByAtlasId.set(r.atlas_id, r);
+  }
+  return ctx;
+}
+
+// URL <-> state for flat objects of strings, numbers, booleans and string lists.
+export function readParams(defaults) {
+  const s = { ...defaults };
+  for (const [k, v] of new URLSearchParams(location.search)) {
+    if (!(k in defaults)) continue;
+    const d = defaults[k];
+    if (Array.isArray(d)) s[k] = v ? v.split("|") : [];
+    else if (typeof d === "boolean") s[k] = v === "1";
+    else if (typeof d === "number" || d === null) s[k] = v === "" || isNaN(+v) ? d : +v;
+    else s[k] = v;
+  }
+  return s;
+}
+
+export function writeParams(s, defaults) {
+  const p = new URLSearchParams();
+  if (REF !== "main") p.set("ref", REF);
+  for (const k of Object.keys(defaults)) {
+    const v = s[k];
+    const d = defaults[k];
+    if (Array.isArray(d)) { if (v.length) p.set(k, v.join("|")); }
+    else if (typeof d === "boolean") { if (v) p.set(k, "1"); }
+    else if (v !== d && v !== "" && v != null) p.set(k, String(v));
+  }
+  const qs = p.toString();
+  history.replaceState(null, "", qs ? "?" + qs : location.pathname);
+}
+
+export const today = () => new Date().toISOString().slice(0, 10);
+
+export function codeSnippet(lang, ids, downloadable, header) {
+  const q = (xs) => xs.map((x) => `"${x}"`).join(", ");
+  if (lang === "r") {
+    return `# ${header}\nlibrary(AAbAtlas)\nids <- c(${q(ids)})\nds <- aab_datasets(ref = "${REF}")\nselection <- ds[ds$atlas_id %in% ids, ]\n` +
+      (downloadable.length ? `\n# records with downloadable data\nfor (id in c(${q(downloadable)})) aab_download(id, destdir = "atlas_data", ref = "${REF}")\n` : "");
+  }
+  return `# ${header}\nimport aabatlas\n\nids = [${q(ids)}]\nds = aabatlas.list_datasets(ref="${REF}")\nselection = ds[ds["atlas_id"].isin(ids)]\n` +
+    (downloadable.length ? `\n# records with downloadable data\nfor atlas_id in [${q(downloadable)}]:\n    aabatlas.download(atlas_id, destdir="atlas_data", ref="${REF}")\n` : "");
+}
+
+export function downloadText(text, filename, type = "text/csv;charset=utf-8") {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+// The catalog page with one record open (relative to docs/).
+export function recordUrl(id) {
+  return `./?id=${id}` + (REF !== "main" ? `&ref=${REF}` : "");
+}
+
+export function issueUrl(d) {
+  const body = `Record: ${d.atlas_id} (${d.title})\nPage: ${new URL(recordUrl(d.atlas_id), location.href).href}\n\n` +
+    "What is wrong? Please name the field and the correct value, with a source (paper section, GEO page) if you can.\n\n";
+  return `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ title: `[${d.atlas_id}] `, body });
+}

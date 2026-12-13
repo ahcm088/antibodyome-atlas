@@ -14,6 +14,13 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
 ## [Unreleased]
 
 ### Added
+- Site: the catalog is rebuilt as a faceted search, with:
+  - a MONDO disease filter;
+  - live-counted filters for the curated fields (design, sample type, platform, variables, overlap, curation);
+  - overlap and review badges;
+  - a full record view, with a link per record (`?id=`);
+  - CSV, DOI and R/Python export;
+  - pre-filled issue links.
 - Site: cohort finder (`docs/cohorts.html`). It finds the records profiling a disease and its MONDO subtypes, and counts only an overlap-free combination of them. Subseries of one GEO superseries count as a probable overlap. It estimates the detectable effect of the pooled cohort. Everything is computed in the browser; `docs/data/mondo_terms.json` is the frozen MONDO hierarchy, checked in CI.
 - 50 records (AAB-000260 to AAB-000309), 48 publications, 5 platforms (PR #1).
 - CI validates `metadata/` against `schema/` on every pull request and push to `main`.
