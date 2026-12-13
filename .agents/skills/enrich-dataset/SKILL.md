@@ -50,6 +50,10 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
 2. **Research the fields**, per `schema/dataset.schema.json`:
    - `title`, `summary`, `organism`, `sample_tissue`, `ig_type`, `country`,
      `available_metadata` — as reported by the source.
+   - `available_metadata`: use the canonical term from
+     `scripts/atlas_common.METADATA_SYNONYMS` when one exists (`sex`, not
+     `gender`; `race/ethnicity`, not `race`). `add_candidate.py` maps
+     known synonyms automatically.
    - `sample_tissue` uses the enum in the schema. Say `Serum` or `Plasma`
      only if the source does; otherwise `Serum or plasma (unspecified)`.
    - `conditions`: one entry per group (never a comma-joined list), each

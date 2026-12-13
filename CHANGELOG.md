@@ -43,6 +43,12 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
   `protoarray-human-protein-microarray-v3-0` → `invitrogen-protoarray-v3-0`,
   `nappa` and `nucleic-acid-programmable-protein-array` →
   `nucleic-acid-programmable-protein-array-nappa`. 142 → 137 platforms.
+- `available_metadata`: about 40 core variables mapped onto canonical terms
+  (482 → 363 distinct values). Records listing each now: sex 142, age 125,
+  disease stage 22, race/ethnicity 21 (was 1 under that name), smoking 14,
+  body mass index 11. Conversion artifacts (`no`, `yes`, `0`) removed and
+  `sex, disease stage` split. The validator rejects known synonyms, and
+  `add_candidate.py` maps them automatically.
 - `sample_tissue` is a controlled vocabulary (12 terms, UBERON ids in
   `schema/README.md`). The legacy `Plasma/Serum` bucket (252 records) is split
   by each record's own text: 164 Serum, 30 Plasma, 13 both, 45
