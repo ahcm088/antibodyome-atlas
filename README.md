@@ -481,6 +481,7 @@ To **correct an existing record**, give Codex its `atlas_id`, request an edit th
 pip install -r requirements.txt
 python scripts/validate_metadata.py   # schema + referential integrity check
 python scripts/check_links.py         # run a link check locally
+python scripts/detect_overlap.py detect   # propose relations between GEO records (review, then `apply`)
 ```
 
 R package: `Rscript -e 'rcmdcheck::rcmdcheck("r-package")'`

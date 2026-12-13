@@ -110,6 +110,13 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
      Check `metadata/publications.json` for an existing match (by DOI, PMID,
      or citation) before treating it as new — use the same id scheme as
      `scripts/atlas_common.make_publication_id` so ids stay consistent.
+   - `conditions[].source_collection`: the named biobank, cohort,
+     repository or trial (NCT id) a group came from, only if the source
+     says so; otherwise `null`.
+   - `relations`: after merging a GEO record, run
+     `python scripts/detect_overlap.py detect`, review the proposals with
+     the curator, then `apply`. Add curator-found links (e.g. a paper
+     reanalysing an existing cohort) by hand, on both records.
    - `related_atlas_ids`: search `metadata/datasets.json` `source_ids` for
      accessions this record references (e.g. superseries/subseries) and use
      their `atlas_id`. Only include a match you're confident about.

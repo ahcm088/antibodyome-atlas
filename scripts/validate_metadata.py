@@ -26,6 +26,9 @@ def check_references(datasets, publications, platforms):
     antibody_plats = {p["platform_id"] for p in platforms if p.get("measures_antibodies", True)}
     atlas_ids = {d["atlas_id"] for d in datasets}
     synonym_of = {s: canon for canon, syns in METADATA_SYNONYMS.items() for s in syns}
+    reciprocal = {"superseries_of": "subseries_of", "subseries_of": "superseries_of",
+                  "same_measurements": "same_measurements", "shared_samples": "shared_samples"}
+    relation_set = {(d["atlas_id"], r["atlas_id"], r["type"]) for d in datasets for r in d.get("relations") or []}
     errors = []
     for d in datasets:
         aid = d["atlas_id"]
@@ -37,6 +40,11 @@ def check_references(datasets, publications, platforms):
         for rel in d.get("related_atlas_ids", []):
             if rel not in atlas_ids:
                 errors.append(f"[{aid}] related_atlas_ids references unknown atlas_id {rel!r}")
+        for r in d.get("relations") or []:
+            if r["atlas_id"] not in atlas_ids:
+                errors.append(f"[{aid}] relations references unknown atlas_id {r['atlas_id']!r}")
+            elif (r["atlas_id"], aid, reciprocal[r["type"]]) not in relation_set:
+                errors.append(f"[{aid}] relation {r['type']} -> {r['atlas_id']} has no reciprocal {reciprocal[r['type']]} entry")
         for term in d.get("available_metadata", []):
             if term in synonym_of:
                 errors.append(f"[{aid}] available_metadata {term!r}: use canonical term {synonym_of[term]!r}")

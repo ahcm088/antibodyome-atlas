@@ -16,6 +16,14 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
 ### Added
 - 50 records (AAB-000260 to AAB-000309), 48 publications, 5 platforms (PR #1).
 - CI validates `metadata/` against `schema/` on every pull request and push to `main`.
+- `relations`: typed, reciprocal links between records with their evidence.
+  72 links from GEO: 38 superseries, 14 `same_measurements` (confirmed by shared
+  GSMs or byte-identical raw files, e.g. AAB-000042 to 046 reuse the same
+  ProtoArray scans), 20 `shared_samples` (probable: shared sample labels, e.g.
+  the 90 PBCS sera across AAB-000033 to 037). Re-runnable with
+  `scripts/detect_overlap.py`; proposals are applied only after review.
+- `conditions[].source_collection` on 29 groups in 15 records where the sources
+  name the cohort, biobank or trial (PBCS, DoDSR, SHIP, ABCoN, NCT ids, ...).
 - `platforms[].n_samples`: samples assayed on each platform, set on all 28
   multi-platform records (GEO: GSMs per GPL; papers: methods/abstract), and
   `null` where the source does not give the split. Example: AAB-000069 (lung
