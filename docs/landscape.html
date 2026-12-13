@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landscape · antibodyome-atlas</title>
+<meta name="description" content="Where autoantibody profiling data exists: independent cases by disease and platform family, with overlapping records collapsed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230a0a0a'/%3E%3Crect x='2' y='2' width='4' height='4' fill='%230059d6'/%3E%3Crect x='10' y='2' width='4' height='4' fill='%23fff'/%3E%3Crect x='2' y='10' width='4' height='4' fill='%23fff'/%3E%3Crect x='10' y='10' width='4' height='4' fill='%230059d6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<style>
+  /* Sequential blue, 5 steps (validated: monotone, visible gaps, light end >= 2:1
+     on the surface). Dark mode has its own steps: low values sit near the dark
+     surface and grow lighter, instead of a flipped light ramp. */
+  :root {
+    --seq-1: #86b6ef; --seq-2: #5598e7; --seq-3: #2a78d6; --seq-4: #1c5cab; --seq-5: #0d366b;
+    --seq-ink-1: #0a0a0a; --seq-ink-2: #0a0a0a; --seq-ink-3: #ffffff; --seq-ink-4: #ffffff; --seq-ink-5: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --seq-1: #184f95; --seq-2: #256abf; --seq-3: #3987e5; --seq-4: #6da7ec; --seq-5: #b7d3f6;
+      --seq-ink-1: #f2f2f3; --seq-ink-2: #f2f2f3; --seq-ink-3: #06121f; --seq-ink-4: #06121f; --seq-ink-5: #06121f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --seq-1: #184f95; --seq-2: #256abf; --seq-3: #3987e5; --seq-4: #6da7ec; --seq-5: #b7d3f6;
+    --seq-ink-1: #f2f2f3; --seq-ink-2: #f2f2f3; --seq-ink-3: #06121f; --seq-ink-4: #06121f; --seq-ink-5: #06121f;
+  }
+
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 18px 0 12px; }
+  .seg { display: inline-flex; border: 1px solid var(--border-strong); border-radius: var(--radius); overflow: hidden; }
+  .seg button { background: var(--surface); border: none; padding: 5px 10px; font-size: 0.78rem; cursor: pointer; color: var(--ink-secondary); }
+  .seg button + button { border-left: 1px solid var(--border-strong); }
+  .seg button.on { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 12px; font-size: 0.76rem; color: var(--ink-secondary); }
+  .legend .label-caps { margin-right: 4px; }
+  .legend .sw { width: 22px; height: 14px; border-radius: 2px; display: inline-grid; place-items: center; font-size: 0.7rem; color: var(--ink-muted); }
+  .legend .lg-l { font-family: var(--font-mono); font-size: 0.72rem; margin-right: 8px; }
+  .legend .lg-note { color: var(--ink-muted); font-size: 0.72rem; }
+  .legend .lg-i { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  @media (max-width: 640px) { .heat .row-h { min-width: 128px; max-width: 150px; font-size: 0.74rem; } }
+
+  .heat-scroll { overflow-x: auto; border: 1px solid var(--border); }
+  table.heat { border-collapse: separate; border-spacing: 2px; font-size: 0.78rem; background: var(--surface); }
+  .heat th { font-weight: 500; color: var(--ink-secondary); }
+  .heat thead th { vertical-align: bottom; padding: 6px 4px; }
+  .heat .corner { text-align: left; position: sticky; left: 0; background: var(--surface); z-index: 2; }
+  .heat .col-h { min-width: 62px; max-width: 92px; text-align: center; line-height: 1.25; }
+  .heat .col-h span, .heat .row-h span { display: block; }
+  .heat .sub { font-size: 0.66rem; color: var(--ink-muted); font-family: var(--font-mono); margin-top: 2px; }
+  .heat .row-h { text-align: left; padding: 0 10px 0 4px; position: sticky; left: 0; background: var(--surface); z-index: 1; min-width: 190px; max-width: 260px; }
+  .heat .row-h a { color: var(--ink); text-decoration: none; }
+  .heat .row-h a:hover { color: var(--accent); text-decoration: underline; }
+  .heat .row-h .sub { display: inline; margin-left: 6px; }
+  .heat td { padding: 0; }
+  .cell { display: grid; place-items: center; height: 30px; min-width: 62px; border-radius: 2px; font-family: var(--font-mono); font-size: 0.74rem; text-decoration: none; font-variant-numeric: tabular-nums; }
+  a.cell:hover, a.cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .s0 { color: var(--ink-muted); background: transparent; box-shadow: inset 0 0 0 1px var(--border); }
+  .s1 { background: var(--seq-1); color: var(--seq-ink-1); }
+  .s2 { background: var(--seq-2); color: var(--seq-ink-2); }
+  .s3 { background: var(--seq-3); color: var(--seq-ink-3); }
+  .s4 { background: var(--seq-4); color: var(--seq-ink-4); }
+  .s5 { background: var(--seq-5); color: var(--seq-ink-5); }
+
+  .tip { position: fixed; z-index: 50; transform: translate(-50%, calc(-100% - 8px)); background: var(--surface); border: 1px solid var(--border-strong);
+         border-radius: var(--radius); padding: 8px 10px; pointer-events: none; min-width: 180px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); }
+  .tip-v { font-family: var(--font-mono); font-weight: 700; font-size: 1rem; color: var(--ink); }
+  .tip-v span { font-family: var(--font-ui); font-weight: 500; font-size: 0.76rem; color: var(--ink-secondary); }
+  .tip-sub { font-size: 0.74rem; color: var(--ink-secondary); }
+  .tip-k { font-size: 0.76rem; color: var(--ink-secondary); margin-top: 4px; }
+  .tip-hint { font-size: 0.7rem; color: var(--ink-muted); margin-top: 2px; }
+  .note { font-size: 0.8rem; color: var(--ink-secondary); margin: 12px 0 0; max-width: 90ch; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="./" aria-label="antibodyome-atlas"><span class="swatch"></span><span class="text">antibodyome-atlas</span></a>
+    <nav>
+      <a class="nav-link" href="./">Catalog</a>
+      <a class="nav-link" href="cohorts.html">Cohort finder</a>
+      <a class="nav-link" href="landscape.html" aria-current="page">Landscape</a>
+      <a class="nav-link ext" href="https://github.com/ahcm088/antibodyome-atlas" target="_blank" rel="noopener">GitHub</a>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div id="app"><div class="loading">Loading the atlas…</div></div>
+
+<footer>
+  <div class="wrap">
+    <div>Computed in your browser from the atlas JSON, with the same overlap rules as the cohort finder. Diseases follow MONDO as curated on each condition group; groups without a MONDO id are not shown here.</div>
+    <div class="links">
+      <a href="records/">All records</a>
+      <a href="https://github.com/ahcm088/antibodyome-atlas/blob/main/schema/README.md" target="_blank" rel="noopener">Data model</a>
+    </div>
+  </div>
+</footer>
+<script src="js/theme.js"></script>
+<script type="module" src="js/landscape-app.js"></script>
+</body>
+</html>

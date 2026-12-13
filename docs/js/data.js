@@ -1,8 +1,26 @@
 // Loads the atlas JSON for every page. ?ref=v1.0.0 pins a data release;
 // ?ref=local reads ../metadata when the repo root is served locally.
-import { prepare } from "./cohorts.js";
+import { prepare, NO_FAMILY } from "./cohorts.js";
 
 export const REPO = "ahcm088/antibodyome-atlas";
+
+// Short display names for platform families; a family not listed here falls
+// back to the shortest platform name in it.
+const FAMILY_LABEL = {
+  "huprot": "HuProt",
+  "protoarray": "ProtoArray",
+  "phip-seq": "PhIP-seq",
+  "nappa": "NAPPA",
+  "utz-lab": "Utz Lab arrays",
+  "utsw-autoantigen-array": "UTSW autoantigen array",
+  "pepperchip": "PEPperCHIP",
+  "synovial-protein-array": "Synovial protein array",
+  "ait-protein-array": "AIT protein array",
+  "lampe-lab-antibody-array": "Lampe Lab array",
+  "plasmonic-gold": "Plasmonic gold chip",
+  "prest": "PrEST bead array",
+  "elisa": "ELISA",
+};
 const ref = new URLSearchParams(location.search).get("ref") || "";
 export const REF = /^[\w.\/-]+$/.test(ref) ? ref : "main";
 
@@ -34,9 +52,10 @@ export async function loadAtlas({ linkStatus = false } = {}) {
   ctx.platforms = platforms;
   ctx.publications = publications;
   ctx.pubById = new Map(publications.map((p) => [p.publication_id, p]));
-  ctx.familyLabel = new Map();
+  ctx.familyLabel = new Map(Object.entries(FAMILY_LABEL));
+  ctx.familyLabel.set(NO_FAMILY, "Other arrays");
   for (const p of platforms) {
-    if (!p.family) continue;
+    if (!p.family || p.family in FAMILY_LABEL) continue;
     const cur = ctx.familyLabel.get(p.family);
     if (!cur || p.name.length < cur.length) ctx.familyLabel.set(p.family, p.name);
   }
@@ -94,6 +113,28 @@ export function downloadText(text, filename, type = "text/csv;charset=utf-8") {
   a.download = filename;
   a.click();
   URL.revokeObjectURL(a.href);
+}
+
+// Records picked for comparison, kept in this browser only; compare.html?ids=
+// carries a selection to share.
+export const MAX_COMPARE = 6;
+const BASKET_KEY = "aab-compare";
+
+export function readBasket() {
+  try {
+    const ids = JSON.parse(localStorage.getItem(BASKET_KEY) || "[]");
+    return Array.isArray(ids) ? ids.filter((x) => /^AAB-\d{6}$/.test(x)).slice(0, MAX_COMPARE) : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+export function writeBasket(ids) {
+  try { localStorage.setItem(BASKET_KEY, JSON.stringify(ids)); } catch (e) { /* storage blocked: selection lasts this page only */ }
+}
+
+export function compareUrl(ids) {
+  return `compare.html?ids=${ids.join("|")}` + (REF !== "main" ? `&ref=${REF}` : "");
 }
 
 // The catalog page with one record open (relative to docs/).
