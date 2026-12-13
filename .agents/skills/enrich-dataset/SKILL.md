@@ -58,7 +58,13 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
    - `total_sample_n`: an integer, or `null` if unconfirmed. If the source reports it per-cohort
      instead of overall, sum only if that's an honest reconstruction, and
      note it.
-   - `platforms`: array of `{platform_id, n_proteins_reported}`.
+   - `total_sample_n` counts distinct antibody-profiled samples: a
+     specimen run on two platforms counts once, and sequencing/cytokine
+     samples deposited alongside do not count.
+   - `platforms`: array of `{platform_id, n_proteins_reported, n_samples}`.
+     When there is more than one platform, set `n_samples` per platform
+     (GEO: count GSMs per GPL; papers: discovery vs. validation cohort),
+     or `null` if the source does not say.
      `n_proteins_reported` is what THIS study reports (post-QC, subset
      analyzed, etc.) — it varies paper to paper even for the same named
      platform, so never look up "the" spec of a platform and reuse it.
@@ -66,7 +72,10 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
      the platform name (use `scripts/atlas_common.make_platform_id`)
      before treating it as new.
    - `source_ids`: `geo_id` / `arrayexpress_id` / `other_accessions` as
-     applicable.
+     applicable. `geo_id` is the GSE accession (never the numeric GEO UID
+     `200xxxxxx`); `arrayexpress_id` is `E-XXXX-N`. Everything else
+     (PMDE, BioStudies `S-EPMC...`, PXD, Dryad DOIs) goes in
+     `other_accessions`, which must not repeat the two primary ids.
    - `dataset_link`: prefer the actual data/dataset landing page; fall back
      to the publisher link, then the PubMed link, only if no dataset page
      exists (this matches `record_type: PAPER` entries with no independent

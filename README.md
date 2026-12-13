@@ -486,6 +486,14 @@ python scripts/check_links.py         # run a link check locally
 R package: `Rscript -e 'rcmdcheck::rcmdcheck("r-package")'`
 Python package: `cd python-package && pip install -e ".[test]" && pytest`
 
+## Releasing a data version
+
+Data snapshots are git tags `vMAJOR.MINOR.PATCH` (rules in [`CHANGELOG.md`](CHANGELOG.md)); package tags (`python-v*`) are separate.
+
+1. Move the `[Unreleased]` entries in `CHANGELOG.md` under a new `[vX.Y.Z] - YYYY-MM-DD` heading and commit.
+2. Tag `main` and push the tag: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+3. Create a GitHub Release from the tag. With the repository connected to Zenodo, each release gets its own DOI.
+
 ## Status
 
 - [x] Metadata schema and 259 datasets / 211 publications / 137 platforms migrated from the original curated spreadsheet
