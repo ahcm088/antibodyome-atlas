@@ -33,8 +33,8 @@
       "age at diagnosis",
       "sex",
       "relative days to diagnosis",
-      "race",
-      "anti-cyclic citrulinnated protein"
+      "race/ethnicity",
+      "anti-CCP antibody"
     ],
     "ig_type": [
       "IgG"
@@ -129,7 +129,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "printing batch",
+      "array batch",
       "slide"
     ],
     "ig_type": [
@@ -228,7 +228,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "printing batch",
+      "array batch",
       "slide"
     ],
     "ig_type": [
@@ -325,7 +325,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "printing batch",
+      "array batch",
       "slide"
     ],
     "ig_type": [
@@ -551,8 +551,8 @@
       "age at diagnosis",
       "sex",
       "relative days to diagnosis",
-      "race",
-      "anti-cyclic citrulinnated protein"
+      "race/ethnicity",
+      "anti-CCP antibody"
     ],
     "ig_type": [
       "IgG"
@@ -617,14 +617,14 @@
       "sex",
       "age",
       "fdr visit number",
-      "bmi",
+      "body mass index",
       "current statin use",
-      "categories of pack-years smoking",
+      "smoking",
       "adiponectin concentration",
       "natural log_adiponectin",
-      "crp",
+      "C-reactive protein",
       "s_log_ecrpfinalnum",
-      "race",
+      "race/ethnicity",
       "high risk profile positive"
     ],
     "ig_type": [
@@ -3192,7 +3192,8 @@
     "total_sample_n": 236,
     "available_metadata": [
       "age",
-      "sex, disease stage"
+      "sex",
+      "disease stage"
     ],
     "ig_type": [
       "IgG"
@@ -3280,7 +3281,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "mini mental state exam (mmse) score"
+      "MMSE score"
     ],
     "ig_type": [
       "IgG"
@@ -3361,7 +3362,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "Mini Mental State Exam (MMSE) Score"
+      "MMSE score"
     ],
     "ig_type": [
       "IgG"
@@ -3749,7 +3750,8 @@
     "total_sample_n": 112,
     "available_metadata": [
       "age",
-      "sex, disease stage"
+      "sex",
+      "disease stage"
     ],
     "ig_type": [
       "IgG"
@@ -3890,7 +3892,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "timepoint"
+      "time point"
     ],
     "ig_type": [
       "IgG"
@@ -4584,8 +4586,8 @@
       "age at diagnosis",
       "sex",
       "relative days to diagnosis",
-      "race",
-      "anti-cyclic citrulinnated protein"
+      "race/ethnicity",
+      "anti-CCP antibody"
     ],
     "ig_type": [
       "IgG"
@@ -4662,7 +4664,7 @@
     "total_sample_n": 37,
     "available_metadata": [
       "cell type",
-      "disease status",
+      "diagnosis",
       "infection timepoint"
     ],
     "ig_type": [
@@ -5040,7 +5042,7 @@
     "available_metadata": [
       "sex",
       "age",
-      "disease state"
+      "diagnosis"
     ],
     "ig_type": [
       "IgG"
@@ -5251,12 +5253,10 @@
     ],
     "total_sample_n": 196,
     "available_metadata": [
-      "HuProt: age",
-      "gender",
-      "BCBIO: age",
+      "age",
       "sex",
-      "smoke",
-      "family_history",
+      "smoking",
+      "family history",
       "tuberculosis_history",
       "surgery"
     ],
@@ -6263,7 +6263,7 @@
     "total_sample_n": 102,
     "available_metadata": [
       "sex",
-      "timepoint"
+      "time point"
     ],
     "ig_type": [
       "IgG"
@@ -6339,7 +6339,7 @@
     "total_sample_n": 113,
     "available_metadata": [
       "sex",
-      "timepoint"
+      "time point"
     ],
     "ig_type": [
       "IgG"
@@ -6417,7 +6417,7 @@
       "sex",
       "slide",
       "block",
-      "ethnicity",
+      "race/ethnicity",
       "Ro/SSA",
       "La/SSB",
       "OSS score",
@@ -6619,7 +6619,7 @@
     ],
     "total_sample_n": 273,
     "available_metadata": [
-      "condition"
+      "diagnosis"
     ],
     "ig_type": [
       "IgG"
@@ -6675,7 +6675,7 @@
     ],
     "total_sample_n": 91,
     "available_metadata": [
-      "condition"
+      "diagnosis"
     ],
     "ig_type": [
       "IgG"
@@ -6729,7 +6729,7 @@
     ],
     "total_sample_n": 91,
     "available_metadata": [
-      "condition"
+      "diagnosis"
     ],
     "ig_type": [
       "IgG"
@@ -6783,7 +6783,7 @@
     ],
     "total_sample_n": 91,
     "available_metadata": [
-      "condition"
+      "diagnosis"
     ],
     "ig_type": [
       "IgG"
@@ -7497,9 +7497,9 @@
     "available_metadata": [
       "age",
       "sex",
-      "serum AFP",
+      "alpha-fetoprotein",
       "HBV+/HCV+/HBV−HCV−",
-      "clinical stage"
+      "disease stage"
     ],
     "ig_type": [
       "IgG"
@@ -7697,9 +7697,7 @@
       "longitudinal"
     ],
     "total_sample_n": 15,
-    "available_metadata": [
-      "0"
-    ],
+    "available_metadata": [],
     "ig_type": [
       "IgG",
       "IgM"
@@ -8314,9 +8312,9 @@
     ],
     "total_sample_n": 80,
     "available_metadata": [
-      "age,",
+      "age",
       "sex",
-      "ethnicity"
+      "race/ethnicity"
     ],
     "ig_type": [
       "IgG",
@@ -8461,8 +8459,8 @@
     "available_metadata": [
       "age",
       "sex",
-      "Stage",
-      "Differentation",
+      "disease stage",
+      "tumor differentiation",
       "T stage",
       "N stage",
       "M stage",
@@ -9274,11 +9272,11 @@
     ],
     "total_sample_n": 125,
     "available_metadata": [
-      "Age",
-      "Sex",
+      "age",
+      "sex",
       "postmortem interval (hrs)",
       "Brain region",
-      "Age of onset",
+      "age at onset",
       "Antipsychotic drugs",
       "Brain pH",
       "Brain Bank",
@@ -9447,8 +9445,8 @@
     "available_metadata": [
       "age",
       "sex",
-      "time since diagnosis",
-      "Expanded Disability Status Scale score",
+      "disease duration",
+      "EDSS score",
       "disease-modifying therapy"
     ],
     "ig_type": [
@@ -9521,14 +9519,13 @@
     "available_metadata": [
       "age",
       "sex",
-      "BMI",
-      "race",
-      "ethnicity",
+      "body mass index",
+      "race/ethnicity",
       "COVID-19 Clinical testing",
       "Acute COVID-19 Hospitalized",
       "Days from Acute Infection",
       "Vaccination Status",
-      "Past Medical History",
+      "medical history",
       "EQ-5D Visual Analog Scale",
       "Modified Medical Research Council\n(mMRC) Dyspnea Scale",
       "Fatigue Severity Scale",
@@ -9601,8 +9598,8 @@
     "available_metadata": [
       "age",
       "sex",
-      "Barcelona Clinic Liver Cancer",
-      "alpha-fetoprotein levels"
+      "BCLC stage",
+      "alpha-fetoprotein"
     ],
     "ig_type": [
       "unknown"
@@ -9811,10 +9808,10 @@
     "total_sample_n": 31,
     "available_metadata": [
       "sex",
-      "Country",
+      "country",
       "Mutation",
       "Age at last follow up",
-      "Age of diagnosis",
+      "age at diagnosis",
       "Clinical",
       "Biposy",
       "Radiologic",
@@ -9885,10 +9882,10 @@
     "available_metadata": [
       "age",
       "sex",
-      "BMI",
-      "smoker",
+      "body mass index",
+      "smoking",
       "medical history",
-      "medications"
+      "treatment"
     ],
     "ig_type": [
       "IgG",
@@ -10026,10 +10023,10 @@
       "sex",
       "EFS24 relapse",
       "Ann Harbor stage",
-      "Eastern Cooperative Oncology Group",
+      "ECOG performance status",
       "COO subtype",
       "Number of extranodal sites",
-      "lactic dehydrogenase",
+      "lactate dehydrogenase",
       "International Prognostic Index"
     ],
     "ig_type": [
@@ -10102,7 +10099,7 @@
     "total_sample_n": 25,
     "available_metadata": [
       "sex",
-      "disease timepoint"
+      "time point"
     ],
     "ig_type": [
       "unknown"
@@ -10255,7 +10252,7 @@
       "disease duration",
       "erythrocyte sedimentation rate",
       "C-reactive protein",
-      "anti-cyclic citrullinated peptide"
+      "anti-CCP antibody"
     ],
     "ig_type": [
       "IgG"
@@ -10410,7 +10407,7 @@
       "age",
       "sex",
       "body mass index",
-      "ethnicity",
+      "race/ethnicity",
       "risk factors",
       "disease stage",
       "disease subtype",
@@ -10475,7 +10472,7 @@
     ],
     "total_sample_n": 78,
     "available_metadata": [
-      "Treatment",
+      "treatment",
       "Date pre-treatment draw",
       "Date post-treatment draw",
       "Number of treatment cycles",
@@ -10613,7 +10610,7 @@
     ],
     "total_sample_n": 18,
     "available_metadata": [
-      "ethnic group",
+      "race/ethnicity",
       "age",
       "sex"
     ],
@@ -10677,7 +10674,7 @@
     "total_sample_n": 235,
     "available_metadata": [
       "sex",
-      "sample tissue"
+      "specimen type"
     ],
     "ig_type": [
       "IgG"
@@ -10735,7 +10732,7 @@
     ],
     "total_sample_n": 21,
     "available_metadata": [
-      "sample tissue"
+      "specimen type"
     ],
     "ig_type": [
       "IgG"
@@ -10800,7 +10797,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "disease grade",
+      "tumor grade",
       "race/ethnicity",
       "SARS-CoV-2 serology",
       "SARS-CoV2 PCR"
@@ -10870,7 +10867,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "stage",
+      "disease stage",
       "alpha-fetoprotein"
     ],
     "ig_type": [
@@ -10928,7 +10925,6 @@
     ],
     "total_sample_n": 6,
     "available_metadata": [
-      "disease status",
       "diagnosis",
       "treatment"
     ],
@@ -11280,7 +11276,7 @@
     ],
     "total_sample_n": 36,
     "available_metadata": [
-      "lymph node metastasis status"
+      "lymph node metastasis"
     ],
     "ig_type": [
       "IgG",
@@ -11465,11 +11461,10 @@
     "available_metadata": [
       "age",
       "sex",
-      "race",
+      "race/ethnicity",
       "histology",
-      "smoking status",
-      "pack-years",
-      "BMI"
+      "smoking",
+      "body mass index"
     ],
     "ig_type": [
       "IgG"
@@ -11661,7 +11656,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "race",
+      "race/ethnicity",
       "clinical features",
       "anti-Ro antibody status"
     ],
@@ -11729,7 +11724,7 @@
       "age",
       "sex",
       "education years",
-      "MMSE neuropsychological score",
+      "MMSE score",
       "CDR neuropsychological score",
       "ApoE4 carrier"
     ],
@@ -11800,11 +11795,7 @@
       "disease_control"
     ],
     "total_sample_n": 70,
-    "available_metadata": [
-      "yes",
-      "no",
-      "no"
-    ],
+    "available_metadata": [],
     "ig_type": [
       "IgG",
       "IgA"
@@ -12057,8 +12048,7 @@
     "available_metadata": [
       "sex",
       "age",
-      "smoking years",
-      "cigarretes per day"
+      "smoking"
     ],
     "ig_type": [
       "IgG",
@@ -12203,8 +12193,8 @@
     "available_metadata": [
       "age",
       "sex",
-      "clinical stage",
-      "histologic type"
+      "disease stage",
+      "histology"
     ],
     "ig_type": [
       "unknown"
@@ -12325,11 +12315,11 @@
     "available_metadata": [
       "age",
       "sex",
-      "race",
+      "race/ethnicity",
       "disease stage",
       "BRAF mutation status",
-      "Baseline ECOG",
-      "Baseline LDH (U/L)",
+      "ECOG performance status",
+      "lactate dehydrogenase",
       "PD-L1 status",
       "Disease recurrence",
       "Severe toxicity",
@@ -12475,7 +12465,7 @@
       "tPSA level",
       "fPSA level",
       "PSA ratio",
-      "Gleason grate",
+      "Gleason grade",
       "Clinical localized Disease",
       "Advanced prostate Cancer"
     ],
@@ -12777,8 +12767,8 @@
       "before or after vaccination",
       "age",
       "sex",
-      "Familiarity for allergy/autoimmunity",
-      "Chronic diseases",
+      "family history",
+      "comorbidities",
       "Chronic therapies",
       "allergy",
       "Infectious disease in the last 6 months",
@@ -12847,8 +12837,8 @@
     ],
     "total_sample_n": 84,
     "available_metadata": [
-      "Age",
-      "Sex",
+      "age",
+      "sex",
       "Glioma grade"
     ],
     "ig_type": [
@@ -12948,9 +12938,8 @@
     "available_metadata": [
       "age",
       "sex",
-      "Stage",
-      "Smoker",
-      "<20 pack years"
+      "disease stage",
+      "smoking"
     ],
     "ig_type": [
       "IgA"
@@ -13289,9 +13278,9 @@
     "available_metadata": [
       "age",
       "sex",
-      "BMI",
+      "body mass index",
       "smoking",
-      "race/ethniticity"
+      "race/ethnicity"
     ],
     "ig_type": [
       "IgG",
@@ -13366,8 +13355,8 @@
       "age",
       "sex",
       "subtypes of invasive cancer",
-      "Lymph nodes metastasis",
-      "Histological type",
+      "lymph node metastasis",
+      "histology",
       "BI-RADS"
     ],
     "ig_type": [
@@ -13433,7 +13422,7 @@
     ],
     "total_sample_n": 10,
     "available_metadata": [
-      "subgroup"
+      "disease subtype"
     ],
     "ig_type": [
       "unknown"
@@ -14038,11 +14027,11 @@
     "available_metadata": [
       "age",
       "sex",
-      "smoker",
-      "drinker",
+      "smoking",
+      "alcohol",
       "family history of tumor",
-      "clinical stage",
-      "histological type",
+      "disease stage",
+      "histology",
       "tumor size",
       "lymph node metastasis",
       "distant metastasis"
@@ -14177,9 +14166,9 @@
     "available_metadata": [
       "age",
       "sex",
-      "stage",
+      "disease stage",
       "histology",
-      "differentitation",
+      "tumor differentiation",
       "risk status"
     ],
     "ig_type": [
@@ -14256,9 +14245,9 @@
       "age",
       "sex",
       "survival",
-      "stage",
-      "grade",
-      "histo type"
+      "disease stage",
+      "tumor grade",
+      "histology"
     ],
     "ig_type": [
       "IgG"
@@ -14329,14 +14318,14 @@
     ],
     "total_sample_n": 23,
     "available_metadata": [
-      "Age",
-      "Sex",
-      "Initial Grade",
+      "age",
+      "sex",
+      "tumor grade",
       "HPR",
       "1p 19q FISH IDHR132H (IHC)",
       "IDHR132H (Sequencing)",
       "Final Status IDHR132H",
-      "Revised diagnosis (WHO 2016)"
+      "diagnosis"
     ],
     "ig_type": [
       "IgG"
@@ -14403,7 +14392,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "ethnicity",
+      "race/ethnicity",
       "comorbidities",
       "WHO MIS-C Criteria",
       "other clinical features",
@@ -14495,7 +14484,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "smoking history"
+      "smoking"
     ],
     "ig_type": [
       "IgG",
@@ -15249,7 +15238,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "AFP",
+      "alpha-fetoprotein",
       "smoking",
       "alcohol",
       "ALT",
@@ -15257,11 +15246,11 @@
       "HBsAg",
       "HBeAg",
       "HBV DNA Tumou size",
-      "BCLC Stage",
+      "BCLC stage",
       "Tumor Number",
       "Edmondson Grade",
-      "Child Pugh Grading",
-      "TNM Stage",
+      "Child-Pugh class",
+      "TNM stage",
       "Chinese HCC Stage"
     ],
     "ig_type": [
@@ -15321,11 +15310,11 @@
     "total_sample_n": 461,
     "available_metadata": [
       "diagnosis",
-      "age at interview",
+      "age",
       "sex",
       "substance abuse",
       "symptoms",
-      "medication"
+      "treatment"
     ],
     "ig_type": [
       "IgG"
@@ -15703,7 +15692,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "ethnicity"
+      "race/ethnicity"
     ],
     "ig_type": [
       "IgG"
@@ -15777,7 +15766,7 @@
     "available_metadata": [
       "age",
       "sex",
-      "stage",
+      "disease stage",
       "alpha-fetoprotein",
       "metastasis"
     ],
@@ -15845,9 +15834,9 @@
       "age",
       "sex",
       "CA19-9",
-      "TNM",
-      "Lymph node Metastasis",
-      "Distant Metastasis"
+      "TNM stage",
+      "lymph node metastasis",
+      "distant metastasis"
     ],
     "ig_type": [
       "unknown"
@@ -15973,10 +15962,9 @@
     "available_metadata": [
       "age",
       "sex",
-      "smoking history",
-      "mean pack-years",
+      "smoking",
       "nodules",
-      "stage"
+      "disease stage"
     ],
     "ig_type": [
       "IgG"
@@ -16036,9 +16024,9 @@
     "available_metadata": [
       "age",
       "sex",
-      "country of birth",
-      "years of smoking",
-      "alcohol coonsumption",
+      "country",
+      "smoking",
+      "alcohol",
       "self-experienced general health",
       "average exercise events per week"
     ],
@@ -16113,12 +16101,11 @@
     "available_metadata": [
       "age",
       "sex",
-      "Body mass index",
-      "Systolic pressure",
-      "Diastolic pressure",
+      "body mass index",
+      "blood pressure",
       "Heart rate",
-      "Current smoking",
-      "Drinking alcohol",
+      "smoking",
+      "alcohol",
       "Treated for HTN",
       "Diabetes mellitus",
       "Coronary heart disease",
@@ -16265,9 +16252,9 @@
       "age",
       "sex",
       "smoking",
-      "drinking",
-      "TNm stage",
-      "differentiation",
+      "alcohol",
+      "TNM stage",
+      "tumor differentiation",
       "tumor size",
       "lymph node metastasis"
     ],
@@ -16519,7 +16506,7 @@
       "sex",
       "family history",
       "International Federation of Gynecology and Obstetrics",
-      "histologic type",
+      "histology",
       "lymph node metastasis",
       "distant metastasis"
     ],
@@ -16679,7 +16666,7 @@
       "HBV/HCV infection",
       "HBsAg",
       "ALT",
-      "Child-Pugh",
+      "Child-Pugh class",
       "BCLC stage",
       "tumor differentiation",
       "tumor size",
@@ -16939,7 +16926,7 @@
       "sex",
       "age",
       "cohort",
-      "race"
+      "race/ethnicity"
     ],
     "ig_type": [
       "unknown"
@@ -17417,8 +17404,8 @@
     "total_sample_n": 704,
     "available_metadata": [
       "age",
-      "gender",
-      "self-identified race/ethniticity",
+      "sex",
+      "race/ethnicity",
       "diagnosis",
       "cohort center"
     ],
@@ -17794,9 +17781,9 @@
     "available_metadata": [
       "age",
       "sex",
-      "expanded disability status scale",
+      "EDSS score",
       "years of therapy before study",
-      "years of disease duration"
+      "disease duration"
     ],
     "ig_type": [],
     "platforms": [
@@ -18716,10 +18703,10 @@
     "total_sample_n": 649,
     "available_metadata": [
       "sex",
-      "disease staging",
-      "disease",
+      "disease stage",
+      "diagnosis",
       "cohort",
-      "ethnic group"
+      "race/ethnicity"
     ],
     "ig_type": [
       "IgG"
@@ -18948,7 +18935,7 @@
     "available_metadata": [
       "myocardial inflammation",
       "systolic dysfunction",
-      "study ID",
+      "subject identifier",
       "age",
       "sex",
       "level of care",
@@ -18959,8 +18946,8 @@
       "troponin",
       "ACR criteria",
       "SLEDAI-2K",
-      "erythrocyte sedimentation rate (ESR)",
-      "C-reactive protein (CRP)",
+      "erythrocyte sedimentation rate",
+      "C-reactive protein",
       "complement C3",
       "complement C4",
       "anti-dsDNA antibody",
@@ -18972,9 +18959,8 @@
       "anticardiolipin IgG",
       "anticardiolipin IgM",
       "HbA1c",
-      "systolic blood pressure",
-      "diastolic blood pressure",
-      "body mass index (BMI)",
+      "blood pressure",
+      "body mass index",
       "total cholesterol",
       "triglycerides",
       "HDL cholesterol",
@@ -19240,7 +19226,7 @@
       "maternal versus fetal sample (Maternal_Fetal)",
       "nulligravida",
       "nonpregnant control group (non_preg_group)",
-      "participant identifier (barcode_pub)",
+      "subject identifier",
       "sample identifier (unique_sample_identifier)"
     ],
     "ig_type": [],
@@ -19319,10 +19305,10 @@
     ],
     "total_sample_n": 13,
     "available_metadata": [
-      "case history",
+      "medical history",
       "neurological symptoms",
       "COVID-19 status",
-      "CSF versus plasma compartment"
+      "specimen type"
     ],
     "ig_type": [
       "IgG"
@@ -19840,7 +19826,7 @@
     ],
     "total_sample_n": 626,
     "available_metadata": [
-      "study cohort",
+      "cohort",
       "disease group"
     ],
     "ig_type": [
@@ -19907,7 +19893,7 @@
     ],
     "total_sample_n": 1,
     "available_metadata": [
-      "clinical history"
+      "medical history"
     ],
     "ig_type": [
       "IgG"
@@ -20055,7 +20041,7 @@
     ],
     "total_sample_n": 3,
     "available_metadata": [
-      "age at disease onset",
+      "age at onset",
       "sex",
       "tumour",
       "GluD2 (1:50)",
@@ -20199,7 +20185,7 @@
     "total_sample_n": 277,
     "available_metadata": [
       "age",
-      "disease",
+      "diagnosis",
       "follow-up"
     ],
     "ig_type": [
@@ -20270,10 +20256,10 @@
     ],
     "total_sample_n": 11,
     "available_metadata": [
-      "patient ID",
+      "subject identifier",
       "pre- or post-donor lymphocyte infusion",
       "post-treatment time point",
-      "array lot"
+      "array batch"
     ],
     "ig_type": [
       "IgG"
@@ -20339,9 +20325,9 @@
     ],
     "total_sample_n": 4,
     "available_metadata": [
-      "patient identifier",
+      "subject identifier",
       "donor lymphocyte infusion treatment status",
-      "array printing lot"
+      "array batch"
     ],
     "ig_type": [
       "IgG"
@@ -20413,10 +20399,10 @@
     ],
     "total_sample_n": 7,
     "available_metadata": [
-      "patient identifier",
+      "subject identifier",
       "donor lymphocyte infusion treatment status",
       "sampling time relative to donor lymphocyte infusion",
-      "array lot"
+      "array batch"
     ],
     "ig_type": [
       "IgG"
@@ -20931,9 +20917,9 @@
     "available_metadata": [
       "specimen identifier",
       "HuProt target identifier",
-      "thymoma patient age",
-      "thymoma patient sex",
-      "thymoma patient ethnicity",
+      "age",
+      "sex",
+      "race/ethnicity",
       "thymoma histology",
       "thymoma metastatic status",
       "thymoma bone marrow abnormalities",
@@ -21009,7 +20995,7 @@
     ],
     "total_sample_n": 596,
     "available_metadata": [
-      "specimen type (serum or CSF)",
+      "specimen type",
       "screening group",
       "CAMKV high-paired-hit status"
     ],
@@ -21076,7 +21062,7 @@
     "total_sample_n": 38,
     "available_metadata": [
       "treatment",
-      "collection time point",
+      "time point",
       "clinical response category",
       "tumor type",
       "long-term follow-up"
@@ -21149,7 +21135,7 @@
     "total_sample_n": 5,
     "available_metadata": [
       "specimen type",
-      "age at symptom onset",
+      "age at onset",
       "sex",
       "cancer diagnosis",
       "neurological phenotype",
@@ -21367,7 +21353,7 @@
     ],
     "total_sample_n": 41,
     "available_metadata": [
-      "COVID-19 disease stage"
+      "disease stage"
     ],
     "ig_type": [
       "IgG"
@@ -21497,12 +21483,12 @@
     "available_metadata": [
       "age",
       "sex",
-      "ethnicity",
+      "race/ethnicity",
       "height",
       "weight",
-      "BMI",
+      "body mass index",
       "allergies",
-      "medications",
+      "treatment",
       "clinical manifestations",
       "skin manifestations"
     ],
@@ -21674,7 +21660,7 @@
     "total_sample_n": 86,
     "available_metadata": [
       "cohort",
-      "disease status",
+      "diagnosis",
       "diagnosis timing"
     ],
     "ig_type": [
@@ -21877,7 +21863,7 @@
     ],
     "total_sample_n": 67,
     "available_metadata": [
-      "sample tissue"
+      "specimen type"
     ],
     "ig_type": [
       "IgG"
@@ -22016,17 +22002,17 @@
     ],
     "total_sample_n": 119,
     "available_metadata": [
-      "COVID-19 disease severity",
+      "disease severity",
       "COVID-19 sample collection date",
-      "COVID-19 sex",
-      "COVID-19 age",
+      "sex",
+      "age",
       "COVID-19 illness onset",
       "COVID-19 positivity date",
       "COVID-19 HC entry",
       "COVID-19 previous use of medications",
-      "COVID-19 medications",
-      "COVID-19 outcome",
-      "COVID-19 comorbidities",
+      "treatment",
+      "outcome",
+      "comorbidities",
       "COVID-19 complications"
     ],
     "ig_type": [
@@ -22091,7 +22077,7 @@
       "treatment",
       "cohort",
       "clinical response to treatment",
-      "treatment timepoint"
+      "time point"
     ],
     "ig_type": [
       "IgG",

@@ -19,7 +19,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
-from atlas_common import make_publication_id, make_platform_id, next_atlas_id
+from atlas_common import make_publication_id, make_platform_id, next_atlas_id, normalize_metadata_terms
 
 ROOT = Path(__file__).resolve().parent.parent
 METADATA_DIR = ROOT / "metadata"
@@ -85,6 +85,9 @@ def main():
             )
         else:
             existing_platform_ids.add(np["platform_id"])
+
+    if dataset.get("available_metadata"):
+        dataset["available_metadata"] = normalize_metadata_terms(dataset["available_metadata"])
 
     # Schema validation
     dataset_schema = load_json(SCHEMA_DIR / "dataset.schema.json")
