@@ -7,11 +7,32 @@
     "publisher_link": "http://www.jmolbiochem.com/index.php/JmolBiochem/article/download/53/25"
   },
   {
+    "publication_id": "doi-10-1001-jamaneurol-2021-3821",
+    "citation": "Bartley CM, Johns C, Ngo TT, et al. Anti-SARS-CoV-2 and Autoantibody Profiles in the Cerebrospinal Fluid of 3 Teenaged Patients With COVID-19 and Subacute Neuropsychiatric Symptoms. JAMA Neurology. 2021;78(12):1503-1509. doi:10.1001/jamaneurol.2021.3821.",
+    "doi": "10.1001/jamaneurol.2021.3821",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/34694339/",
+    "publisher_link": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2785032"
+  },
+  {
     "publication_id": "doi-10-1002-1878-0261-13371",
     "citation": "Yang, Qian, et al. “Human Proteome Microarray Identifies Autoantibodies to Tumor-Associated Antigens as Serological Biomarkers for the Diagnosis of Hepatocellular Carcinoma.” Molecular Oncology, vol. 17, no. 5, May 2023, pp. 887–900. PubMed, https://doi.org/10.1002/1878-0261.13371.",
     "doi": "10.1002/1878-0261.13371",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/36587394/",
     "publisher_link": "https://febs.onlinelibrary.wiley.com/doi/10.1002/1878-0261.13371"
+  },
+  {
+    "publication_id": "doi-10-1002-acn3-70238",
+    "citation": "Gilligan M, Mills JR, Vargas P, et al. Insights Into the Antigenic Repertoire of Unclassified Synaptic Antibodies. Ann Clin Transl Neurol. 2026;13(3):547-561. Published online November 6, 2025. doi:10.1002/acn3.70238.",
+    "doi": "10.1002/acn3.70238",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41195642/",
+    "publisher_link": "https://onlinelibrary.wiley.com/doi/10.1002/acn3.70238"
+  },
+  {
+    "publication_id": "doi-10-1002-acn3-70545",
+    "citation": "Fang MS, Quek AML, Yong C, et al. Copine-4 Paraneoplastic Autoimmune Encephalitis. Annals of Clinical and Translational Neurology. Published online October 4, 2026. doi:10.1002/acn3.70545.",
+    "doi": "10.1002/acn3.70545",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42830418/",
+    "publisher_link": "https://onlinelibrary.wiley.com/doi/10.1002/acn3.70545"
   },
   {
     "publication_id": "doi-10-1002-ana-26943",
@@ -21,11 +42,25 @@
     "publisher_link": "onlinelibrary.wiley.com/doi/10.1002/ana.26943"
   },
   {
+    "publication_id": "doi-10-1002-ana-78278",
+    "citation": "Pantuliano MC, Arlt FA, Arenson N, Dujmovic Basuroski I, Dubey D, Lesnick CE, Mills JR, Pittock SJ, Zekeridou A, Lane MA, McKeon A. Gephyrin Neurological Autoimmunity. Ann Neurol. 2026;100(4):781-787. doi:10.1002/ana.78278. PMID:42307210.",
+    "doi": "10.1002/ana.78278",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42307210/",
+    "publisher_link": "https://onlinelibrary.wiley.com/doi/10.1002/ana.78278"
+  },
+  {
     "publication_id": "doi-10-1002-art-21269",
     "citation": "Hueber, Wolfgang, et al. “Antigen Microarray Profiling of Autoantibodies in Rheumatoid Arthritis.” Arthritis & Rheumatism, vol. 52, no. 9, Sept. 2005, pp. 2645–55. DOI.org (Crossref), https://doi.org/10.1002/art.21269.",
     "doi": "10.1002/art.21269",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/16142722/",
     "publisher_link": "https://onlinelibrary.wiley.com/doi/epdf/10.1002/art.21269"
+  },
+  {
+    "publication_id": "doi-10-1002-art-43315",
+    "citation": "Pitkänen V, Remes-Pakarinen T, Vähäsalo P, et al. Autoantibody Response Toward Chromatin in Patients With Juvenile Idiopathic Arthritis. Arthritis & Rheumatology. 2026;78(2):483-488. First published online 16 July 2025. doi:10.1002/art.43315.",
+    "doi": "10.1002/art.43315",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/40976864/",
+    "publisher_link": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.43315"
   },
   {
     "publication_id": "doi-10-1002-cncr-35158",
@@ -103,6 +138,13 @@
     "doi": "10.1007/s10875-020-00937-w",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/33392854/",
     "publisher_link": "https://link.springer.com/article/10.1007/s10875-020-00937-w"
+  },
+  {
+    "publication_id": "doi-10-1007-s12265-026-10824-1",
+    "citation": "Wu J, Cui J, Li F, Tan X, Wang X, Wang Y. Autoantibody-Based Models for the Diagnosis and Activity Assessment of Takayasu Arteritis. J Cardiovasc Transl Res. 2026;19:96. doi:10.1007/s12265-026-10824-1.",
+    "doi": "10.1007/s12265-026-10824-1",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42547663/",
+    "publisher_link": "https://link.springer.com/article/10.1007/s12265-026-10824-1"
   },
   {
     "publication_id": "doi-10-1016-j-autrev-2014-08-039",
@@ -196,6 +238,13 @@
     "publisher_link": "https://linkinghub.elsevier.com/retrieve/pii/S2352-3964(20)30049-9"
   },
   {
+    "publication_id": "doi-10-1016-j-ekir-2020-07-028",
+    "citation": "Cantarelli, Chiara, et al. ‘A Comprehensive Phenotypic and Functional Immune Analysis Unravels Circulating Anti–Phospholipase A2 Receptor Antibody Secreting Cells in Membranous Nephropathy Patients.’ Kidney International Reports, vol. 5, no. 10, October 2020, pp. 1764–1776. https://doi.org/10.1016/j.ekir.2020.07.028.",
+    "doi": "10.1016/j.ekir.2020.07.028",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/33102969/",
+    "publisher_link": "https://doi.org/10.1016/j.ekir.2020.07.028"
+  },
+  {
     "publication_id": "doi-10-1016-j-imlet-2015-09-010",
     "citation": "DeMarshall, Cassandra A., et al. “Potential Utility of Autoantibodies as Blood-Based Biomarkers for Early Detection and Diagnosis of Parkinson’s Disease.” Immunology Letters, vol. 168, no. 1, Nov. 2015, pp. 80–88. DOI.org (Crossref), https://doi.org/10.1016/j.imlet.2015.09.010.",
     "doi": "10.1016/j.imlet.2015.09.010",
@@ -222,6 +271,27 @@
     "doi": "10.1016/j.jaci.2019.02.031",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/31027649/",
     "publisher_link": "https://www.jacionline.org/article/S0091-6749(19)30387-2/fulltext"
+  },
+  {
+    "publication_id": "doi-10-1016-j-jaci-2026-07-004",
+    "citation": "Malik S, Kumar D, Prince C, et al. B-cell dysregulation and broad autoantibody repertoire underlie the immunopathology of MIS-C. J Allergy Clin Immunol. 2026;158(4):1152-1156. doi:10.1016/j.jaci.2026.07.004.",
+    "doi": "10.1016/j.jaci.2026.07.004",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42559789/",
+    "publisher_link": "https://www.jacionline.org/article/S0091-6749(26)00495-1/fulltext"
+  },
+  {
+    "publication_id": "doi-10-1016-j-jaut-2016-10-003",
+    "citation": "Chung, Brian K., et al. “Phenotyping and auto-antibody production by liver-infiltrating B cells in primary sclerosing cholangitis and primary biliary cholangitis.” Journal of Autoimmunity, vol. 77, February 2017, pp. 45–54. https://doi.org/10.1016/j.jaut.2016.10.003.",
+    "doi": "10.1016/j.jaut.2016.10.003",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/27784538/",
+    "publisher_link": "https://doi.org/10.1016/j.jaut.2016.10.003"
+  },
+  {
+    "publication_id": "doi-10-1016-j-jaut-2018-02-009",
+    "citation": "Lewis, M. J., McAndrew, M. B., Wheeler, C., Workman, N., Agashe, P., Koopmann, J., Uddin, E., Morris, D. L., Zou, L., Stark, R., Anson, J., Cope, A. P., & Vyse, T. J. (2018). Autoantibodies targeting TLR and SMAD pathways define new subgroups in systemic lupus erythematosus. Journal of Autoimmunity, 91, 1-12. https://doi.org/10.1016/j.jaut.2018.02.009",
+    "doi": "10.1016/j.jaut.2018.02.009",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/29576246/",
+    "publisher_link": "https://www.sciencedirect.com/science/article/pii/S0896841118300234"
   },
   {
     "publication_id": "doi-10-1016-j-jaut-2021-102608",
@@ -280,11 +350,32 @@
     "publisher_link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(21)00264-1"
   },
   {
+    "publication_id": "doi-10-1016-j-tranon-2026-103090",
+    "citation": "Anissian D, Gilligan M, Lesnick CE, et al. Calmodulin kinase-like vesicle-associated protein (CAMKV) autoimmune encephalitis: Neurological & oncological accompaniments, treatments & outcomes. Translational Oncology. 2026;74:103090. doi:10.1016/j.tranon.2026.103090.",
+    "doi": "10.1016/j.tranon.2026.103090",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42966323/",
+    "publisher_link": "https://doi.org/10.1016/j.tranon.2026.103090"
+  },
+  {
+    "publication_id": "doi-10-1016-j-xcrm-2021-100288",
+    "citation": "Song, Eric, et al. “Divergent and self-reactive immune responses in the CNS of COVID-19 patients with neurological symptoms.” Cell Reports Medicine, vol. 2, no. 5, May 2021, article 100288. https://doi.org/10.1016/j.xcrm.2021.100288.",
+    "doi": "10.1016/j.xcrm.2021.100288",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/33969321/",
+    "publisher_link": "https://doi.org/10.1016/j.xcrm.2021.100288"
+  },
+  {
     "publication_id": "doi-10-1016-j-xcrm-2021-100321",
     "citation": "Wong, Andrew Kam Ho, et al. “Broad Auto-Reactive IgM Responses Are Common in Critically Ill Patients, Including Those with COVID-19.” Cell Reports. Medicine, vol. 2, no. 6, June 2021, p. 100321. PubMed, https://doi.org/10.1016/j.xcrm.2021.100321.",
     "doi": "10.1016/j.xcrm.2021.100321",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/34075365/",
     "publisher_link": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(21)00164-6"
+  },
+  {
+    "publication_id": "doi-10-1016-j-xcrm-2026-102693",
+    "citation": "Chen H-J, Appelman B, Willemen HLDM, et al. Transfer of IgG from long COVID patients induces symptomology in mice. Cell Reports Medicine. 2026;7(4):102693. doi:10.1016/j.xcrm.2026.102693. PMID:41881023.",
+    "doi": "10.1016/j.xcrm.2026.102693",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41881023/",
+    "publisher_link": "https://www.sciencedirect.com/science/article/pii/S2666379126001102"
   },
   {
     "publication_id": "doi-10-1016-j-ygyno-2017-04-005",
@@ -348,6 +439,13 @@
     "doi": "10.1021/pr100686b",
     "pubmed_link": "http://www.ncbi.nlm.nih.gov/pubmed/20977275",
     "publisher_link": "https://pubs.acs.org/doi/full/10.1021/pr100686b"
+  },
+  {
+    "publication_id": "doi-10-1021-pr2006473",
+    "citation": "Jansen FH, van Rijswijk A, Teubel W, van Weerden WM, Reneman S, van den Bemd GJ, Roobol MJ, Bangma CH, Staal FJT, Jenster G. Profiling of antibody production against xenograft-released proteins by protein microarrays discovers prostate cancer markers. Journal of Proteome Research. 2012;11(2):728-735. doi:10.1021/pr2006473.",
+    "doi": "10.1021/pr2006473",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/22136385/",
+    "publisher_link": "https://doi.org/10.1021/pr2006473"
   },
   {
     "publication_id": "doi-10-1021-pr500775a",
@@ -448,11 +546,39 @@
     "publisher_link": "https://www.nature.com/articles/s41586-024-07722-4"
   },
   {
+    "publication_id": "doi-10-1038-s41590-025-02381-7",
+    "citation": "Vatovec T, Neehus A-L, Jackson KJL, et al. Somatic deficiency of the human E3 ubiquitin ligase CBL in leukocytes impairs B cell but not T cell development and function. Nature Immunology. 2026;27(2):308-322. doi:10.1038/s41590-025-02381-7.",
+    "doi": "10.1038/s41590-025-02381-7",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41540267/",
+    "publisher_link": "https://www.nature.com/articles/s41590-025-02381-7"
+  },
+  {
+    "publication_id": "doi-10-1038-s41590-026-02689-y",
+    "citation": "Rackaityte, Elze, et al. “Evidence for maternal autoantibodies in the pathogenesis of preterm birth.” Nature Immunology, vol. 27, no. 11, 2026, pp. 2280–2292. https://doi.org/10.1038/s41590-026-02689-y.",
+    "doi": "10.1038/s41590-026-02689-y",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42875547/",
+    "publisher_link": "https://www.nature.com/articles/s41590-026-02689-y"
+  },
+  {
     "publication_id": "doi-10-1038-s41591-022-01724-3",
     "citation": "Sacco, Keith, et al. “Immunopathological Signatures in Multisystem Inflammatory Syndrome in Children and Pediatric COVID-19.” Nature Medicine, vol. 28, no. 5, May 2022, pp. 1050–62. DOI.org (Crossref), https://doi.org/10.1038/s41591-022-01724-3.",
     "doi": "10.1038/s41591-022-01724-3",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/35177862/",
     "publisher_link": "https://www.nature.com/articles/s41591-022-01724-3"
+  },
+  {
+    "publication_id": "doi-10-1038-s41591-024-02938-3",
+    "citation": "Zamecnik, C. R., Sowa, G. M., Abdelhak, A., et al. An autoantibody signature predictive for multiple sclerosis. Nature Medicine 30, 1300–1308 (2024). https://doi.org/10.1038/s41591-024-02938-3",
+    "doi": "10.1038/s41591-024-02938-3",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/38641750/",
+    "publisher_link": "https://www.nature.com/articles/s41591-024-02938-3"
+  },
+  {
+    "publication_id": "doi-10-1038-s41591-025-04177-6",
+    "citation": "Gonzalez-Kozlova E, Sweeney R, Figueiredo I, et al. Humoral IgG1 responses to tumor antigens underpin clinical outcomes in immune checkpoint blockade. Nature Medicine. 2026;32:978-991. doi:10.1038/s41591-025-04177-6.",
+    "doi": "10.1038/s41591-025-04177-6",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41593194/",
+    "publisher_link": "https://www.nature.com/articles/s41591-025-04177-6"
   },
   {
     "publication_id": "doi-10-1038-s41596-018-0025-6",
@@ -483,6 +609,27 @@
     "publisher_link": "https://www.nature.com/articles/s41598-022-10174-3"
   },
   {
+    "publication_id": "doi-10-1038-s42003-021-01932-6",
+    "citation": "Megremis, S., Walker, T. D. J., He, X., et al. Analysis of human total antibody repertoires in TIF1γ autoantibody positive dermatomyositis. Communications Biology 4, 419 (2021). https://doi.org/10.1038/s42003-021-01932-6",
+    "doi": "10.1038/s42003-021-01932-6",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/33772100/",
+    "publisher_link": "https://www.nature.com/articles/s42003-021-01932-6"
+  },
+  {
+    "publication_id": "doi-10-1038-s43856-025-01335-2",
+    "citation": "Eriksson D, Aranda-Guillen M, Ishii N, et al. Autoantibody repertoire analysis in paraneoplastic pemphigus reveals novel targets linked to mucocutaneous blistering and bronchiolitis obliterans. Communications Medicine. 2026;6:74. doi:10.1038/s43856-025-01335-2.",
+    "doi": "10.1038/s43856-025-01335-2",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41519944/",
+    "publisher_link": "https://www.nature.com/articles/s43856-025-01335-2"
+  },
+  {
+    "publication_id": "doi-10-1038-s44161-024-00525-w",
+    "citation": "Fleischer, Sharon, et al. “An engineered human cardiac tissue model reveals contributions of systemic lupus erythematosus autoantibodies to myocardial injury.” Nature Cardiovascular Research, vol. 3, no. 9, September 2024, pp. 1123–1139. https://doi.org/10.1038/s44161-024-00525-w.",
+    "doi": "10.1038/s44161-024-00525-w",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/39195859/",
+    "publisher_link": "https://www.nature.com/articles/s44161-024-00525-w"
+  },
+  {
     "publication_id": "doi-10-1038-srep03311",
     "citation": "Mias, George I., et al. “Specific Plasma Autoantibody Reactivity in Myelodysplastic Syndromes.” Scientific Reports, vol. 3, no. 1, Nov. 2013, p. 3311. DOI.org (Crossref), https://doi.org/10.1038/srep03311.",
     "doi": "10.1038/srep03311",
@@ -511,6 +658,13 @@
     "publisher_link": "https://www.nature.com/articles/srep27623"
   },
   {
+    "publication_id": "doi-10-1056-nejmc2607434",
+    "citation": "Hetemäki I, Wang C, Wu R, et al. Interferon-γ Underlying Thymoma-Associated Immune Dysregulation. N Engl J Med. 2026;395(19):1960–1963. doi:10.1056/NEJMc2607434.",
+    "doi": "10.1056/NEJMc2607434",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/43013824/",
+    "publisher_link": "https://www.nejm.org/doi/10.1056/NEJMc2607434"
+  },
+  {
     "publication_id": "doi-10-1073-pnas-0502178102",
     "citation": "Mor, Gil, et al. “Serum Protein Markers for Early Detection of Ovarian Cancer.” Proceedings of the National Academy of Sciences of the United States of America, vol. 102, no. 21, May 2005, pp. 7677–82. PubMed, https://doi.org/10.1073/pnas.0502178102.",
     "doi": "10.1073/pnas.0502178102",
@@ -530,6 +684,13 @@
     "doi": "10.1073/pnas.0806310105",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/19028871/",
     "publisher_link": "https://www.pnas.org/doi/full/10.1073/pnas.0806310105"
+  },
+  {
+    "publication_id": "doi-10-1073-pnas-0900563106",
+    "citation": "Li L, Wadia P, Chen R, Kambham N, Naesens M, Sigdel TK, Miklos DB, Sarwal MM, Butte AJ. Identifying compartment-specific non-HLA targets after renal transplantation by integrating transcriptome and “antibodyome” measures. Proc Natl Acad Sci U S A. 2009;106(11):4148–4153. doi:10.1073/pnas.0900563106.",
+    "doi": "10.1073/pnas.0900563106",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/19251643/",
+    "publisher_link": "https://doi.org/10.1073/pnas.0900563106"
   },
   {
     "publication_id": "doi-10-1073-pnas-0914213107",
@@ -672,6 +833,13 @@
     "publisher_link": "https://academic.oup.com/rheumatology/article/59/6/1416/5695785?login=false"
   },
   {
+    "publication_id": "doi-10-1097-tp-0b013e3181bbbe4c",
+    "citation": "Li L, Chen A, Chaudhuri A, Kambham N, Sigdel T, Chen R, Sarwal MM. Compartmental localization and clinical relevance of MICA antibodies after renal transplantation. Transplantation. 2010;89(3):312-319. doi:10.1097/TP.0b013e3181bbbe4c.",
+    "doi": "10.1097/TP.0b013e3181bbbe4c",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/20145522/",
+    "publisher_link": "https://doi.org/10.1097/TP.0b013e3181bbbe4c"
+  },
+  {
     "publication_id": "doi-10-1101-2023-12-19-23300188",
     "citation": "https://doi.org/10.1101/2023.12.19.23300188",
     "doi": "10.1101/2023.12.19.23300188",
@@ -721,6 +889,13 @@
     "publisher_link": "https://onlinelibrary.wiley.com/doi/10.1111/sji.12864"
   },
   {
+    "publication_id": "doi-10-1126-sciadv-aea4262",
+    "citation": "Zhu, Xingxing, et al. “Inflammatory arthritis irAE may represent a unique autoimmune disease primarily driven by T cells but likely not autoantibodies.” Science Advances, vol. 12, no. 14, April 2026, article eaea4262. https://doi.org/10.1126/sciadv.aea4262.",
+    "doi": "10.1126/sciadv.aea4262",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41920990/",
+    "publisher_link": "https://doi.org/10.1126/sciadv.aea4262"
+  },
+  {
     "publication_id": "doi-10-1126-science-adh4059",
     "citation": "Materna, Marie, et al. “The Immunopathological Landscape of Human Pre-TCRα Deficiency: From Rare to Common Variants.” Science (New York, N.Y.), vol. 383, no. 6686, Mar. 2024, p. eadh4059. PubMed, https://doi.org/10.1126/science.adh4059.",
     "doi": "10.1126/science.adh4059",
@@ -756,6 +931,27 @@
     "publisher_link": "https://doi.org/10.1126/scitranslmed.aaa9186"
   },
   {
+    "publication_id": "doi-10-1126-scitranslmed-add8469",
+    "citation": "Lastwika KJ, Kunihiro A, Solan JL, Zhang Y, Taverne LR, Shelley D, et al. Posttranslational modifications induce autoantibodies with risk prediction capability in patients with small cell lung cancer. Science Translational Medicine. 2023;15(678):eadd8469. doi:10.1126/scitranslmed.add8469. PMID:36630482.",
+    "doi": "10.1126/scitranslmed.add8469",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/36630482/",
+    "publisher_link": "https://www.science.org/doi/10.1126/scitranslmed.add8469"
+  },
+  {
+    "publication_id": "doi-10-1126-scitranslmed-adl3758",
+    "citation": "Pluvinage, J. V., Ngo, T., Fouassier, C., et al. Transcobalamin receptor antibodies in autoimmune vitamin B12 central deficiency. Science Translational Medicine 16(753), eadl3758 (2024). https://doi.org/10.1126/scitranslmed.adl3758",
+    "doi": "10.1126/scitranslmed.adl3758",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/38924428/",
+    "publisher_link": "https://doi.org/10.1126/scitranslmed.adl3758"
+  },
+  {
+    "publication_id": "doi-10-1126-scitranslmed-adv7928",
+    "citation": "Kim SS, Miyauchi S, Jones RN, et al. B cell subsets are associated with durable responses in distinct cancer types after immune checkpoint inhibition. Science Translational Medicine. 2026;18(873):eadv7928. doi:10.1126/scitranslmed.adv7928.",
+    "doi": "10.1126/scitranslmed.adv7928",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42950020/",
+    "publisher_link": "https://www.science.org/doi/10.1126/scitranslmed.adv7928"
+  },
+  {
     "publication_id": "doi-10-1136-annrheumdis-2011-200413",
     "citation": "Baerlecken, N. T., et al. “Association of Ferritin Autoantibodies with Giant Cell Arteritis/Polymyalgia Rheumatica.” Annals of the Rheumatic Diseases, vol. 71, no. 6, June 2012, pp. 943–47. DOI.org (Crossref), https://doi.org/10.1136/annrheumdis-2011-200413.",
     "doi": "10.1136/annrheumdis-2011-200413",
@@ -789,6 +985,20 @@
     "doi": "10.1155/2014/512540",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/24822225/",
     "publisher_link": "https://onlinelibrary.wiley.com/doi/10.1155/2014/512540"
+  },
+  {
+    "publication_id": "doi-10-1158-0008-5472-can-09-2303",
+    "citation": "Biernacki MA, Marina O, Zhang W, et al. Efficacious immune therapy in chronic myelogenous leukemia (CML) recognizes antigens that are expressed on CML progenitor cells. Cancer Research. 2010;70(3):906-915. doi:10.1158/0008-5472.CAN-09-2303.",
+    "doi": "10.1158/0008-5472.CAN-09-2303",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/20103624/",
+    "publisher_link": "https://doi.org/10.1158/0008-5472.CAN-09-2303"
+  },
+  {
+    "publication_id": "doi-10-1158-0008-5472-can-09-3143",
+    "citation": "Marina O, Hainz U, Biernacki MA, et al. Serologic markers of effective tumor immunity against chronic lymphocytic leukemia include nonmutated B-cell antigens. Cancer Research. 2010;70(4):1344-1355. doi:10.1158/0008-5472.CAN-09-3143.",
+    "doi": "10.1158/0008-5472.CAN-09-3143",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/20124481/",
+    "publisher_link": "https://doi.org/10.1158/0008-5472.CAN-09-3143"
   },
   {
     "publication_id": "doi-10-1158-0008-5472-can-15-3189",
@@ -868,6 +1078,13 @@
     "publisher_link": "https://insight.jci.org/articles/view/176556"
   },
   {
+    "publication_id": "doi-10-1172-jci-insight-207122",
+    "citation": "Chakravarty, Debanjana, et al. “Autoantibody landscapes in Long COVID with neurological symptoms show heterogeneity without a shared disease signature.” JCI Insight, published online September 29, 2026, article e207122. https://doi.org/10.1172/jci.insight.207122.",
+    "doi": "10.1172/jci.insight.207122",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42809339/",
+    "publisher_link": "https://insight.jci.org/articles/view/207122"
+  },
+  {
     "publication_id": "doi-10-1172-jci151520",
     "citation": "Porritt, Rebecca A., et al. “The Autoimmune Signature of Hyperinflammatory Multisystem Inflammatory Syndrome in Children.” The Journal of Clinical Investigation, vol. 131, no. 20, Oct. 2021, p. e151520. PubMed, https://doi.org/10.1172/JCI151520.",
     "doi": "10.1172/JCI151520",
@@ -903,6 +1120,13 @@
     "publisher_link": "https://journals.sagepub.com/doi/10.1177/1358863X231224383"
   },
   {
+    "publication_id": "doi-10-1182-blood-2009-03-211375",
+    "citation": "Wadia PP, Coram M, Armstrong RJ, Mindrinos M, Butte AJ, Miklos DB. Antibodies specifically target AML antigen NuSAP1 after allogeneic bone marrow transplantation. Blood. 2010;115(10):2077–2087. doi:10.1182/blood-2009-03-211375.",
+    "doi": "10.1182/blood-2009-03-211375",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/20053754/",
+    "publisher_link": "https://doi.org/10.1182/blood-2009-03-211375"
+  },
+  {
     "publication_id": "doi-10-1186-1471-2172-15-23",
     "citation": "Williams, Stephanie, et al. “Diagnosis and Early Detection of CNS-SLE in MRL/Lpr Mice Using Peptide Microarrays.” BMC Immunology, vol. 15, no. 1, Dec. 2014, p. 23. DOI.org (Crossref), https://doi.org/10.1186/1471-2172-15-23.",
     "doi": "10.1186/1471-2172-15-23",
@@ -922,6 +1146,13 @@
     "doi": "10.1186/s12014-019-9242-4",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/31139026/",
     "publisher_link": "https://clinicalproteomicsjournal.biomedcentral.com/articles/10.1186/s12014-019-9242-4"
+  },
+  {
+    "publication_id": "doi-10-1186-s12885-024-12019-w",
+    "citation": "Wang Y, Ouyang S, Liu M, et al. Humoral immune response to tumor-associated antigen Ubiquilin 1 (UBQLN1) and its tumor-promoting potential in lung cancer. BMC Cancer. 2024;24:283. doi:10.1186/s12885-024-12019-w.",
+    "doi": "10.1186/s12885-024-12019-w",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/38431566/",
+    "publisher_link": "https://link.springer.com/article/10.1186/s12885-024-12019-w"
   },
   {
     "publication_id": "doi-10-1186-s12935-023-03107-1",
@@ -992,6 +1223,13 @@
     "doi": "10.1212/NXI.0000000000200374",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/39933126/",
     "publisher_link": "https://www.neurology.org/doi/full/10.1212/NXI.0000000000200374"
+  },
+  {
+    "publication_id": "doi-10-1212-wnl-0000000000006035",
+    "citation": "Berridge G, Menassa DA, Moloney T, et al. Glutamate receptor δ2 serum antibodies in pediatric opsoclonus myoclonus ataxia syndrome. Neurology. 2018;91(8):e714–e723. doi:10.1212/WNL.0000000000006035.",
+    "doi": "10.1212/WNL.0000000000006035",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/30045961/",
+    "publisher_link": "https://doi.org/10.1212/WNL.0000000000006035"
   },
   {
     "publication_id": "doi-10-1371-journal-pone-0023112",
@@ -1099,6 +1337,13 @@
     "publisher_link": "https://doi.org/10.21037/tlcr-20-727"
   },
   {
+    "publication_id": "doi-10-2139-ssrn-7085282",
+    "citation": "Armstrong D, Johansen E, Hu S, Hulett T, Zhang Y, Fitzpatrick AL, Li CI, Houghton AM, Lampe PD, Lastwika KJ. Citrullination of the Human Proteome Array Reveals Autoantibody Neoepitopes in SCLC. SSRN [Preprint]. Posted 10 July 2026. doi:10.2139/ssrn.7085282.",
+    "doi": "10.2139/ssrn.7085282",
+    "pubmed_link": null,
+    "publisher_link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7085282"
+  },
+  {
     "publication_id": "doi-10-2147-copd-s235903",
     "citation": "Ma, Aiping, et al. “Serum Levels of Autoantibodies Against Extracellular Antigens and Neutrophil Granule Proteins Increase in Patients with COPD Compared to Non-COPD Smokers.” International Journal of Chronic Obstructive Pulmonary Disease, vol. 15, Jan. 2020, pp. 189–200. www.dovepress.com, https://doi.org/10.2147/COPD.S235903.",
     "doi": "10.2147/COPD.S235903",
@@ -1155,6 +1400,34 @@
     "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2022.930074"
   },
   {
+    "publication_id": "doi-10-3389-fimmu-2023-1124910",
+    "citation": "Favor, Olivia K., et al. “Lipidome modulation by dietary omega-3 polyunsaturated fatty acid supplementation or selective soluble epoxide hydrolase inhibition suppresses rough LPS-accelerated glomerulonephritis in lupus-prone mice.” Frontiers in Immunology, vol. 14, 2023, article 1124910. https://doi.org/10.3389/fimmu.2023.1124910.",
+    "doi": "10.3389/fimmu.2023.1124910",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/36875087/",
+    "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1124910/full"
+  },
+  {
+    "publication_id": "doi-10-3389-fimmu-2023-1151422",
+    "citation": "Yadav, Ruchi, et al. “Cystic fibrosis autoantibody signatures associate with Staphylococcus aureus lung infection or cystic fibrosis-related diabetes.” Frontiers in Immunology, vol. 14, 11 September 2023, article 1151422. https://doi.org/10.3389/fimmu.2023.1151422.",
+    "doi": "10.3389/fimmu.2023.1151422",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/37767091/",
+    "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1151422/full"
+  },
+  {
+    "publication_id": "doi-10-3389-fimmu-2023-1156350",
+    "citation": "Feng X, Tong W, Li J, Xu Y, Zhu S, Xu W. Diagnostic value of anti-Kaiso autoantibody in axial spondyloarthritis. Frontiers in Immunology. 2023;14:1156350. doi:10.3389/fimmu.2023.1156350.",
+    "doi": "10.3389/fimmu.2023.1156350",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/37063878/",
+    "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1156350/full"
+  },
+  {
+    "publication_id": "doi-10-3389-fimmu-2024-1275265",
+    "citation": "Chauhan, Preeti S., et al. “Dietary docosahexaenoic acid supplementation inhibits acute pulmonary transcriptional and autoantibody responses to a single crystalline silica exposure in lupus-prone mice.” Frontiers in Immunology, vol. 15, 2024, article 1275265. https://doi.org/10.3389/fimmu.2024.1275265.",
+    "doi": "10.3389/fimmu.2024.1275265",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/38361937/",
+    "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1275265/full"
+  },
+  {
     "publication_id": "doi-10-3389-fimmu-2024-1516330",
     "citation": "Singh Kakan, Shruti, et al. “Serum and Tear Autoantibodies from NOD and NOR Mice as Potential Diagnostic Indicators of Local and Systemic Inflammation in Sjögren’s Disease.” Frontiers in Immunology, vol. 15, Jan. 2025, p. 1516330. DOI.org (Crossref), https://doi.org/10.3389/fimmu.2024.1516330.",
     "doi": "10.3389/fimmu.2024.1516330",
@@ -1169,11 +1442,25 @@
     "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1528465/full"
   },
   {
+    "publication_id": "doi-10-3389-fimmu-2025-1538071",
+    "citation": "Ye Y, Huang Y, Pan J. Exploration of the diagnostic and prognostic roles of decreased autoantibodies in lung cancer. Frontiers in Immunology. 2025;16:1538071. doi:10.3389/fimmu.2025.1538071.",
+    "doi": "10.3389/fimmu.2025.1538071",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/39949782/",
+    "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1538071/full"
+  },
+  {
     "publication_id": "doi-10-3389-fimmu-2026-1832833",
     "citation": "Yin, Xihui, et al. “Interferon-λ-Neutralizing Autoantibodies and Common Autoimmune Disease Autoantibodies in Pediatric Acute-Onset Neuropsychiatric Syndrome.” Frontiers in Immunology, vol. 17, July 2026, p. 1832833. DOI.org (Crossref), https://doi.org/10.3389/fimmu.2026.1832833.",
     "doi": "10.3389/fimmu.2026.1832833",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42539523/",
     "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1832833/full"
+  },
+  {
+    "publication_id": "doi-10-3389-fimmu-2026-1911932",
+    "citation": "Serguienko A, Sharma J, Shakya R, Cheng Munthe-Kaas M, Boye K, Myklebost O. Pathogenic autoantibodies targeting DNA repair proteins are shared by cancer patients and healthy children later diagnosed with cancer. Frontiers in Immunology. 2026;17:1911932. doi:10.3389/fimmu.2026.1911932.",
+    "doi": "10.3389/fimmu.2026.1911932",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42953060/",
+    "publisher_link": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1911932/full"
   },
   {
     "publication_id": "doi-10-3389-fonc-2020-01081",
@@ -1232,6 +1519,13 @@
     "publisher_link": "https://www.mdpi.com/2072-6694/15/8/2259"
   },
   {
+    "publication_id": "doi-10-3390-cells15050401",
+    "citation": "Moreira ALB, Machado NR, Borges JVS, do Nascimento LA, Fagundes BO, Cilento NE, França CN, Sato MN, de Oliveira MG, Victor JR. SARS-CoV-2-Induced IgG Repertoires Shape Gamma-Delta T Cell Responses: Evidence for Direct IgG-Membrane Interaction According to Disease Severity. Cells. 2026;15(5):401. doi:10.3390/cells15050401.",
+    "doi": "10.3390/cells15050401",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/41827835/",
+    "publisher_link": "https://www.mdpi.com/2073-4409/15/5/401"
+  },
+  {
     "publication_id": "doi-10-3390-ijms222011220",
     "citation": "Da Gama Duarte, Jessica, et al. “Identification of Tumor Antigens in Ovarian Cancers Using Local and Circulating Tumor-Specific Antibodies.” International Journal of Molecular Sciences, vol. 22, no. 20, Oct. 2021, p. 11220. PubMed, https://doi.org/10.3390/ijms222011220.",
     "doi": "10.3390/ijms222011220",
@@ -1281,6 +1575,13 @@
     "publisher_link": "https://academic.oup.com/jimmunol/article-abstract/186/7/4396/7990187"
   },
   {
+    "publication_id": "doi-10-4049-jimmunol-1201529",
+    "citation": "Kwek SS, Dao V, Roy R, Hou Y, Alajajian D, Simko JP, Small EJ, Fong L. Diversity of antigen-specific responses induced in vivo with CTLA-4 blockade in prostate cancer patients. J Immunol. 2012;189(7):3759-3766. doi:10.4049/jimmunol.1201529.",
+    "doi": "10.4049/jimmunol.1201529",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/22956585/",
+    "publisher_link": "https://doi.org/10.4049/jimmunol.1201529"
+  },
+  {
     "publication_id": "doi-10-4049-jimmunol-1303098",
     "citation": "Harz, Christian, et al. “Secretion and Immunogenicity of the Meningioma-Associated Antigen TXNDC16.” The Journal of Immunology, vol. 193, no. 6, Sept. 2014, pp. 3146–54. DOI.org (Crossref), https://doi.org/10.4049/jimmunol.1303098.",
     "doi": "10.4049/jimmunol.1303098",
@@ -1309,6 +1610,13 @@
     "publisher_link": "https://academic.oup.com/jimmunol/article-abstract/207/1/90/7944433"
   },
   {
+    "publication_id": "doi-10-4049-jimmunol-204-supp-218-20",
+    "citation": "Longobardi, Sherri, Constantin Georgescu, Christina Lawrence, Charmaine Moya, Jonathan Wren, Judith A. James, Kathy L. Sivils, and A. Darise Farris. “Novel Shared Antibody Specificities in Anti-Ro/La Antibody Negative Sjögren’s Syndrome.” The Journal of Immunology 204, no. 1_Supplement (May 2020): 218.20. https://doi.org/10.4049/jimmunol.204.Supp.218.20.",
+    "doi": "10.4049/jimmunol.204.Supp.218.20",
+    "pubmed_link": null,
+    "publisher_link": "https://academic.oup.com/jimmunol/article-abstract/204/1_Supplement/218.20/7949351"
+  },
+  {
     "publication_id": "doi-10-4137-bmi-s28209",
     "citation": "Furukawa, Hiroshi, et al. “Autoantibody Profiles in Collagen Disease Patients with Interstitial Lung Disease (ILD): Antibodies to Major Histocompatibility Complex Class l-Related Chain a (MICA) as Markers of ILD.” Biomarker Insights, vol. 10, Jan. 2015, p. BMI.S28209. DOI.org (Crossref), https://doi.org/10.4137/BMI.S28209.",
     "doi": "10.4137/BMI.S28209",
@@ -1316,11 +1624,39 @@
     "publisher_link": "https://journals.sagepub.com/doi/10.4137/BMI.S28209"
   },
   {
+    "publication_id": "doi-10-64898-2026-05-11-724168",
+    "citation": "Esparza TJ, Lee NF, Pekar M, Khil PP, Bartley CM. Antibody Profiles in Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections. bioRxiv [Preprint]. 2026 May 14:2026.05.11.724168. doi:10.64898/2026.05.11.724168. PMID:42182424.",
+    "doi": "10.64898/2026.05.11.724168",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42182424/",
+    "publisher_link": "https://www.biorxiv.org/content/10.64898/2026.05.11.724168v1.full"
+  },
+  {
     "publication_id": "doi-10-64898-2026-05-12-724341",
     "citation": "Newen, Anna M., et al. “Distributed Clonal Deletion Prevents Autoimmune Disease Progression.” 16 May 2026. Immunology, https://doi.org/10.64898/2026.05.12.724341.",
     "doi": "10.64898/2026.05.12.724341",
     "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42182255/",
     "publisher_link": "https://www.biorxiv.org/content/10.64898/2026.05.12.724341v1"
+  },
+  {
+    "publication_id": "doi-10-64898-2026-05-19-724137",
+    "citation": "McMahan ZH, Puttapaka S, Hulett T, Shah AA, Faheem K, Hu S, Sonmez G, Ramos P, Kulkarni S. Proteome-wide serology reveals immune-defined subtypes of gastrointestinal disease in systemic sclerosis. bioRxiv [Preprint]. 2026 May 21:2026.05.19.724137. doi:10.64898/2026.05.19.724137. PMID:42239272.",
+    "doi": "10.64898/2026.05.19.724137",
+    "pubmed_link": "https://pubmed.ncbi.nlm.nih.gov/42239272/",
+    "publisher_link": "https://www.biorxiv.org/content/10.64898/2026.05.19.724137v1"
+  },
+  {
+    "publication_id": "doi-10-64898-2026-07-24-740518",
+    "citation": "Galbavy W, Kim H, Klotz B, Malbec M, Tasker C, Devlin JC, et al. Multiomics profiling of APECED peripheral blood highlights compositional increases in alternatively activated B cell subsets. bioRxiv [Preprint]. Posted July 27, 2026. doi:10.64898/2026.07.24.740518.",
+    "doi": "10.64898/2026.07.24.740518",
+    "pubmed_link": null,
+    "publisher_link": "https://www.biorxiv.org/content/10.64898/2026.07.24.740518v1"
+  },
+  {
+    "publication_id": "doi-10-64898-2026-08-27-747460",
+    "citation": "Gelmetti M, Tomas IM, Ragazzini R, et al. Thymic keratin 76 shapes skin-specific central tolerance. bioRxiv [preprint]. 2026. doi:10.64898/2026.08.27.747460.",
+    "doi": "10.64898/2026.08.27.747460",
+    "pubmed_link": null,
+    "publisher_link": "https://www.biorxiv.org/content/10.64898/2026.08.27.747460v1.full"
   },
   {
     "publication_id": "doi-10-7554-elife-55053",

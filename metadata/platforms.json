@@ -130,6 +130,11 @@
     "technology": null
   },
   {
+    "platform_id": "genecopoeia-omicsarray-systemic-autoimmune-associated-antigen-array-pa001",
+    "name": "GeneCopoeia OmicsArray Systemic Autoimmune-associated Antigen Array (PA001)",
+    "technology": null
+  },
+  {
     "platform_id": "giant-magnetoresistive-biosensor-microarray",
     "name": "giant magnetoresistive biosensor microarray",
     "technology": null
@@ -172,6 +177,11 @@
   {
     "platform_id": "huprot-human-proteome-microarray",
     "name": "HuProt™ Human Proteome Microarray",
+    "technology": null
+  },
+  {
+    "platform_id": "huprot-human-proteome-microarray-v1",
+    "name": "HuProt™ Human Proteome Microarray v1",
     "technology": null
   },
   {
@@ -305,6 +315,11 @@
     "technology": null
   },
   {
+    "platform_id": "lampe-lab-custom-antibody-array",
+    "name": "Lampe Lab Custom Antibody Array",
+    "technology": null
+  },
+  {
     "platform_id": "lampe-lab-custom-antibody-array-sa10",
     "name": "Lampe Lab Custom Antibody Array [SA10]",
     "technology": null
@@ -405,6 +420,11 @@
     "technology": null
   },
   {
+    "platform_id": "oxford-gene-technology-discovery-array-v3-0",
+    "name": "Oxford Gene Technology Discovery Array v3.0",
+    "technology": "Protein microarray"
+  },
+  {
     "platform_id": "pepperchip-autoimmunity-microarray",
     "name": "PEPperCHIP Autoimmunity Microarray",
     "technology": null
@@ -502,6 +522,11 @@
   {
     "platform_id": "recombinant-protein-array",
     "name": "recombinant protein array",
+    "technology": null
+  },
+  {
+    "platform_id": "sara-flitrx-peptide-display",
+    "name": "Serum Antibody Repertoire Analysis with E. coli FliTrx peptide display",
     "technology": null
   },
   {
