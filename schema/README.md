@@ -17,6 +17,29 @@ Five entities, each a JSON Schema (draft 2020-12) file in this folder:
 - **`platforms[].platform_id` and `publication_id` are references, not embedded objects**, so editing a citation is a one-line diff in `publications.json` instead of a repeated edit across every dataset that cites it.
 - **Protein/feature count lives on `dataset.platforms[].n_proteins_reported`, not on the shared `platform` entity.** Converting the legacy spreadsheet surfaced ~65 cases where the same named platform (e.g. "HuProt Human Proteome Microarray") reported a different protein count per paper (17000 to 23059 for nominally the same array) — it reflects what that study analyzed/QC'd, not a fixed spec of the platform. Storing it per-dataset avoids fabricating a single "correct" number.
 - **Sample counts are per platform as well as per record.** The legacy GEO records set `total_sample_n` to the number of GSMs, which summed every platform in the series. The same 30 sera on two arrays became 60, and sequencing or cytokine samples were counted as antibody profiles. A record with a small HuProt discovery phase and a large custom-array validation phase therefore looked like a large HuProt study. `platforms[].n_samples` gives the count per platform. `total_sample_n` counts distinct antibody-profiled samples, and the validator checks that it lies between the largest platform count and their sum.
+- **A platform is one physical array, grouped by `family` and `version`.** The legacy data mixed three problems:
+  - Composite entries listed several arrays as one, e.g. the 5 NAPPA tag arrays, each its own GEO GPL.
+  - The same array appeared under different spellings, e.g. `huprot-v-3-1` and `huprot-human-proteome-microarray-v3-1`.
+  - `technology` was empty.
+
+  Composites are split, and spelling duplicates are merged into one id. `family` (e.g. `huprot`) makes "any HuProt version" a single filter. `technology` is an enum. `measures_antibodies: false` marks cytokine panels and sequencing deposited alongside antibody data; the validator leaves them out when checking `total_sample_n` against `platforms[].n_samples`.
+- **Every condition group has a role and, where one exists, a MONDO id.** `conditions[].role` separates cases from healthy, disease, experimental and technical controls. Without it, nobody could filter for "studies with a disease-control arm", and assay controls such as `negative control` looked like study groups. `mondo_id` is set only on an exact label/synonym match in MONDO, or a mapping a curator verified. Subgroups and phenotypes without an exact term stay `null` rather than being forced onto a broader disease.
+- **`study_design` is derived, not free text.** The group-structure tags (`case_control`, `disease_control`, `case_only`, `healthy_cohort`) follow from `conditions[].role`. `longitudinal`, `intervention` and `continuous_outcome` need reading the study, so they are set by a curator. They answer the question a validation search starts with: is there a paired, longitudinal or disease-controlled cohort for this condition?
+- **`sample_tissue` is a controlled vocabulary.** The legacy spreadsheet used `Plasma/Serum` for 252 records. Serum and plasma behave differently in antibody assays, so the bucket was split by what each source states. `Serum or plasma (unspecified)` is kept only where the source does not say. UBERON ids:
+
+  | Term | UBERON |
+  |---|---|
+  | Serum | UBERON:0001977 |
+  | Plasma | UBERON:0001969 |
+  | Cerebrospinal fluid | UBERON:0001359 |
+  | Tear fluid | UBERON:0001827 |
+  | Saliva | UBERON:0001836 |
+  | Umbilical cord blood | UBERON:0012168 |
+  | Peritoneal fluid | UBERON:0001268 |
+  | Brain tissue | UBERON:0000955 |
+  | Liver tissue | UBERON:0002107 |
+  | Bronchoalveolar lavage fluid, Cell culture supernatant, Serum or plasma (unspecified) | — |
+- **`available_metadata` has canonical terms for the variables people filter on.** About 40 core variables (age, sex, race/ethnicity, body mass index, smoking, disease stage, treatment, time point, subject identifier, ...) were spread across 5 to 12 spellings each. Their canonical names and known synonyms live in `scripts/atlas_common.METADATA_SYNONYMS`. `add_candidate.py` normalizes new records automatically, and `validate_metadata.py` rejects a listed synonym. Study-specific variables (`Brain pH`, `PD-L1 status`) keep the source's wording.
 - **Everything nullable is explicit** (`["string", "null"]` etc.) rather than just omitting the property, so a JSON Schema validator can still catch typos in optional field names (`additionalProperties: false` throughout).
 - **`link_status.likely_bot_blocked` is separate from `reachable`.** The first real run of the scheduled checker flagged 76 links as unreachable; 70 turned out to be ACS/Wiley/ScienceDirect/etc. returning 403 to a non-browser User-Agent, not dead links. `reachable` still reflects the raw HTTP signal (kept simple and unambiguous); `likely_bot_blocked` (true when `http_status` is 403 or 429) lets consumers filter those out of "links that might actually need attention" without losing the raw data. It's optional and absent on entries logged before this field existed — a missing value must not be read as "confirmed not blocked".
 

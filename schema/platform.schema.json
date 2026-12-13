@@ -4,7 +4,7 @@
   "title": "Platform",
   "description": "An assay platform (protein/antigen array, etc.) referenced by one or more dataset records. Normalized out of dataset.schema.json since many datasets reuse the same platform. Deliberately has no protein/feature count: the legacy data showed that count is reported per-study (varies with QC, version, subset analyzed), not a fixed platform attribute, so it lives on dataset.platforms[].n_proteins_reported instead.",
   "type": "object",
-  "required": ["platform_id", "name"],
+  "required": ["platform_id", "name", "technology", "measures_antibodies"],
   "properties": {
     "platform_id": {
       "type": "string",
@@ -14,9 +14,26 @@
       "type": "string",
       "description": "Platform name as reported in the source (e.g. 'HuProt Human Proteome Microarray')."
     },
+    "family": {
+      "type": ["string", "null"],
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Product line shared across versions and spellings (e.g. 'huprot', 'protoarray', 'nappa', 'phip-seq'), so 'any HuProt' is one filter. null for one-off platforms."
+    },
+    "version": {
+      "type": ["string", "null"],
+      "description": "Version or variant label as named by the source (e.g. '3.1', 'GST2', 'prototype'). null when the source names none."
+    },
     "technology": {
       "type": ["string", "null"],
-      "description": "Free-text technology family, e.g. 'planar protein microarray', 'bead-based array'. Optional — leave null rather than guessing."
+      "enum": [
+        "protein_microarray", "in_situ_protein_array", "peptide_microarray", "bead_array", "phage_display",
+        "bacterial_display", "antibody_capture_array", "immunoassay", "biosensor", "mass_spectrometry", "sequencing", null
+      ],
+      "description": "Assay technology. protein_microarray = printed proteins/antigens on a planar surface; in_situ_protein_array = NAPPA (proteins expressed on the slide); antibody_capture_array = printed antibodies capture native proteins. null when the source names no technology."
+    },
+    "measures_antibodies": {
+      "type": "boolean",
+      "description": "false for assays deposited alongside antibody data that measure something else (cytokine panels, sequencing). Their samples do not count toward dataset total_sample_n."
     }
   },
   "additionalProperties": false

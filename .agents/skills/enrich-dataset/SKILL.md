@@ -50,7 +50,22 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
 2. **Research the fields**, per `schema/dataset.schema.json`:
    - `title`, `summary`, `organism`, `sample_tissue`, `ig_type`, `country`,
      `available_metadata` — as reported by the source.
-   - `conditions`: array of `{name, n}`. Only pair a name with a count you
+   - `available_metadata`: use the canonical term from
+     `scripts/atlas_common.METADATA_SYNONYMS` when one exists (`sex`, not
+     `gender`; `race/ethnicity`, not `race`). `add_candidate.py` maps
+     known synonyms automatically.
+   - `sample_tissue` uses the enum in the schema. Say `Serum` or `Plasma`
+     only if the source does; otherwise `Serum or plasma (unspecified)`.
+   - `conditions`: one entry per group (never a comma-joined list), each
+     `{name, n, role, mondo_id}`. `role` is `case`, `healthy_control`,
+     `disease_control`, `experimental_control`, `technical_control`, or
+     `null` for a mixed group. Set `mondo_id` only for human case/disease
+     groups with an exact MONDO label or synonym (check in EBI OLS);
+     otherwise `null`.
+   - `study_design`: derive the group-structure tags from the roles (see
+     the schema description), and add `longitudinal`, `intervention`, or
+     `continuous_outcome` only when the methods describe that design.
+   - Group counts: only pair a name with a count you
      can actually justify from the source — if group labels and per-group
      counts can't be reconciled (multi-cohort papers are common here), set
      `n: null` for the affected entries and say why in
@@ -70,7 +85,12 @@ review rather than implying that the seed exists in `metadata/seeds.json`.
      platform, so never look up "the" spec of a platform and reuse it.
      Check `metadata/platforms.json` for an existing `platform_id` matching
      the platform name (use `scripts/atlas_common.make_platform_id`)
-     before treating it as new.
+     before treating it as new; match on `family` + `version` too, since
+     the same array is often spelled differently. One entry per physical
+     array: if a study ran several arrays (e.g. NAPPA GST1–GST4 + FLAG),
+     list each as its own platform. New platforms need `family`,
+     `version`, `technology` and `measures_antibodies`
+     (see `schema/platform.schema.json`).
    - `source_ids`: `geo_id` / `arrayexpress_id` / `other_accessions` as
      applicable. `geo_id` is the GSE accession (never the numeric GEO UID
      `200xxxxxx`); `arrayexpress_id` is `E-XXXX-N`. Everything else

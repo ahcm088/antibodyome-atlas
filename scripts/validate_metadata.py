@@ -7,6 +7,8 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
+from atlas_common import METADATA_FUSED, METADATA_JUNK, METADATA_SYNONYMS
+
 ROOT = Path(__file__).resolve().parent.parent
 
 PAIRS = [
@@ -21,7 +23,9 @@ PAIRS = [
 def check_references(datasets, publications, platforms):
     pub_ids = {p["publication_id"] for p in publications}
     plat_ids = {p["platform_id"] for p in platforms}
+    antibody_plats = {p["platform_id"] for p in platforms if p.get("measures_antibodies", True)}
     atlas_ids = {d["atlas_id"] for d in datasets}
+    synonym_of = {s: canon for canon, syns in METADATA_SYNONYMS.items() for s in syns}
     errors = []
     for d in datasets:
         aid = d["atlas_id"]
@@ -33,7 +37,12 @@ def check_references(datasets, publications, platforms):
         for rel in d.get("related_atlas_ids", []):
             if rel not in atlas_ids:
                 errors.append(f"[{aid}] related_atlas_ids references unknown atlas_id {rel!r}")
-        per_platform = [p.get("n_samples") for p in d.get("platforms", [])]
+        for term in d.get("available_metadata", []):
+            if term in synonym_of:
+                errors.append(f"[{aid}] available_metadata {term!r}: use canonical term {synonym_of[term]!r}")
+            elif term in METADATA_JUNK or term in METADATA_FUSED:
+                errors.append(f"[{aid}] available_metadata {term!r} is not a variable name")
+        per_platform = [p.get("n_samples") for p in d.get("platforms", []) if p["platform_id"] in antibody_plats]
         total = d.get("total_sample_n")
         if total is not None and per_platform and all(isinstance(n, int) for n in per_platform):
             if not max(per_platform) <= total <= sum(per_platform):
