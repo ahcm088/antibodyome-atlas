@@ -1,9 +1,9 @@
 // Cohort finder page. State lives in the URL so any result can be shared or cited.
 import { html, render, useState, useEffect, useMemo } from "../vendor/htm-preact-3.1.1.module.js";
-import { findCohorts, queryLabel, groupMatcher, evaluate, antibodyPlatforms, largestPanel } from "./cohorts.js";
+import { findCohorts, queryLabel, groupMatcher, evaluate, antibodyPlatforms, largestPanel, NO_FAMILY } from "./cohorts.js";
 import { detectableD, detectableProportion } from "./power.js";
 import { csvCell } from "./catalog.js";
-import { REF, loadAtlas, readParams, writeParams, today, codeSnippet, downloadText, recordUrl } from "./data.js";
+import { REF, loadAtlas, readParams, writeParams, today, codeSnippet, downloadText, recordUrl, compareUrl, MAX_COMPARE } from "./data.js";
 import { DiseasePicker, CopyButton, Code } from "./ui.js";
 
 const DEFAULTS = { d: "", ctrl: "healthy", pol: "all", tis: [], fam: "", tech: "", avail: false, raw: false, cov: [], minc: 0, minh: 0, inc: [], exc: [], m: null, a: 0.05, pw: 0.8, p0: 0.02 };
@@ -108,7 +108,7 @@ function count(rows, fn) {
 
 function Filters({ ctx, s, set, rows, onReset }) {
   const tissues = count(rows, (d) => d.sample_tissue || []);
-  const families = count(rows, (d) => antibodyPlatforms(d, ctx).map((p) => p.info && p.info.family));
+  const families = count(rows, (d) => antibodyPlatforms(d, ctx).map((p) => p.info && (p.info.family || NO_FAMILY)));
   const techs = count(rows, (d) => antibodyPlatforms(d, ctx).map((p) => p.info && p.info.technology));
   const covs = count(rows, (d) => d.available_metadata || []);
   const shownCovs = [...covs.slice(0, 10), ...covs.slice(10).filter(([k]) => s.cov.includes(k))];
@@ -261,6 +261,8 @@ function Results({ ctx, res, s, set }) {
       <button class="btn" onClick=${() => downloadCsv(ctx, res, s)}>Download CSV</button>
       <button class="btn" aria-pressed=${code === "r"} onClick=${() => setCode(code === "r" ? null : "r")}>R</button>
       <button class="btn" aria-pressed=${code === "py"} onClick=${() => setCode(code === "py" ? null : "py")}>Python</button>
+      ${selected.length >= 2 && html`<a class="btn" href=${compareUrl([...selected].sort((a, b) => b.ev.caseN - a.ev.caseN).slice(0, MAX_COMPARE).map((r) => r.d.atlas_id))}
+        title=${selected.length > MAX_COMPARE ? `The ${MAX_COMPARE} records with most cases` : "Side by side, with pooling checks"}>Compare ${Math.min(selected.length, MAX_COMPARE)} counted</a>`}
     </div>
     ${code && html`<${Code} text=${snippet(code, ctx, selected, s)} />`}
     ${blocks.map((b) => html`

@@ -4,6 +4,8 @@
 
 const CASE_ROLES = new Set(["case", "disease_control", null]);
 const BRUTE_FORCE_MAX = 20;
+// Family filter value for custom arrays that belong to no platform family.
+export const NO_FAMILY = "__none__";
 
 export function prepare(datasets, platforms, mondo) {
   const platformById = new Map(platforms.map((p) => [p.platform_id, p]));
@@ -128,7 +130,7 @@ export function passes(d, ev, f, ctx) {
   if (f.organism && !(d.organism || []).includes(f.organism)) return false;
   if (f.tissues && f.tissues.length && !(d.sample_tissue || []).some((t) => f.tissues.includes(t))) return false;
   const plats = antibodyPlatforms(d, ctx);
-  if (f.family && !plats.some((p) => p.info && p.info.family === f.family)) return false;
+  if (f.family && !plats.some((p) => p.info && (p.info.family || NO_FAMILY) === f.family)) return false;
   if (f.technology && !plats.some((p) => p.info && p.info.technology === f.technology)) return false;
   const avail = d.curated_availability || {};
   if (f.available && avail.data_status !== "available") return false;
@@ -241,7 +243,7 @@ function warnings(d, ev, f, ctx, adj, selected) {
   if (probable.length && selected.has(d.atlas_id)) out.push({ key: "probable", text: "Probably shares specimens with " + probable.map((r) => r.atlas_id).join(", ") });
   if (f.family || f.technology) {
     const plats = antibodyPlatforms(d, ctx);
-    const on = plats.filter((p) => p.info && (!f.family || p.info.family === f.family) && (!f.technology || p.info.technology === f.technology));
+    const on = plats.filter((p) => p.info && (!f.family || (p.info.family || NO_FAMILY) === f.family) && (!f.technology || p.info.technology === f.technology));
     if (plats.length > on.length) {
       const n = on.every((p) => p.n_samples != null) ? on.reduce((s, p) => s + p.n_samples, 0) : null;
       out.push({ key: "split", text: n != null ? `Only ${n} of ${d.total_sample_n ?? "?"} samples on the chosen platform` : "Samples split across platforms; share on the chosen one unknown" });

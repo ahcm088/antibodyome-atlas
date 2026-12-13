@@ -3,7 +3,7 @@
 import { html, render, useState, useEffect, useMemo } from "../vendor/htm-preact-3.1.1.module.js";
 import { queryLabel, antibodyPlatforms, relationsOf } from "./cohorts.js";
 import { FACETS, filterRecords, facetCounts, sortRecords, toCsv, dois, overlapState, curationState } from "./catalog.js";
-import { REF, loadAtlas, readParams, writeParams, today, codeSnippet, downloadText, issueUrl, recordUrl } from "./data.js";
+import { REF, loadAtlas, readParams, writeParams, today, codeSnippet, downloadText, issueUrl, recordUrl, readBasket, writeBasket, compareUrl, MAX_COMPARE } from "./data.js";
 import { DiseasePicker, CopyButton, Code } from "./ui.js";
 
 const PAGE_SIZE = 25;
@@ -46,6 +46,11 @@ function App() {
 
 function Catalog({ ctx, s, set, jump, setJump }) {
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const [basket, setBasket] = useState(readBasket);
+  useEffect(() => writeBasket(basket), [basket]);
+  const updateBasket = (ids) => setBasket(ids);
+  // Functional update: several quick clicks must each see the previous one.
+  const toggleBasket = (id) => setBasket((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id].slice(0, MAX_COMPARE)));
   const filterKey = JSON.stringify(FACETS.map((f) => s[f.key]).concat([s.q, s.d]));
   const rows = useMemo(() => sortRecords(filterRecords(ctx, s), s.sort, s.dir), [ctx, filterKey, s.sort, s.dir]);
   const counts = useMemo(() => facetCounts(ctx, s), [ctx, filterKey]);
@@ -121,11 +126,12 @@ function Catalog({ ctx, s, set, jump, setJump }) {
                     <th class=${k === "n" ? "num" : ""} aria-sort=${s.sort === k ? (s.dir === 1 ? "ascending" : "descending") : "none"}>
                       <button class="sort" onClick=${() => set({ sort: k, dir: s.sort === k ? -s.dir : k === "n" ? -1 : 1 })}>
                         ${label}<span class="car">${s.sort === k ? (s.dir === 1 ? "▲" : "▼") : ""}</span></button></th>`)}
-                  <th>Type</th><th>Availability</th><th>Link</th>
+                  <th>Type</th><th>Availability</th><th>Link</th><th>Compare</th>
                 </tr></thead>
                 <tbody>
                   ${pageRows.map((d) => html`<${Row} key=${d.atlas_id} ctx=${ctx} d=${d} open=${s.id === d.atlas_id}
-                    onToggle=${() => set({ id: s.id === d.atlas_id ? "" : d.atlas_id, page })} openRecord=${openRecord} />`)}
+                    onToggle=${() => set({ id: s.id === d.atlas_id ? "" : d.atlas_id, page })} openRecord=${openRecord}
+                    picked=${basket.includes(d.atlas_id)} full=${basket.length >= MAX_COMPARE} onPick=${() => toggleBasket(d.atlas_id)} />`)}
                 </tbody>
               </table>
             </div>
@@ -136,7 +142,15 @@ function Catalog({ ctx, s, set, jump, setJump }) {
                 <button class="btn" disabled=${page === totalPages} onClick=${() => set({ page: page + 1 })}>Next →</button>
               </div>`}`}
       </main>
-    </div>`;
+    </div>
+    ${basket.length > 0 && html`
+      <div class="basket-bar" role="region" aria-label="Comparison selection">
+        <div class="wrap">
+          <span><strong>${basket.length}</strong> of ${MAX_COMPARE} selected for comparison: <span class="mono">${basket.join(", ")}</span></span>
+          <a class="btn primary" href=${compareUrl(basket)}>Compare →</a>
+          <button class="btn" onClick=${() => updateBasket([])}>Clear</button>
+        </div>
+      </div>`}`;
 }
 
 function Stats({ ctx }) {
@@ -195,7 +209,7 @@ function ResultsHead({ ctx, rows }) {
     ${code && html`<${Code} text=${codeSnippet(code, ids, dl, header)} />`}`;
 }
 
-function Row({ ctx, d, open, onToggle, openRecord }) {
+function Row({ ctx, d, open, onToggle, openRecord, picked, full, onPick }) {
   const [cls, label] = STATUS[(d.curated_availability || {}).data_status] || STATUS.unknown;
   const [hcls, hlabel] = linkHealth(ctx, d.atlas_id);
   const rels = relationsOf(d.atlas_id, ctx);
@@ -219,8 +233,12 @@ function Row({ ctx, d, open, onToggle, openRecord }) {
       <td>${d.record_type === "DATASET" ? "Dataset" : "Paper"}</td>
       <td><span class="dot-label"><span class=${"dot " + cls}></span>${label}</span></td>
       <td><span class="dot-label"><span class=${"dot " + hcls}></span>${hlabel}</span></td>
+      <td class="pick" onClick=${(e) => e.stopPropagation()}>
+        <input type="checkbox" checked=${picked} disabled=${!picked && full} onChange=${onPick}
+          aria-label=${`Compare ${d.atlas_id}`} title=${!picked && full ? `Up to ${MAX_COMPARE} records` : "Add to comparison"} />
+      </td>
     </tr>
-    ${open && html`<tr class="detail-row"><td colspan="8"><${Detail} ctx=${ctx} d=${d} rels=${rels} openRecord=${openRecord} /></td></tr>`}`;
+    ${open && html`<tr class="detail-row"><td colspan="9"><${Detail} ctx=${ctx} d=${d} rels=${rels} openRecord=${openRecord} /></td></tr>`}`;
 }
 
 function Detail({ ctx, d, rels, openRecord }) {

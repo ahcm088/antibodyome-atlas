@@ -129,7 +129,17 @@ Prefer browsing over code? [`docs/index.html`](docs/index.html), the **catalog**
 
 Filters cover sample type, platform, data access, required variables and minimum group sizes. The whole query lives in the URL, so a result can be shared or cited. `?ref=v1.0.0` pins a data release.
 
-All calculations run in the browser: `docs/js/catalog.js`, `docs/js/cohorts.js` and `docs/js/power.js`, tested in `tests/site/`. The page reads the JSON from `raw.githubusercontent.com`. Its only build-time input is `docs/data/mondo_terms.json`, the MONDO ancestors frozen by `scripts/build_site_data.py` so visitors never depend on an external API. Libraries are vendored in `docs/vendor/`, so there is no npm and no build step.
+All calculations run in the browser: `docs/js/catalog.js`, `cohorts.js`, `power.js`, `compare.js` and `landscape.js`, tested in `tests/site/`. The page reads the JSON from `raw.githubusercontent.com`. Its only build-time input is `docs/data/mondo_terms.json`, the MONDO ancestors frozen by `scripts/build_site_data.py` so visitors never depend on an external API. Libraries are vendored in `docs/vendor/`, so there is no npm and no build step.
+
+[`docs/landscape.html`](docs/landscape.html), the **landscape**, answers "where is the data?". It is a heatmap of diseases, or broad MONDO categories, against platform families. Each cell holds the independent cases the cohort finder would return, or the record count. Empty cells show the gaps, and a click opens that disease and platform in the cohort finder.
+
+[`docs/compare.html`](docs/compare.html) puts up to 6 records **side by side**, highlights the fields that differ, and lists the checks to make before pooling them:
+- shared specimens (blocking when confirmed);
+- organism, platform, sample type and isotype;
+- variables available in every record;
+- data access.
+
+Records are picked with the "Compare" boxes in the catalog, which this browser remembers, or with "Compare counted" in the cohort finder. `?ids=` makes a comparison shareable.
 
 Every record also has a **static page**, `records/AAB-000043.html`:
 - It is readable without JavaScript and is a permanent link you can cite.

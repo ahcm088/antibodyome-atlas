@@ -14,6 +14,9 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
 ## [Unreleased]
 
 ### Added
+- Site: landscape page, a heatmap of disease or MONDO category against platform family. Each cell holds independent cases or records and links into the cohort finder.
+- Site: comparison page for up to 6 records side by side, with pooling checks: shared specimens, organism, platform, sample type, isotype, common variables and data access. Records are picked from the catalog or the cohort finder.
+- Site: the cohort finder can select custom arrays without a platform family ("Other arrays").
 - Site: a static page per record (`records/AAB-xxxxxx.html`) with schema.org Dataset JSON-LD for DATASET records, a crawlable record list and `sitemap.xml`. These are built by `scripts/build_site.py` and deployed by the `pages.yml` workflow with a snapshot of `metadata/` from the same commit.
 - Site: the catalog is rebuilt as a faceted search, with:
   - a MONDO disease filter;
@@ -79,6 +82,7 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
   which no longer repeats the primary ids.
 
 ### Fixed
+- Platform `austrain-institution-of-technology-protein-array-642`: name typo fixed to "Austrian Institute of Technology Protein Array 642". The id is unchanged, since records reference it.
 - AAB-000002 (SLE superseries GSE69372): `total_sample_n` 1700 → 425. Its 1700 GSMs are 425 patients measured four times (IgG, IgM, C3, C4). The group sizes, previously null, are filled from the subseries, and the sample type changes from `Serum or plasma (unspecified)` to `Serum`, as stated by both subseries.
 - AAB-000003 ↔ AAB-000004: new `shared_samples` relation (confirmed). The IgM and IgG subseries are the same 425 patients. `detect_overlap.py` now compares sibling subseries with the analyte removed from sample titles; across all 111 GEO series, this pair is the only one it finds.
 - AAB-000075: `geo_id` pointed to a nonexistent series; now GSE236255.
