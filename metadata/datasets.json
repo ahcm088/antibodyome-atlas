@@ -3021,7 +3021,7 @@
     ],
     "platforms": [
       {
-        "platform_id": "invitrogen-protoarray-v4",
+        "platform_id": "invitrogen-protoarray-v4-0",
         "n_proteins_reported": 8268
       }
     ],
@@ -3960,7 +3960,7 @@
     "study_design": [
       "case_control"
     ],
-    "total_sample_n": 385,
+    "total_sample_n": 145,
     "available_metadata": [
       "sex",
       "array batch"
@@ -3970,8 +3970,34 @@
     ],
     "platforms": [
       {
-        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst1-nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst2-nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst3-nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst4-nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-flag-nucleic-acid-programmable-protein-arrays-nappa-serous-ovarian-discovery-array-validation-array",
-        "n_proteins_reported": 10247
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst1",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst2",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst3",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst4",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-flag",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-arrays-nappa-serous-ovarian-discovery-array-validation-array",
+        "n_proteins_reported": null,
+        "n_samples": 85
       }
     ],
     "source_ids": {
@@ -3993,7 +4019,8 @@
       "data_content": [
         "raw",
         "normalized"
-      ]
+      ],
+      "notes": "Platform entry 'Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - GST1; Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - GST2; Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - GST3; Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - GST4; Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - FLAG; Nucleic Acid Programmable Protein Arrays (NAPPA) Serous Ovarian Discovery Array - Validation Array' listed 6 arrays as one; split into separate platforms. The combined n_proteins_reported was 10247. GSE79517: the same 60 discovery sera on each of the 5 NAPPA tag arrays plus 85 validation sera; 145 distinct samples (was 385, the GSM count)."
     },
     "provenance": {
       "seed_id": "xlsx-row-54",
@@ -4031,7 +4058,7 @@
       "case_control",
       "longitudinal"
     ],
-    "total_sample_n": 300,
+    "total_sample_n": 60,
     "available_metadata": [
       "sex",
       "array batch"
@@ -4041,8 +4068,29 @@
     ],
     "platforms": [
       {
-        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst1-nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst2-nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst3-nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst4-nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-flag",
-        "n_proteins_reported": 10247
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst1",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst2",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst3",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-gst4",
+        "n_proteins_reported": null,
+        "n_samples": 60
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-serous-ovarian-discovery-array-flag",
+        "n_proteins_reported": null,
+        "n_samples": 60
       }
     ],
     "source_ids": {
@@ -4063,7 +4111,8 @@
       "data_content": [
         "raw",
         "normalized"
-      ]
+      ],
+      "notes": "Platform entry 'Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - GST1; Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - GST2; Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - GST3; Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - GST4; Nucleic Acid Programmable Protein Array (NAPPA) Serous Ovarian Discovery Array - FLAG' listed 5 arrays as one; split into separate platforms. The combined n_proteins_reported was 10247. GSE79498: the same 60 sera on each of the 5 NAPPA tag arrays (was 300, the GSM count)."
     },
     "provenance": {
       "seed_id": "xlsx-row-55",
@@ -4100,7 +4149,7 @@
     "study_design": [
       "case_control"
     ],
-    "total_sample_n": 450,
+    "total_sample_n": 90,
     "available_metadata": [
       "sex",
       "array batch"
@@ -4110,8 +4159,29 @@
     ],
     "platforms": [
       {
-        "platform_id": "nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-gst1-nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-gst2-nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-gst3-nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-gst4-nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-flag",
-        "n_proteins_reported": 11464
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-gst1",
+        "n_proteins_reported": null,
+        "n_samples": 90
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-gst2",
+        "n_proteins_reported": null,
+        "n_samples": 90
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-gst3",
+        "n_proteins_reported": null,
+        "n_samples": 90
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-gst4",
+        "n_proteins_reported": null,
+        "n_samples": 90
+      },
+      {
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa-blbc-discovery-array-flag",
+        "n_proteins_reported": null,
+        "n_samples": 90
       }
     ],
     "source_ids": {
@@ -4137,7 +4207,8 @@
         "raw",
         "normalized",
         "significant"
-      ]
+      ],
+      "notes": "Platform entry 'Nucleic Acid Programmable Protein Array (NAPPA) BLBC discovery array-GST1\nNucleic Acid Programmable Protein Array (NAPPA) BLBC discovery array-GST2\nNucleic Acid Programmable Protein Array (NAPPA) BLBC discovery array-GST3\nNucleic Acid Programmable Protein Array (NAPPA) BLBC discovery array-GST4\nNucleic Acid Programmable Protein Array (NAPPA) BLBC discovery array-FLAG' listed 5 arrays as one; split into separate platforms. The combined n_proteins_reported was 11464. GSE68119: the same 90 sera on each of the 5 NAPPA tag arrays (was 450, the GSM count)."
     },
     "provenance": {
       "seed_id": "xlsx-row-56",
@@ -4319,7 +4390,7 @@
     ],
     "platforms": [
       {
-        "platform_id": "protoarray-human-protein-microarray-v3-0",
+        "platform_id": "invitrogen-protoarray-v3-0",
         "n_proteins_reported": 19200
       }
     ],
@@ -4665,7 +4736,7 @@
       "healthy_cohort",
       "continuous_outcome"
     ],
-    "total_sample_n": 86,
+    "total_sample_n": null,
     "available_metadata": [
       "age",
       "sex",
@@ -4678,8 +4749,24 @@
     ],
     "platforms": [
       {
-        "platform_id": "lampe-lab-custom-antibody-array-sa4-lampe-lab-custom-antibody-array-sa7-lampe-lab-custom-antibody-array-sa9-lampe-lab-custom-antibody-array-sa10",
-        "n_proteins_reported": null
+        "platform_id": "lampe-lab-custom-antibody-array-sa4",
+        "n_proteins_reported": null,
+        "n_samples": 208
+      },
+      {
+        "platform_id": "lampe-lab-custom-antibody-array-sa7",
+        "n_proteins_reported": null,
+        "n_samples": 308
+      },
+      {
+        "platform_id": "lampe-lab-custom-antibody-array-sa9",
+        "n_proteins_reported": null,
+        "n_samples": 322
+      },
+      {
+        "platform_id": "lampe-lab-custom-antibody-array-sa10",
+        "n_proteins_reported": null,
+        "n_samples": 86
       }
     ],
     "source_ids": {
@@ -4700,7 +4787,8 @@
       "data_content": [
         "raw",
         "normalized"
-      ]
+      ],
+      "notes": "Platform entry 'Lampe Lab Custom Antibody Array [SA4]\nLampe Lab Custom Antibody Array [SA7]\nLampe Lab Custom Antibody Array [SA9]\nLampe Lab Custom Antibody Array [SA10]' listed 4 arrays as one; split into separate platforms. GSE88785: 924 GSMs across four arrays (SA4 208, SA7 308, SA9 322, SA10 86); sample labels differ by array, so overlap cannot be determined and total_sample_n is null (was 86, the SA10 count only)."
     },
     "provenance": {
       "seed_id": "xlsx-row-64",
@@ -4743,7 +4831,7 @@
     "study_design": [
       "case_control"
     ],
-    "total_sample_n": 598,
+    "total_sample_n": 374,
     "available_metadata": [
       "age",
       "positive control type"
@@ -4753,8 +4841,24 @@
     ],
     "platforms": [
       {
-        "platform_id": "utz-lab-autoantigen-protein-microarray-v1-utz-lab-autoantigen-protein-microarray-v2-utz-lab-cytokine-chemokine-protein-microarray-utz-lab-viral-protein-microarray",
-        "n_proteins_reported": null
+        "platform_id": "utz-lab-autoantigen-protein-microarray-v1",
+        "n_proteins_reported": null,
+        "n_samples": 65
+      },
+      {
+        "platform_id": "utz-lab-autoantigen-protein-microarray-v2",
+        "n_proteins_reported": null,
+        "n_samples": 212
+      },
+      {
+        "platform_id": "utz-lab-cytokine-chemokine-protein-microarray",
+        "n_proteins_reported": null,
+        "n_samples": 210
+      },
+      {
+        "platform_id": "utz-lab-viral-protein-microarray",
+        "n_proteins_reported": null,
+        "n_samples": 111
       }
     ],
     "source_ids": {
@@ -4781,7 +4885,8 @@
       "data_content": [
         "raw",
         "processed"
-      ]
+      ],
+      "notes": "Platform entry 'Utz Lab autoantigen protein microarray v1\nUtz Lab autoantigen protein microarray v2\nUtz Lab cytokine/chemokine protein microarray\nUtz Lab viral protein microarray' listed 4 arrays as one; split into separate platforms. GSE180743: paired samples run on several arrays; 374 distinct samples across 598 GSMs (was 598)."
     },
     "provenance": {
       "seed_id": "xlsx-row-65",
@@ -4849,15 +4954,21 @@
       "case_control",
       "disease_control"
     ],
-    "total_sample_n": 710,
+    "total_sample_n": 368,
     "available_metadata": [],
     "ig_type": [
       "IgG"
     ],
     "platforms": [
       {
-        "platform_id": "utz-lab-aca-array-utz-lab-ctd-array",
-        "n_proteins_reported": null
+        "platform_id": "utz-lab-aca-array",
+        "n_proteins_reported": null,
+        "n_samples": 355
+      },
+      {
+        "platform_id": "utz-lab-ctd-array",
+        "n_proteins_reported": null,
+        "n_samples": 355
       }
     ],
     "source_ids": {
@@ -4881,7 +4992,8 @@
       "data_content": [
         "raw",
         "median"
-      ]
+      ],
+      "notes": "Platform entry 'Utz Lab ACA Array\nUtz Lab CTD Array' listed 2 arrays as one; split into separate platforms. GSE222765: 355 GSMs on each array, 368 distinct samples (was 710, the GSM count)."
     },
     "provenance": {
       "seed_id": "xlsx-row-66",
@@ -7730,7 +7842,7 @@
         "n_samples": null
       },
       {
-        "platform_id": "nucleic-acid-programmable-protein-array",
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa",
         "n_proteins_reported": 80,
         "n_samples": null
       },
@@ -7962,7 +8074,7 @@
     ],
     "platforms": [
       {
-        "platform_id": "nappa",
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa",
         "n_proteins_reported": 4988
       }
     ],
@@ -13539,7 +13651,7 @@
     ],
     "platforms": [
       {
-        "platform_id": "huprot-human-proteome-microarray-v2",
+        "platform_id": "huprot-human-proteome-microarray-v2-0",
         "n_proteins_reported": 16368
       }
     ],
@@ -14642,7 +14754,7 @@
     ],
     "platforms": [
       {
-        "platform_id": "nappa",
+        "platform_id": "nucleic-acid-programmable-protein-array-nappa",
         "n_proteins_reported": 10000
       }
     ],
@@ -15598,8 +15710,14 @@
     ],
     "platforms": [
       {
-        "platform_id": "invitrogen-protoarray-v5-0-huprot-human-proteome-microarray-v3-0",
-        "n_proteins_reported": null
+        "platform_id": "invitrogen-protoarray-v5-0",
+        "n_proteins_reported": null,
+        "n_samples": null
+      },
+      {
+        "platform_id": "huprot-human-proteome-microarray-v3-0",
+        "n_proteins_reported": null,
+        "n_samples": null
       }
     ],
     "source_ids": {
@@ -15617,7 +15735,8 @@
       "data_status": "available",
       "data_content": [
         "differential_expression"
-      ]
+      ],
+      "notes": "Platform entry 'Invitrogen ProtoArray v5.0 \\\nHuProt™ Human Proteome Microarray v3.0' listed 2 arrays as one; split into separate platforms."
     },
     "provenance": {
       "seed_id": "xlsx-row-217",
@@ -18241,7 +18360,7 @@
         "n_samples": null
       },
       {
-        "platform_id": "huprot-v-3-1",
+        "platform_id": "huprot-human-proteome-microarray-v3-1",
         "n_proteins_reported": 16152,
         "n_samples": null
       }
@@ -18752,7 +18871,7 @@
         "n_samples": null
       },
       {
-        "platform_id": "huprot-human-proteome-microarray-v2",
+        "platform_id": "huprot-human-proteome-microarray-v2-0",
         "n_proteins_reported": null,
         "n_samples": null
       }
@@ -20374,7 +20493,7 @@
     ],
     "platforms": [
       {
-        "platform_id": "protoarray-human-protein-microarray-v3-0",
+        "platform_id": "invitrogen-protoarray-v3-0",
         "n_proteins_reported": 19200
       }
     ],
@@ -20442,7 +20561,7 @@
     ],
     "platforms": [
       {
-        "platform_id": "protoarray-human-protein-microarray-v3-0",
+        "platform_id": "invitrogen-protoarray-v3-0",
         "n_proteins_reported": 19200
       }
     ],
@@ -20517,7 +20636,7 @@
     ],
     "platforms": [
       {
-        "platform_id": "protoarray-human-protein-microarray-v3-0",
+        "platform_id": "invitrogen-protoarray-v3-0",
         "n_proteins_reported": 19200
       }
     ],
