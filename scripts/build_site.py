@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://ahcm088.github.io/antibodyome-atlas/"
 REPO = "ahcm088/antibodyome-atlas"
-DATA_FILES = ["datasets.json", "publications.json", "platforms.json", "link_status.json"]
+DATA_FILES = ["datasets.json", "publications.json", "platforms.json", "link_status.json", "reported_antigens.json"]
 
 ROLE = {"case": "case", "healthy_control": "healthy control", "disease_control": "disease control",
         "experimental_control": "experimental control", "technical_control": "technical control"}

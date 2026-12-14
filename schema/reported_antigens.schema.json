@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibodyome-atlas/schema/reported_antigens.schema.json",
+  "title": "ReportedAntigens",
+  "description": "The antigens one publication reports as findings, curated from a named source text (for now its abstract). One entry per publication, since a paper reports its findings once however many atlas records it has. This is what the authors claim, not a re-analysis; whether an antigen was on the array at all comes from the GEO platform tables (docs/data/antigens.json).",
+  "type": "object",
+  "required": ["publication_id", "source", "status", "findings", "provenance"],
+  "properties": {
+    "publication_id": {
+      "type": "string",
+      "description": "publication_id in publications.json."
+    },
+    "source": {
+      "type": "string",
+      "enum": ["abstract"],
+      "description": "The text the findings were read from. Only antigens named there are listed: an abstract names the headline findings, not every significant antigen."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["findings", "none_named", "no_source_text"],
+      "description": "findings = at least one antigen named as a finding. none_named = the source text names no specific antigen (only counts, panels or a classifier). no_source_text = no abstract could be retrieved."
+    },
+    "findings": {
+      "type": "array",
+      "description": "One entry per statement of the source: a panel of six antigens named in one sentence is one finding.",
+      "items": {
+        "type": "object",
+        "required": ["antigens", "comparison", "mondo_id", "direction", "stage", "quote"],
+        "properties": {
+          "antigens": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["name", "gene_symbols"],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "description": "The antigen as the source names it (\"Ro52\", \"TRIM21\", \"p53\")."
+                },
+                "gene_symbols": {
+                  "type": "array",
+                  "items": { "type": "string", "pattern": "^[A-Z0-9][A-Za-z0-9-]*$" },
+                  "description": "HGNC symbols the antigen maps to; empty for non-protein or unmappable antigens (dsDNA, cardiolipin, a viral protein)."
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "comparison": {
+            "type": "string",
+            "description": "The groups or outcome the finding is about, as the source states it (\"SLE vs healthy controls\", \"responders vs non-responders\")."
+          },
+          "mondo_id": {
+            "type": ["string", "null"],
+            "pattern": "^MONDO:[0-9]{7}$",
+            "description": "MONDO id of the disease the finding concerns, when there is one."
+          },
+          "direction": {
+            "type": "string",
+            "enum": ["higher_in_cases", "lower_in_cases", "associated"],
+            "description": "higher/lower = more or less reactivity in the disease or outcome group. associated = a link without a stated direction (a classifier member, a correlation)."
+          },
+          "stage": {
+            "type": "string",
+            "enum": ["discovery", "validated"],
+            "description": "validated = the source says it was confirmed in an independent cohort or by another assay (ELISA, Western blot); otherwise discovery."
+          },
+          "quote": {
+            "type": "string",
+            "description": "The sentence of the source text that states the finding, verbatim, so anyone can check it."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["enrichment_method", "curated_at"],
+      "properties": {
+        "enrichment_method": { "type": "string", "enum": ["manual", "llm_assisted"] },
+        "curated_at": { "type": "string", "format": "date" },
+        "reviewed_by": { "type": ["string", "null"] },
+        "reviewed_at": { "type": ["string", "null"], "format": "date" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

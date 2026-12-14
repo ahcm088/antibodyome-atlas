@@ -151,6 +151,7 @@ Records are picked with the "Compare" boxes in the catalog, which this browser r
   - **not on the array:** the table is known and doesn't list it;
   - **content unknown:** no platform table, which is the case for every record outside GEO.
 - With a disease set, "Count cohorts" opens the cohort finder limited to those records (`?ag=`). The finder also has its own "Antigen on the array" filter.
+- **Reported as a finding:** the publications whose abstract names the antigen as a result, each with the comparison, whether it was validated, and the sentence it rests on. This comes from `metadata/reported_antigens.json` (see the [schema notes](schema/README.md)) and covers papers outside GEO too.
 
 The array contents are frozen in `docs/data/antigens.json` by `scripts/build_antigen_index.py`:
 - It downloads each series' platform tables from GEO.

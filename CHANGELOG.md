@@ -14,6 +14,8 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
 ## [Unreleased]
 
 ### Added
+- `metadata/reported_antigens.json` (schema `reported_antigens.schema.json`): the antigens each of the 259 publications reports as findings, read from its abstract with the sentence each finding rests on. 158 publications name at least one antigen (197 findings, 428 genes; 113 findings stated as validated), 94 abstracts name none, 7 have no abstract. LLM-assisted and not yet reviewed. `scripts/reported_antigens.py` fetches the abstracts (PubMed, Europe PMC), lists what is left to curate and checks every quote and HGNC symbol.
+- Site: the antigen search also shows which abstracts report the antigen as a finding, including papers outside GEO whose array content is unknown.
 - Site: antigen search (`antigens.html`): was an antigen on the array of each record? It reads the GEO platform tables, frozen with HGNC symbols in `docs/data/antigens.json` by `scripts/build_antigen_index.py`, which CI checks.
   - Searches accept gene symbols, old symbols and clinical names (Ro52, Scl-70, GAD65).
   - Small panels can also be searched by their printed names.

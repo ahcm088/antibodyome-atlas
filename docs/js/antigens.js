@@ -121,6 +121,22 @@ export function antigenSearch(ax, datasets, q) {
   return { rows, counts, arrays };
 }
 
+// Findings of metadata/reported_antigens.json that name the antigen: by gene
+// symbol, or by the name the source used ("dsDNA", "Ro52").
+export function reportedFindings(reported, q) {
+  const out = [];
+  for (const p of reported || []) {
+    for (const f of p.findings || []) {
+      const genes = f.antigens.filter((a) => a.gene_symbols.some((g) => q.symbols.includes(g)));
+      const named = genes.length ? [] : f.antigens.filter((a) => q.terms.some((t) => labelKeys(a.name).has(t)));
+      if (genes.length || named.length) {
+        out.push({ publication_id: p.publication_id, source: p.source, provenance: p.provenance, finding: f, antigens: genes.length ? genes : named, how: genes.length ? "gene" : "name" });
+      }
+    }
+  }
+  return out;
+}
+
 export function antigenSuggestions(ax, input, limit = 10) {
   const key = norm(input || "");
   if (key.length < 2) return [];
