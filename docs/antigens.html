@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antigen search · antibodyome-atlas</title>
+<meta name="description" content="Was this antigen on the array? Find the autoantibody profiling datasets whose array carried a given protein, from the platform tables deposited in GEO.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230a0a0a'/%3E%3Crect x='2' y='2' width='4' height='4' fill='%230059d6'/%3E%3Crect x='10' y='2' width='4' height='4' fill='%23fff'/%3E%3Crect x='2' y='10' width='4' height='4' fill='%23fff'/%3E%3Crect x='10' y='10' width='4' height='4' fill='%230059d6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<style>
+  .intro a { color: var(--accent); }
+  .search-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr); gap: 10px; max-width: 900px; }
+  @media (max-width: 720px) { .search-row { grid-template-columns: minmax(0, 1fr); } }
+  .search-row .label-caps { display: block; margin-bottom: 4px; }
+  .quick { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 12px; }
+  .quick button { background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 3px 9px; font-size: 0.78rem; cursor: pointer; color: var(--ink-secondary); }
+  .quick button:hover { color: var(--accent); border-color: var(--accent); }
+  .chosen { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; padding: 10px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--surface); max-width: 900px; }
+  .chosen + .chosen { margin-top: 8px; }
+  .chosen .name { font-weight: 700; font-size: 1.05rem; }
+  .chosen .meta { font-size: 0.8rem; color: var(--ink-secondary); }
+  .chosen .btn { margin-left: auto; }
+
+  .tiles .tile .n { display: flex; align-items: baseline; gap: 8px; }
+  .st { display: inline-flex; align-items: baseline; gap: 5px; font-weight: 600; font-size: 0.78rem; white-space: nowrap; }
+  .st .icon { font-weight: 700; width: 1em; text-align: center; }
+  .st.gene .icon { color: var(--good); }
+  .st.name .icon { color: var(--warning); }
+  .st.absent .icon, .st.unknown .icon { color: var(--ink-muted); }
+
+  .arrays { border: 1px solid var(--border); margin: 18px 0 0; }
+  .arrays h2, .group h2 { font-size: 0.95rem; margin: 0; padding: 10px 12px; border-bottom: 1px solid var(--border); display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .arrays h2 .sub, .group h2 .sub { font-weight: 400; font-size: 0.78rem; color: var(--ink-secondary); }
+  .arr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 7px 12px; font-size: 0.82rem; border-bottom: 1px solid var(--border); }
+  .arr:last-child { border-bottom: none; }
+  .arr .t { color: var(--ink); }
+  .arr .t a { color: var(--accent); font-family: var(--font-mono); font-size: 0.74rem; margin-right: 6px; }
+  .arr .ev { grid-column: 1 / -1; font-size: 0.76rem; color: var(--ink-secondary); }
+  .arr .k { font-size: 0.74rem; color: var(--ink-muted); white-space: nowrap; }
+
+  .group { border: 1px solid var(--border); margin-top: 18px; }
+  .row { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: 4px 12px; padding: 9px 12px; border-bottom: 1px solid var(--border); font-size: 0.84rem; align-items: baseline; }
+  .row:last-child { border-bottom: none; }
+  @media (max-width: 640px) { .row { grid-template-columns: minmax(0, 1fr) auto; } .row .id { grid-column: 1 / -1; } }
+  .row .id { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent); }
+  .row .title { color: var(--ink); text-decoration: none; font-weight: 600; }
+  .row .title:hover { color: var(--accent); text-decoration: underline; }
+  .row .counts { font-family: var(--font-mono); font-size: 0.76rem; color: var(--ink-secondary); white-space: nowrap; }
+  .row .ev { grid-column: 2 / -1; font-size: 0.78rem; color: var(--ink-secondary); }
+  @media (max-width: 640px) { .row .ev { grid-column: 1 / -1; } }
+  .row .ev q { color: var(--ink); quotes: "\201C" "\201D"; }
+  details.group > summary { cursor: pointer; list-style: none; }
+  details.group > summary::-webkit-details-marker { display: none; }
+  details.group > summary h2::before { content: "▸"; color: var(--ink-muted); }
+  details.group[open] > summary h2::before { content: "▾"; }
+  .note { font-size: 0.8rem; color: var(--ink-secondary); margin: 12px 0 0; max-width: 90ch; }
+  .note a { color: var(--accent); }
+  .more { padding: 8px 12px; }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="./" aria-label="antibodyome-atlas"><span class="swatch"></span><span class="text">antibodyome-atlas</span></a>
+    <nav>
+      <a class="nav-link" href="./">Catalog</a>
+      <a class="nav-link" href="cohorts.html">Cohort finder</a>
+      <a class="nav-link" href="landscape.html">Landscape</a>
+      <a class="nav-link" href="antigens.html" aria-current="page">Antigens</a>
+      <a class="nav-link ext" href="https://github.com/ahcm088/antibodyome-atlas" target="_blank" rel="noopener">GitHub</a>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div id="app"><div class="loading">Loading the atlas…</div></div>
+
+<footer>
+  <div class="wrap">
+    <div>Array content comes from the platform table each GEO series deposited, matched to HGNC gene symbols. It says what was printed on the array, not what a study reported as a hit. Records outside GEO have no platform table here.</div>
+    <div class="links">
+      <a href="records/">All records</a>
+      <a href="https://github.com/ahcm088/antibodyome-atlas/blob/main/scripts/build_antigen_index.py" target="_blank" rel="noopener">How the index is built</a>
+    </div>
+  </div>
+</footer>
+<script src="js/theme.js"></script>
+<script type="module" src="js/antigens-app.js"></script>
+</body>
+</html>

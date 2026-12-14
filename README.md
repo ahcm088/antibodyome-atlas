@@ -129,7 +129,9 @@ Prefer browsing over code? [`docs/index.html`](docs/index.html), the **catalog**
 
 Filters cover sample type, platform, data access, required variables and minimum group sizes. The whole query lives in the URL, so a result can be shared or cited. `?ref=v1.0.0` pins a data release.
 
-All calculations run in the browser: `docs/js/catalog.js`, `cohorts.js`, `power.js`, `compare.js` and `landscape.js`, tested in `tests/site/`. The page reads the JSON from `raw.githubusercontent.com`. Its only build-time input is `docs/data/mondo_terms.json`, the MONDO ancestors frozen by `scripts/build_site_data.py` so visitors never depend on an external API. Libraries are vendored in `docs/vendor/`, so there is no npm and no build step.
+All calculations run in the browser: `docs/js/catalog.js`, `cohorts.js`, `power.js`, `compare.js`, `landscape.js` and `antigens.js`, tested in `tests/site/`. The page reads the JSON from `raw.githubusercontent.com`. Its build-time inputs are frozen so that visitors never depend on an external API:
+- `docs/data/mondo_terms.json`, the MONDO ancestors, from `scripts/build_site_data.py`;
+- `docs/data/antigens.json`, the array contents, from `scripts/build_antigen_index.py`. Libraries are vendored in `docs/vendor/`, so there is no npm and no build step.
 
 [`docs/landscape.html`](docs/landscape.html), the **landscape**, answers "where is the data?". It is a heatmap of diseases, or broad MONDO categories, against platform families. Each cell holds the independent cases the cohort finder would return, or the record count. Empty cells show the gaps, and a click opens that disease and platform in the cohort finder.
 
@@ -140,6 +142,25 @@ All calculations run in the browser: `docs/js/catalog.js`, `cohorts.js`, `power.
 - data access.
 
 Records are picked with the "Compare" boxes in the catalog, which this browser remembers, or with "Compare counted" in the cohort finder. `?ids=` makes a comparison shareable.
+
+[`docs/antigens.html`](docs/antigens.html), the **antigen search**, answers "was this antigen on the array?". It reads the platform table each GEO series deposited, which lists what was printed on the array. That is not what a study reported as a hit.
+- Type a gene symbol, an old symbol or a clinical name: Ro52 → TRIM21, Scl-70 → TOP1, GAD65 → GAD2. Free text such as "dsDNA" searches the printed names on small panels.
+- Each record is shown in one of four states:
+  - **on the array:** found by gene symbol or accession;
+  - **name match, check:** only a printed label matches, and the page shows it;
+  - **not on the array:** the table is known and doesn't list it;
+  - **content unknown:** no platform table, which is the case for every record outside GEO.
+- With a disease set, "Count cohorts" opens the cohort finder limited to those records (`?ag=`). The finder also has its own "Antigen on the array" filter.
+
+The array contents are frozen in `docs/data/antigens.json` by `scripts/build_antigen_index.py`:
+- It downloads each series' platform tables from GEO.
+- It resolves features to HGNC symbols: accessions through HGNC and mygene.info, and symbols as written.
+- Previous symbols and aliases count only in columns that are mostly symbols already, such as the HuProt `ORF` column, so free text never maps to a gene by accident.
+- Run it after adding or changing a `geo_id`. CI runs `--check`.
+
+About 95 of 309 records have fully known array content today.
+
+**Limit:** deposited tables can be incomplete. Two HuProt GPLs don't list TRIM21, for example. So "not on the array" means "not in the deposited table".
 
 Every record also has a **static page**, `records/AAB-000043.html`:
 - It is readable without JavaScript and is a permanent link you can cite.

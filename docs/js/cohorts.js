@@ -127,6 +127,7 @@ export function antibodyPlatforms(d, ctx) {
 
 export function passes(d, ev, f, ctx) {
   if (!ev.cases.length) return false;
+  if (f.records && !f.records.has(d.atlas_id)) return false;
   if (f.organism && !(d.organism || []).includes(f.organism)) return false;
   if (f.tissues && f.tissues.length && !(d.sample_tissue || []).some((t) => f.tissues.includes(t))) return false;
   const plats = antibodyPlatforms(d, ctx);
@@ -255,7 +256,9 @@ function warnings(d, ev, f, ctx, adj, selected) {
 }
 
 // f: { disease, controlType, tissues, family, technology, available, raw,
-//      covariates, minCases, minControls, policy, include, exclude }
+//      covariates, minCases, minControls, policy, include, exclude, records }
+// records, when set, is the only atlas_ids allowed (e.g. those whose array
+// carried an antigen).
 export function findCohorts(ctx, f) {
   const match = groupMatcher(f.disease, ctx);
   const controlType = f.controlType || "any";

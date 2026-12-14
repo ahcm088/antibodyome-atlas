@@ -14,6 +14,10 @@ Data releases are git tags `vMAJOR.MINOR.PATCH`, readable with
 ## [Unreleased]
 
 ### Added
+- Site: antigen search (`antigens.html`): was an antigen on the array of each record? It reads the GEO platform tables, frozen with HGNC symbols in `docs/data/antigens.json` by `scripts/build_antigen_index.py`, which CI checks.
+  - Searches accept gene symbols, old symbols and clinical names (Ro52, Scl-70, GAD65).
+  - Small panels can also be searched by their printed names.
+  - The cohort finder can keep only records whose array carried an antigen (`?ag=`).
 - Site: landscape page, a heatmap of disease or MONDO category against platform family. Each cell holds independent cases or records and links into the cohort finder.
 - Site: comparison page for up to 6 records side by side, with pooling checks: shared specimens, organism, platform, sample type, isotype, common variables and data access. Records are picked from the catalog or the cohort finder.
 - Site: the cohort finder can select custom arrays without a platform family ("Other arrays").

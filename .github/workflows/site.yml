@@ -8,6 +8,7 @@ on:
       - "metadata/**"
       - "tests/site/**"
       - "scripts/build_site_data.py"
+      - "scripts/build_antigen_index.py"
       - "scripts/build_site.py"
       - ".github/workflows/site.yml"
   pull_request:
@@ -16,6 +17,7 @@ on:
       - "metadata/**"
       - "tests/site/**"
       - "scripts/build_site_data.py"
+      - "scripts/build_antigen_index.py"
       - "scripts/build_site.py"
   workflow_dispatch: {}
 
@@ -40,6 +42,9 @@ jobs:
 
       - name: Frozen MONDO hierarchy covers every mondo_id
         run: python scripts/build_site_data.py --check
+
+      - name: Antigen index covers every GEO record
+        run: python scripts/build_antigen_index.py --check
 
       - name: Site builds (record pages, valid JSON-LD, sitemap)
         run: python scripts/build_site.py --out _site
