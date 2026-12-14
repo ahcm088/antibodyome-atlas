@@ -77,6 +77,12 @@ export function loadAntigens() {
   return antigens;
 }
 
+// Antigens each publication reports as findings (curated from abstracts).
+// Older data refs predate the file, so it is optional.
+export function loadReported() {
+  return getData("reported_antigens.json").catch(() => []);
+}
+
 // URL <-> state for flat objects of strings, numbers, booleans and string lists.
 export function readParams(defaults) {
   const s = { ...defaults };

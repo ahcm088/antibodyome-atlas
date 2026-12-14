@@ -17,6 +17,7 @@ PAIRS = [
     ("platforms.json", "platform.schema.json"),
     ("link_status.json", "link_status.schema.json"),
     ("seeds.json", "seed.schema.json"),
+    ("reported_antigens.json", "reported_antigens.schema.json"),
 ]
 
 
@@ -58,6 +59,23 @@ def check_references(datasets, publications, platforms):
     return errors
 
 
+def check_reported(reported, publications):
+    """Quotes and HGNC symbols are checked by scripts/reported_antigens.py
+    check, which needs the downloaded abstracts; this part runs anywhere."""
+    pub_ids = {p["publication_id"] for p in publications}
+    errors, seen = [], set()
+    for r in reported:
+        pid = r["publication_id"]
+        if pid in seen:
+            errors.append(f"[reported_antigens] {pid} listed twice")
+        seen.add(pid)
+        if pid not in pub_ids:
+            errors.append(f"[reported_antigens] {pid} not found in publications.json")
+        if (r["status"] == "findings") != bool(r["findings"]):
+            errors.append(f"[reported_antigens] {pid}: status {r['status']!r} with {len(r['findings'])} findings")
+    return errors
+
+
 def main():
     total_errors = 0
     loaded = {}
@@ -76,6 +94,7 @@ def main():
         total_errors += len(errors)
 
     ref_errors = check_references(loaded["datasets.json"], loaded["publications.json"], loaded["platforms.json"])
+    ref_errors += check_reported(loaded["reported_antigens.json"], loaded["publications.json"])
     print(f"\nreferential integrity: {len(ref_errors)} errors")
     for e in ref_errors[:20]:
         print("  " + e)

@@ -1,14 +1,21 @@
 # Atlas schema
 
-Five entities, each a JSON Schema (draft 2020-12) file in this folder:
+Six entities, each a JSON Schema (draft 2020-12) file in this folder:
 
 - **seed** — minimal fields a human curator fills in by hand (an id, source type, a search batch label, and an identifier or link). This is the input to LLM-assisted enrichment, not a finished atlas record.
 - **dataset** — the canonical enriched record (one per dataset or paper). Produced from a seed entry by research (LLM-assisted or manual), then validated against this schema before merge.
 - **publication** — a paper, normalized out of `dataset` so the same citation isn't repeated across every dataset row that cites it.
 - **platform** — an assay platform (protein/antigen array), normalized out of `dataset` for the same reason.
 - **link_status** — one append-only log entry per automated reachability check of a dataset's link. Never overwritten, so availability history over time lives directly in git.
+- **reported_antigens** — the antigens one publication reports as findings, read from its abstract (`metadata/reported_antigens.json`).
 
 ## Design decisions worth knowing
+
+- **Reported antigens are per publication, and each finding carries its sentence.** A paper reports its findings once, however many atlas records it has, so `reported_antigens.json` is keyed by `publication_id`. A finding is one statement of the source: the antigens it names (as written, plus HGNC symbols), the comparison, its MONDO id, the direction and whether the source says it was validated (independent cohort or another assay). Its `quote` is the sentence verbatim, so anyone can check it; `scripts/reported_antigens.py check` fails if a quote is not in the downloaded abstract or a symbol is not a current HGNC symbol.
+  - `status` separates "the abstract names no specific antigen" (`none_named`: only counts, panels or a classifier) from "no abstract could be retrieved" (`no_source_text`), so an empty list is never ambiguous.
+  - Only abstracts so far (`source: "abstract"`). They name the headline findings, not every hit; full texts and supplementary tables are a later source.
+  - Antigens that are not one human protein (dsDNA, histone families, viral proteins) keep their name with an empty symbol list. Protein families get their members where the source makes them clear (Argonaute → AGO1–4); "type I interferons" maps to IFNA2 and IFNW1, the two measured in practice.
+  - This is what the authors claim, not a re-analysis. Whether the antigen was on the array at all comes from the GEO platform tables (`docs/data/antigens.json`), a separate and independent question.
 
 - **`atlas_id` is separate from external accessions.** GEO IDs, DOIs, etc. are recorded under `source_ids` / `publication.doi`, but the atlas's own id (`AAB-000123`) is what's stable and what `related_atlas_ids` and `publication_id` reference. External accessions can be missing, wrong, or shared across sub-series; the atlas id never changes once assigned.
 - **`conditions` is an array of `{name, n}` objects, not two semicolon-joined strings.** The source spreadsheet stored condition names and sample counts as parallel `;`-separated strings (e.g. `"RA; healthy control"` / `"279;280"`). That's fragile — nothing enforces the two stay aligned, and in at least one source row the counts didn't cleanly add up to the stated total (multi-cohort papers). Pairing them explicitly removes that failure mode.

@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { prepareAntigens, resolveAntigen, antigenStatus, antigenSearch, antigenSuggestions, norm } from "../../docs/js/antigens.js";
+import { prepareAntigens, resolveAntigen, antigenStatus, antigenSearch, antigenSuggestions, reportedFindings, norm } from "../../docs/js/antigens.js";
 import { prepare, findCohorts } from "../../docs/js/cohorts.js";
 
 // genes:      0 CALR, 1 GAD2, 2 RO60, 3 TOP1, 4 TRIM21
@@ -119,4 +119,37 @@ test("antigens: the shipped index matches the metadata and finds known autoantig
   assert.ok(huprot.some((a) => a.genes.has("TRIM21")));
   const found = antigenSearch(real, datasets, resolveAntigen(real, "TRIM21"));
   assert.ok(found.counts.gene >= 10, `TRIM21 on ${found.counts.gene} records`);
+});
+
+const finding = (antigens, extra = {}) => ({
+  antigens: antigens.map(([name, syms]) => ({ name, gene_symbols: syms })),
+  comparison: "SLE vs controls", mondo_id: null, direction: "higher_in_cases", stage: "discovery", quote: "q", ...extra,
+});
+const reported = [
+  { publication_id: "p1", source: "abstract", status: "findings", findings: [finding([["Ro52", ["TRIM21"]], ["La", ["SSB"]]])] },
+  { publication_id: "p2", source: "abstract", status: "findings", findings: [finding([["dsDNA", []]]), finding([["GAD65", ["GAD2"]]], { stage: "validated" })] },
+  { publication_id: "p3", source: "abstract", status: "none_named", findings: [] },
+];
+
+test("reported findings: matched by gene symbol, then by the name the source used", () => {
+  const byGene = reportedFindings(reported, resolveAntigen(ax, "Ro52"));
+  assert.deepEqual(byGene.map((r) => [r.publication_id, r.how, r.antigens.map((a) => a.name)]), [["p1", "gene", ["Ro52"]]]);
+  const byName = reportedFindings(reported, resolveAntigen(ax, "dsDNA"));
+  assert.deepEqual(byName.map((r) => [r.publication_id, r.how]), [["p2", "name"]]);
+  const gad = reportedFindings(reported, resolveAntigen(ax, "GAD65"));
+  assert.equal(gad[0].finding.stage, "validated");
+  assert.deepEqual(reportedFindings(reported, resolveAntigen(ax, "TOP1")), []);
+  assert.deepEqual(reportedFindings(null, resolveAntigen(ax, "Ro52")), []);
+});
+
+test("reported findings: the curated file names known autoantigens and only real publications", () => {
+  const load = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), "utf8"));
+  const real = prepareAntigens(load("../../docs/data/antigens.json"));
+  const rep = load("../../metadata/reported_antigens.json");
+  const pubs = new Set(load("../../metadata/publications.json").map((p) => p.publication_id));
+  for (const r of rep) assert.ok(pubs.has(r.publication_id), r.publication_id);
+  const trim21 = reportedFindings(rep, resolveAntigen(real, "Ro52"));
+  assert.ok(new Set(trim21.map((r) => r.publication_id)).size >= 3, "Ro52/TRIM21 reported by several papers");
+  const snrpa = reportedFindings(rep, resolveAntigen(real, "SNRPA"));
+  assert.ok(snrpa.some((r) => r.finding.mondo_id === "MONDO:0005100"), "anti-SNRPA in systemic sclerosis");
 });

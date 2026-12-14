@@ -1,10 +1,10 @@
 // Antigen search page: was this antigen on the array of each record? State
 // lives in the URL (?q=TRIM21&d=MONDO:...) so a search can be shared.
 import { html, render, useState, useEffect, useMemo } from "../vendor/htm-preact-3.1.1.module.js";
-import { resolveAntigen, antigenSearch, antigenStatus, STATUS_ORDER } from "./antigens.js";
+import { resolveAntigen, antigenSearch, antigenStatus, reportedFindings, STATUS_ORDER } from "./antigens.js";
 import { groupMatcher, evaluate, queryLabel } from "./cohorts.js";
 import { csvCell } from "./catalog.js";
-import { REF, loadAtlas, loadAntigens, readParams, writeParams, today, codeSnippet, downloadText, recordUrl, compareUrl, MAX_COMPARE } from "./data.js";
+import { REF, loadAtlas, loadAntigens, loadReported, readParams, writeParams, today, codeSnippet, downloadText, recordUrl, compareUrl, MAX_COMPARE } from "./data.js";
 import { DiseasePicker, AntigenPicker, CopyButton, Code } from "./ui.js";
 
 const DEFAULTS = { q: "", d: "" };
@@ -24,32 +24,44 @@ const refQs = REF !== "main" ? `&ref=${REF}` : "";
 function App() {
   const [ctx, setCtx] = useState(null);
   const [ax, setAx] = useState(null);
+  const [reported, setReported] = useState(null);
   const [error, setError] = useState(null);
   const [s, setS] = useState(() => readParams(DEFAULTS));
   const set = (patch) => setS((prev) => ({ ...prev, ...patch }));
   useEffect(() => {
-    Promise.all([loadAtlas(), loadAntigens()]).then(([c, a]) => { setCtx(c); setAx(a); }, (e) => setError(e.message));
+    Promise.all([loadAtlas(), loadAntigens(), loadReported()])
+      .then(([c, a, r]) => { setCtx(c); setAx(a); setReported(r); }, (e) => setError(e.message));
   }, []);
   useEffect(() => writeParams(s, DEFAULTS), [s]);
   if (error) return html`<div class="wrap empty"><div class="big">Could not load the atlas</div>${error}</div>`;
   if (!ctx || !ax) return html`<div class="loading">Loading the atlas and array contents…</div>`;
-  return html`<${Search} ctx=${ctx} ax=${ax} s=${s} set=${set} />`;
+  return html`<${Search} ctx=${ctx} ax=${ax} reported=${reported} s=${s} set=${set} />`;
 }
 
-function Search({ ctx, ax, s, set }) {
+function Search({ ctx, ax, reported, s, set }) {
   const q = useMemo(() => resolveAntigen(ax, s.q), [ax, s.q]);
   const datasets = useMemo(() => {
     if (!s.d) return ctx.datasets;
     const match = groupMatcher(s.d, ctx);
     return ctx.datasets.filter((d) => evaluate(d, match).cases.length);
   }, [ctx, s.d]);
-  const res = useMemo(() => (q ? antigenSearch(ax, datasets, q) : null), [ax, datasets, q]);
+  const res = useMemo(() => {
+    if (!q) return null;
+    const out = antigenSearch(ax, datasets, q);
+    // Findings of the publications behind these records.
+    const pubs = new Set(datasets.map((d) => d.publication_id).filter(Boolean));
+    out.reported = reportedFindings(reported, q).filter((r) => pubs.has(r.publication_id));
+    const byPub = new Map();
+    for (const r of out.reported) byPub.set(r.publication_id, [...(byPub.get(r.publication_id) || []), r]);
+    for (const row of out.rows) row.reported = byPub.get(row.d.publication_id) || [];
+    return out;
+  }, [ax, datasets, q, reported]);
 
   return html`
     <section class="intro">
       <div class="wrap">
         <h1>Was this antigen on the array?</h1>
-        <p>Type a gene symbol or a clinical name (Ro52, Scl-70, GAD65). The atlas reads the platform table each GEO series deposited, so you see which datasets <em>could</em> show antibodies to it. It does not tell you whether a study reported it as a hit.</p>
+        <p>Type a gene symbol or a clinical name (Ro52, Scl-70, GAD65). The atlas reads the platform table each GEO series deposited, so you see which datasets <em>could</em> show antibodies to it, and the abstracts that report it as a finding.</p>
         ${q ? html`<${ChosenAntigen} ax=${ax} q=${q} onClear=${() => set({ q: "" })} />`
             : html`<${AntigenPicker} ax=${ax} onPick=${(v) => set({ q: v })} autofocus />
                    <div class="quick"><span class="label-caps">Try</span>${QUICK.map((x) => html`<button onClick=${() => set({ q: x })}>${x}</button>`)}</div>`}
@@ -116,6 +128,7 @@ function Results({ ctx, q, res, s }) {
     </div>
     ${!s.d && found.length > 0 && html`<p class="note">Limit to a disease above to count independent cases in the cohort finder.</p>`}
     ${code && html`<${Code} text=${codeSnippet(code, ids, dl, `antibodyome-atlas: records whose array carried ${name}${s.d ? `, ${queryLabel(s.d, ctx)}` : ""}, ${today()}, data ref "${REF}"`)} />`}
+    <${Reported} ctx=${ctx} items=${res.reported} name=${name} />
     ${res.arrays.length > 0 && html`<${Arrays} arrays=${res.arrays} name=${name} />`}
     ${groups.map((g) => g.rows.length > 0 && html`<${Group} k=${g.k} rows=${g.rows} match=${match} size=${size}
         open=${g.k === "gene" || g.k === "name" || (g.k === "absent" && !found.length)} />`)}
@@ -123,6 +136,44 @@ function Results({ ctx, q, res, s }) {
       A record lists every platform of its GEO series; with several arrays, the antigen may be on only one of them. Platform tables can list
       clone or spot ids that no longer map to a gene, so an antigen missing from a table is very probably, not certainly, absent from the array.
     </p>`;
+}
+
+const DIRECTION = { higher_in_cases: "higher in", lower_in_cases: "lower in", associated: "associated with" };
+
+function shortCitation(ctx, pid) {
+  const pub = ctx.pubById.get(pid);
+  if (!pub) return pid;
+  const m = pub.citation.match(/^([^,.]+)[^“"]*[“"]?([^”"]*)/);
+  return m && m[2] ? `${m[1]} et al. — ${m[2].replace(/[.,]$/, "")}` : pub.citation.slice(0, 120);
+}
+
+// What the papers say: one entry per finding, with the sentence it rests on.
+function Reported({ ctx, items, name }) {
+  const [all, setAll] = useState(false);
+  if (!items) return null;
+  const pubs = new Set(items.map((r) => r.publication_id));
+  const shown = all ? items : items.slice(0, FIRST_ARRAYS);
+  return html`
+    <section class="arrays" aria-labelledby="reported-h">
+      <h2 id="reported-h">Reported as a finding <span class="sub">${items.length
+        ? `${plural(pubs.size, "publication")} name ${name} in their abstract`
+        : `no abstract of these records names ${name} as a finding`}</span></h2>
+      ${shown.map((r) => {
+        const f = r.finding;
+        const recs = ctx.datasets.filter((d) => d.publication_id === r.publication_id);
+        return html`
+          <div class="arr">
+            <span class="t">${shortCitation(ctx, r.publication_id)}</span>
+            <span class="k">${f.stage === "validated" ? "validated" : "discovery"}</span>
+            <span class="ev"><span class="st gene"><span class="icon" aria-hidden="true">★</span>${r.antigens.map((a) => a.name).join(", ")}</span>
+              ${` · ${DIRECTION[f.direction]}: ${f.comparison}`}${r.how === "name" ? " · matched by name" : ""}</span>
+            <span class="ev"><q>${f.quote}</q></span>
+            <span class="ev">${recs.map((d, i) => html`${i ? ", " : ""}<a href=${recordUrl(d.atlas_id)}>${d.atlas_id}</a>`)}</span>
+          </div>`;
+      })}
+      ${items.length > shown.length && html`<div class="more"><button class="btn" onClick=${() => setAll(true)}>Show all ${items.length}</button></div>`}
+      ${items.length > 0 && html`<p class="note" style="margin:0;padding:8px 12px">Read from abstracts only (an abstract names the headline findings, not every hit), with LLM assistance; not yet reviewed by a curator.</p>`}
+    </section>`;
 }
 
 const FIRST_ARRAYS = 8;
@@ -166,6 +217,8 @@ function Row({ r, match, size }) {
       <a class="title" href=${d.dataset_link} target="_blank" rel="noopener">${d.title}</a>
       <span class="counts">${match ? `${fmt(size(d))} cases` : d.total_sample_n != null ? `n=${fmt(d.total_sample_n)}` : "n?"}</span>
       <span class="ev">${evidence(r)}</span>
+      ${r.reported.length > 0 && html`<span class="ev"><span class="st gene"><span class="icon" aria-hidden="true">★</span>Reported</span>${" "}
+        ${r.reported.map((x) => `${DIRECTION[x.finding.direction]} ${x.finding.comparison} (${x.finding.stage})`).join("; ")}</span>`}
     </div>`;
 }
 
@@ -215,7 +268,7 @@ function Coverage({ ctx, ax }) {
 }
 
 function downloadCsv(ctx, q, res, s, size) {
-  const header = ["atlas_id", "status", "title", s.d ? "cases" : "total_n", "found_on", "labels_matched", "arrays_checked", "geo_id", "link"];
+  const header = ["atlas_id", "status", "title", s.d ? "cases" : "total_n", "found_on", "labels_matched", "arrays_checked", "reported_in_abstract", "geo_id", "link"];
   const lines = [header.join(",")];
   for (const k of STATUS_ORDER) {
     for (const r of res.rows.filter((x) => x.status === k)) {
@@ -224,7 +277,9 @@ function downloadCsv(ctx, q, res, s, size) {
         d.atlas_id, STATUS[k].label, d.title, s.d ? size(d) : d.total_sample_n,
         r.hits.filter((h) => h.how === "gene").map((h) => `${h.array.gpl} ${h.array.title}`).join("; "),
         r.hits.filter((h) => h.how === "name").flatMap((h) => h.labels.map((l) => `${h.array.gpl}: ${l}`)).join("; "),
-        r.arrays.map((a) => a.gpl).join("; "), (d.source_ids || {}).geo_id, d.dataset_link,
+        r.arrays.map((a) => a.gpl).join("; "),
+        r.reported.map((x) => `${x.finding.direction} ${x.finding.comparison} (${x.finding.stage})`).join("; "),
+        (d.source_ids || {}).geo_id, d.dataset_link,
       ].map(csvCell).join(","));
     }
   }
