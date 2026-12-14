@@ -1,6 +1,7 @@
 // Loads the atlas JSON for every page. ?ref=v1.0.0 pins a data release;
 // ?ref=local reads ../metadata when the repo root is served locally.
 import { prepare, NO_FAMILY } from "./cohorts.js";
+import { prepareAntigens } from "./antigens.js";
 
 export const REPO = "ahcm088/antibodyome-atlas";
 
@@ -65,6 +66,15 @@ export async function loadAtlas({ linkStatus = false } = {}) {
     if (!prev || r.checked_at > prev.checked_at) ctx.linkByAtlasId.set(r.atlas_id, r);
   }
   return ctx;
+}
+
+// What was printed on each GEO-deposited array (about 300 KB compressed), so
+// pages load it only when an antigen is asked for.
+let antigens = null;
+export function loadAntigens() {
+  antigens = antigens || get("data/antigens.json").then(prepareAntigens);
+  antigens.catch(() => { antigens = null; });
+  return antigens;
 }
 
 // URL <-> state for flat objects of strings, numbers, booleans and string lists.

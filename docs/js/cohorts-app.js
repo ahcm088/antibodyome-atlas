@@ -3,10 +3,11 @@ import { html, render, useState, useEffect, useMemo } from "../vendor/htm-preact
 import { findCohorts, queryLabel, groupMatcher, evaluate, antibodyPlatforms, largestPanel, NO_FAMILY } from "./cohorts.js";
 import { detectableD, detectableProportion } from "./power.js";
 import { csvCell } from "./catalog.js";
-import { REF, loadAtlas, readParams, writeParams, today, codeSnippet, downloadText, recordUrl, compareUrl, MAX_COMPARE } from "./data.js";
-import { DiseasePicker, CopyButton, Code } from "./ui.js";
+import { resolveAntigen, antigenStatus } from "./antigens.js";
+import { REF, loadAtlas, loadAntigens, readParams, writeParams, today, codeSnippet, downloadText, recordUrl, compareUrl, MAX_COMPARE } from "./data.js";
+import { DiseasePicker, AntigenPicker, CopyButton, Code } from "./ui.js";
 
-const DEFAULTS = { d: "", ctrl: "healthy", pol: "all", tis: [], fam: "", tech: "", avail: false, raw: false, cov: [], minc: 0, minh: 0, inc: [], exc: [], m: null, a: 0.05, pw: 0.8, p0: 0.02 };
+const DEFAULTS = { d: "", ag: "", ctrl: "healthy", pol: "all", tis: [], fam: "", tech: "", avail: false, raw: false, cov: [], minc: 0, minh: 0, inc: [], exc: [], m: null, a: 0.05, pw: 0.8, p0: 0.02 };
 
 const STATUS = {
   available: ["good", "Data available"],
@@ -35,25 +36,45 @@ function App() {
   useEffect(() => { loadAtlas().then(setCtx, (e) => setError(e.message)); }, []);
   useEffect(() => writeParams(s, DEFAULTS), [s]);
 
+  // The antigen index is loaded only once an antigen is asked for.
+  const [ax, setAx] = useState(null);
+  const [axError, setAxError] = useState(null);
+  const wantAntigens = () => { if (!ax) loadAntigens().then(setAx, (e) => setAxError(e.message)); };
+  useEffect(() => { if (s.ag) wantAntigens(); }, [s.ag]);
+
   if (error) return html`<div class="wrap empty"><div class="big">Could not load the atlas</div>${error}</div>`;
   if (!ctx) return html`<div class="loading">Loading the atlas…</div>`;
-  return html`<${Finder} ctx=${ctx} s=${s} set=${set} />`;
+  if (s.ag && axError) return html`<div class="wrap empty"><div class="big">Could not load the array contents</div>${axError}</div>`;
+  if (s.ag && !ax) return html`<div class="loading">Loading array contents…</div>`;
+  return html`<${Finder} ctx=${ctx} ax=${ax} wantAntigens=${wantAntigens} s=${s} set=${set} />`;
 }
 
-function Finder({ ctx, s, set }) {
+function Finder({ ctx, ax, wantAntigens, s, set }) {
+  // Records whose array carried the antigen, by gene or by printed name.
+  const antigen = useMemo(() => {
+    const q = s.ag && ax ? resolveAntigen(ax, s.ag) : null;
+    if (!q) return null;
+    const status = new Map(ctx.datasets.map((d) => [d.atlas_id, antigenStatus(ax, d.atlas_id, q)]));
+    const records = new Set([...status].filter(([, st]) => st.status === "gene" || st.status === "name").map(([id]) => id));
+    return { q, status, records, name: q.symbols.length ? q.symbols.join(", ") : q.text };
+  }, [ctx, ax, s.ag]);
   const f = {
     disease: s.d, controlType: s.ctrl, policy: s.pol, tissues: s.tis, family: s.fam, technology: s.tech,
     available: s.avail, raw: s.raw, covariates: s.cov, minCases: s.minc, minControls: s.minh, include: s.inc, exclude: s.exc,
+    records: antigen ? antigen.records : null,
   };
-  const res = useMemo(() => (s.d ? findCohorts(ctx, f) : null), [ctx, JSON.stringify(f)]);
-  const facetRows = useMemo(() => {
+  const res = useMemo(() => (s.d ? findCohorts(ctx, f) : null), [ctx, JSON.stringify(f), antigen]);
+  const diseaseRows = useMemo(() => {
     if (!s.d) return [];
     const match = groupMatcher(s.d, ctx);
     return ctx.datasets.filter((d) => evaluate(d, match).cases.length);
   }, [ctx, s.d]);
+  const facetRows = useMemo(() => (antigen ? diseaseRows.filter((d) => antigen.records.has(d.atlas_id)) : diseaseRows), [diseaseRows, antigen]);
 
   const pickDisease = (q) => set({ d: q, inc: [], exc: [], m: null });
   const resetFilters = () => set({ ...DEFAULTS, d: s.d, ctrl: s.ctrl, pol: s.pol, m: s.m, a: s.a, pw: s.pw, p0: s.p0 });
+  const filters = html`<${Filters} ctx=${ctx} s=${s} set=${set} rows=${facetRows} onReset=${resetFilters}
+    antigen=${antigen} diseaseRows=${diseaseRows} ax=${ax} wantAntigens=${wantAntigens} />`;
 
   return html`
     <section class="intro">
@@ -66,15 +87,15 @@ function Finder({ ctx, s, set }) {
     </section>
     ${s.d ? html`
       <div class="wrap layout">
-        <${Filters} ctx=${ctx} s=${s} set=${set} rows=${facetRows} onReset=${resetFilters} />
+        ${filters}
         <main>
           ${res.matched === 0
             ? html`<div class="empty"><div class="big">No record matches these filters</div>
                 <button class="btn" onClick=${resetFilters}>Clear filters</button></div>`
             : html`
-              <${Summary} res=${res} s=${s} />
+              <${Summary} res=${res} s=${s} antigen=${antigen} />
               <${Power} res=${res} s=${s} set=${set} />
-              <${Results} ctx=${ctx} res=${res} s=${s} set=${set} />`}
+              <${Results} ctx=${ctx} res=${res} s=${s} set=${set} antigen=${antigen} />`}
         </main>
       </div>` : html`<${Explainer} />`}
   `;
@@ -106,7 +127,30 @@ function count(rows, fn) {
   return [...m.entries()].sort((a, b) => b[1] - a[1]);
 }
 
-function Filters({ ctx, s, set, rows, onReset }) {
+function AntigenFilter({ s, set, antigen, diseaseRows, ax, wantAntigens }) {
+  if (!antigen) {
+    return html`
+      <fieldset>
+        <legend class="label-caps">Antigen on the array</legend>
+        <${AntigenPicker} ax=${ax} onFocus=${wantAntigens} onPick=${(v) => set({ ag: v, inc: [], exc: [] })} placeholder="e.g. TRIM21, Ro52" id="ag-suggest" />
+        <div class="opt-help" style="margin-left:0">Keeps records whose GEO platform table lists it.</div>
+      </fieldset>`;
+  }
+  const n = { gene: 0, name: 0, absent: 0, unknown: 0 };
+  for (const d of diseaseRows) n[antigen.status.get(d.atlas_id).status]++;
+  return html`
+    <fieldset>
+      <legend class="label-caps">Antigen on the array</legend>
+      <span class="chip">${antigen.name}${" "}<button class="link-btn" aria-label="Remove antigen filter" onClick=${() => set({ ag: "", inc: [], exc: [] })}>✕</button></span>
+      <div class="opt-help" style="margin-left:0">
+        Of ${diseaseRows.length} records for this disease: ${n.gene} list it by gene${n.name ? `, ${n.name} by a printed name (check)` : ""}.
+        Left out: ${n.absent} whose array lacks it and ${n.unknown} with no platform table (most are not in GEO).${" "}
+        <a href=${`antigens.html?q=${encodeURIComponent(s.ag)}&d=${encodeURIComponent(s.d)}${REF !== "main" ? `&ref=${REF}` : ""}`}>Details</a>
+      </div>
+    </fieldset>`;
+}
+
+function Filters({ ctx, s, set, rows, onReset, antigen, diseaseRows, ax, wantAntigens }) {
   const tissues = count(rows, (d) => d.sample_tissue || []);
   const families = count(rows, (d) => antibodyPlatforms(d, ctx).map((p) => p.info && (p.info.family || NO_FAMILY)));
   const techs = count(rows, (d) => antibodyPlatforms(d, ctx).map((p) => p.info && p.info.technology));
@@ -120,6 +164,7 @@ function Filters({ ctx, s, set, rows, onReset }) {
 
   return html`
     <aside class="filters" aria-label="Filters">
+      <${AntigenFilter} s=${s} set=${set} antigen=${antigen} diseaseRows=${diseaseRows} ax=${ax} wantAntigens=${wantAntigens} />
       <fieldset>
         <legend class="label-caps">Controls</legend>
         ${radio("ctrl", "healthy", "Healthy controls")}
@@ -169,7 +214,7 @@ function Filters({ ctx, s, set, rows, onReset }) {
     </aside>`;
 }
 
-function Summary({ res, s }) {
+function Summary({ res, s, antigen }) {
   const t = res.totals;
   const ge = t.unknownN ? "≥ " : "";
   const alt = res.alt;
@@ -184,6 +229,7 @@ function Summary({ res, s }) {
       <div class="tile"><span class="n">${t.records} / ${res.matched}</span><span class="l label-caps">Records used</span></div>
       <div class="tile"><span class="n">${res.blocks}</span><span class="l label-caps">Independent groups</span></div>
     </div>
+    ${antigen && html`<p class="note">Only records whose array carried ${antigen.name}, from the GEO platform tables. Records outside GEO cannot be checked and are left out.</p>`}
     ${t.conflicts > 0 && html`<p class="note bad">${t.conflicts} pair${t.conflicts === 1 ? "" : "s"} of selected records overlap, so the totals count some specimens twice.</p>`}
     ${(alt.cases !== res.auto.cases || alt.controls !== res.auto.controls) && html`
       <p class="note">${altText}: ${fmt(alt.cases)} cases and ${fmt(alt.controls)} ${CONTROL_LABEL[s.ctrl]} from ${alt.records} records.</p>`}
@@ -237,7 +283,7 @@ function Power({ res, s, set }) {
     </section>`;
 }
 
-function Results({ ctx, res, s, set }) {
+function Results({ ctx, res, s, set, antigen }) {
   const [code, setCode] = useState(null);
   const toggle = (r) => {
     const id = r.d.atlas_id;
@@ -258,21 +304,30 @@ function Results({ ctx, res, s, set }) {
     <div class="results-head">
       <h2>${res.matched} record${res.matched === 1 ? "" : "s"} in ${res.blocks} independent group${res.blocks === 1 ? "" : "s"}</h2>
       <${CopyButton} text=${() => location.href} label="Copy link" />
-      <button class="btn" onClick=${() => downloadCsv(ctx, res, s)}>Download CSV</button>
+      <button class="btn" onClick=${() => downloadCsv(ctx, res, s, antigen)}>Download CSV</button>
       <button class="btn" aria-pressed=${code === "r"} onClick=${() => setCode(code === "r" ? null : "r")}>R</button>
       <button class="btn" aria-pressed=${code === "py"} onClick=${() => setCode(code === "py" ? null : "py")}>Python</button>
       ${selected.length >= 2 && html`<a class="btn" href=${compareUrl([...selected].sort((a, b) => b.ev.caseN - a.ev.caseN).slice(0, MAX_COMPARE).map((r) => r.d.atlas_id))}
         title=${selected.length > MAX_COMPARE ? `The ${MAX_COMPARE} records with most cases` : "Side by side, with pooling checks"}>Compare ${Math.min(selected.length, MAX_COMPARE)} counted</a>`}
     </div>
-    ${code && html`<${Code} text=${snippet(code, ctx, selected, s)} />`}
+    ${code && html`<${Code} text=${snippet(code, ctx, selected, s, antigen)} />`}
     ${blocks.map((b) => html`
       <div class=${"block" + (b.rows.length > 1 ? " multi" : "")}>
         ${b.rows.length > 1 && html`<div class="block-head">${b.rows.length} records that share specimens or measurements; the finder keeps the combination with the most cases.</div>`}
-        ${b.rows.map((r) => html`<${Record} ctx=${ctx} r=${r} s=${s} onToggle=${() => toggle(r)} />`)}
+        ${b.rows.map((r) => html`<${Record} ctx=${ctx} r=${r} s=${s} antigen=${antigen} onToggle=${() => toggle(r)} />`)}
       </div>`)}`;
 }
 
-function Record({ ctx, r, s, onToggle }) {
+// "TRIM21 on HuProt v3 (GPL26811)" or a printed label to check.
+function antigenEvidence(antigen, id) {
+  const st = antigen && antigen.status.get(id);
+  if (!st) return null;
+  return st.hits.map((h) => (h.how === "gene"
+    ? `${h.genes.join(", ")} on ${h.array.title} (${h.array.gpl})`
+    : `label "${h.labels.slice(0, 2).join('", "')}" on ${h.array.title} (${h.array.gpl}), check`)).join("; ");
+}
+
+function Record({ ctx, r, s, antigen, onToggle }) {
   const d = r.d;
   const [cls, statusLabel] = STATUS[(d.curated_availability || {}).data_status] || STATUS.unknown;
   const multi = antibodyPlatforms(d, ctx).length > 1;
@@ -295,6 +350,7 @@ function Record({ ctx, r, s, onToggle }) {
           <span><b>Sample</b>${(d.sample_tissue || []).join(", ") || "—"}</span>
           <span><b>Platform</b>${plats.join("; ") || "—"}</span>
           <span class="dot-label"><span class=${"dot " + cls}></span>${statusLabel}</span>
+          ${antigen && html`<span><b>Antigen</b>${antigenEvidence(antigen, d.atlas_id)}</span>`}
           ${(d.available_metadata || []).length > 0 && html`<span><b>Variables</b>${d.available_metadata.slice(0, 6).join(", ")}${d.available_metadata.length > 6 ? "…" : ""}</span>`}
         </div>
         ${r.excludedBy.length > 0 && html`<div class="why">Not counted: ${r.excludedBy.map((x) => `${REL_LABEL[x.type] || x.type} ${x.atlas_id} (${x.evidence})`).join("; ")}.</div>`}
@@ -304,15 +360,17 @@ function Record({ ctx, r, s, onToggle }) {
     </div>`;
 }
 
-function snippet(lang, ctx, selected, s) {
+function snippet(lang, ctx, selected, s, antigen) {
   const ids = selected.map((r) => r.d.atlas_id);
   const dl = selected.filter((r) => (r.d.curated_availability || {}).data_status === "available").map((r) => r.d.atlas_id);
-  return codeSnippet(lang, ids, dl, `antibodyome-atlas cohort finder: ${queryLabel(s.d, ctx)}, ${today()}, data ref "${REF}"`);
+  const ag = antigen ? `, array carried ${antigen.name}` : "";
+  return codeSnippet(lang, ids, dl, `antibodyome-atlas cohort finder: ${queryLabel(s.d, ctx)}${ag}, ${today()}, data ref "${REF}"`);
 }
 
-function downloadCsv(ctx, res, s) {
+function downloadCsv(ctx, res, s, antigen) {
   const cell = csvCell;
   const header = ["atlas_id", "counted", "title", "cases", "controls", "case_groups", "sample_type", "platforms", "data_status", "geo_id", "link", "not_counted_because", "warnings", "citation"];
+  if (antigen) header.push("antigen_on_array");
   const lines = [header.join(",")];
   for (const r of res.rows) {
     const d = r.d;
@@ -326,9 +384,11 @@ function downloadCsv(ctx, res, s) {
       r.excludedBy.map((x) => `${REL_LABEL[x.type] || x.type} ${x.atlas_id}`).join("; "),
       r.warnings.map((w) => w.text).join("; "),
       pub ? pub.citation : "",
+      ...(antigen ? [antigenEvidence(antigen, d.atlas_id)] : []),
     ].map(cell).join(","));
   }
-  lines.push("", cell(`# ${queryLabel(s.d, ctx)}; ${CONTROL_LABEL[s.ctrl]}; overlap policy ${s.pol}; data ref ${REF}; ${today()}; ${location.href}`));
+  const ag = antigen ? `; array carried ${antigen.name} (GEO platform tables)` : "";
+  lines.push("", cell(`# ${queryLabel(s.d, ctx)}${ag}; ${CONTROL_LABEL[s.ctrl]}; overlap policy ${s.pol}; data ref ${REF}; ${today()}; ${location.href}`));
   downloadText(lines.join("\n"), `atlas-cohorts-${today()}.csv`);
 }
 
